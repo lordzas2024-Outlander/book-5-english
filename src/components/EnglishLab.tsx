@@ -3,7 +3,7 @@ import { isGapAnswerCorrect } from '@/lib/grading'
 import { createProgressBackup, parseProgressBackup } from '@/lib/progressBackup'
 import StudySession from './StudySession'
 import { createStudyQueue, getStudyHint, type StudyItem } from '@/lib/studySession'
-import { unitLabel } from '@/lib/unitNames'
+import { compareUnitCodes, unitLabel } from '@/lib/unitNames'
 
 type ChoiceExercise = {
   unit: string
@@ -144,18 +144,6 @@ function renderStruckText(text: string, struck: string[] = []): ReactNode {
   )
 }
 
-function naturalUnitCompare(a: UnitData, b: UnitData) {
-  const matchA = a.code.match(/^(\d+)(.*)$/)
-  const matchB = b.code.match(/^(\d+)(.*)$/)
-
-  if (!matchA || !matchB) return a.code.localeCompare(b.code)
-
-  const numberDifference = Number(matchA[1]) - Number(matchB[1])
-  return numberDifference !== 0
-    ? numberDifference
-    : (matchA[2] ?? '').localeCompare(matchB[2] ?? '', undefined, { numeric: true })
-}
-
 function loadUnits(): UnitData[] {
   return Object.entries(unitFiles)
     .map(([path, rawContent], index) => {
@@ -202,7 +190,7 @@ function loadUnits(): UnitData[] {
       }
     })
     .filter((unit) => unit.code.length > 0)
-    .sort(naturalUnitCompare)
+    .sort((a, b) => compareUnitCodes(a.code, b.code))
 }
 
 const units = loadUnits()
