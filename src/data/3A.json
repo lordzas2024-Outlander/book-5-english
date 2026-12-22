@@ -237,6 +237,109 @@
   "explanation": "get + objeto + participio: encargar un servicio."
  },
  {
+  "id": "sb-3A-get-a-1",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. a",
+  "type": "choice",
+  "question": "In this sentence, what does get / got mean? «If I get a match on an app, we already have things in common…»",
+  "options": [
+   "arrived",
+   "became",
+   "persuade",
+   "obtain"
+  ],
+  "answer": "obtain",
+  "explanation": "get + sustantivo = obtener, conseguir."
+ },
+ {
+  "id": "sb-3A-get-a-2",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. a",
+  "type": "choice",
+  "question": "In this sentence, what does get / got mean? «…I got way more nervous than before any other first date I'd been on.»",
+  "options": [
+   "arrived",
+   "became",
+   "persuade",
+   "obtain"
+  ],
+  "answer": "became",
+  "explanation": "get + adjetivo = volverse, ponerse."
+ },
+ {
+  "id": "sb-3A-get-a-3",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. a",
+  "type": "choice",
+  "question": "In this sentence, what does get / got mean? «So, as soon as I got there, I had two glasses of wine.»",
+  "options": [
+   "arrived",
+   "became",
+   "persuade",
+   "obtain"
+  ],
+  "answer": "arrived",
+  "explanation": "get + lugar = llegar."
+ },
+ {
+  "id": "sb-3A-get-a-4",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. a",
+  "type": "choice",
+  "question": "In this sentence, what does get / got mean? «…I finally managed to get a friend to organize a date for me.»",
+  "options": [
+   "arrived",
+   "became",
+   "persuade",
+   "obtain"
+  ],
+  "answer": "persuade",
+  "explanation": "get + persona + to + infinitivo = conseguir que alguien haga algo."
+ },
+ {
+  "id": "sb-3A-get-c-1",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. c",
+  "type": "gap",
+  "question": "Complete the expressions to do with dating and relationships with phrases with get.",
+  "text": "We get ___ very well most of the time. (= have a good relationship)",
+  "answer": "on",
+  "accepted": [
+   "along"
+  ],
+  "explanation": "get on (well) = llevarse bien."
+ },
+ {
+  "id": "sb-3A-get-c-2",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. c",
+  "type": "gap",
+  "question": "Complete the expressions to do with dating and relationships with phrases with get.",
+  "text": "We got ___ when we were at university. (= started a relationship)",
+  "answer": "together",
+  "explanation": "get together = empezar una relación."
+ },
+ {
+  "id": "sb-3A-get-c-3",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. c",
+  "type": "gap",
+  "question": "Complete the expressions to do with dating and relationships with phrases with get.",
+  "text": "It's much easier to get ___ somebody in real life than online. (= find out what somebody is like)",
+  "answer": "to know",
+  "explanation": "get to know = llegar a conocer a alguien."
+ },
+ {
+  "id": "sb-3A-get-c-4",
+  "unit": "3A",
+  "source": "Student’s Book 3A, Grammar & Vocabulary get, ej. c",
+  "type": "gap",
+  "question": "Complete the expressions to do with dating and relationships with phrases with get.",
+  "text": "We're having so many family problems at the moment, it's really getting ___. (= depressing me)",
+  "answer": "me down",
+  "explanation": "get somebody down = deprimir a alguien."
+ },
+ {
   "id": "ec-3A-a-0",
   "example": true,
   "unit": "3A",
