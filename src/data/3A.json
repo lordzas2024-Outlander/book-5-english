@@ -235,5 +235,285 @@
     "text": "We really want to ___ soon. (the kitchen / replace)",
     "answer": "get the kitchen replaced",
     "explanation": "get + objeto + participio: encargar un servicio."
+  },
+  {
+    "id": "ec-3A-a-0",
+    "example": true,
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. Gloria and David Jones ___ their Christmas holidays for months.",
+    "options": [
+      "were looking forward to",
+      "had been looking forward to"
+    ],
+    "answer": "had been looking forward to",
+    "explanation": "Past perfect continuous: acción prolongada anterior al relato (for months)."
+  },
+  {
+    "id": "ec-3A-a-1",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. This time, unlike previous occasions, they ___ their plans long before Christmas.",
+    "options": [
+      "had made",
+      "were making"
+    ],
+    "answer": "had made",
+    "explanation": "Past perfect: acción terminada antes de los hechos principales."
+  },
+  {
+    "id": "ec-3A-a-2",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. They ___ to go and stay with Gloria's sister in Barcelona…",
+    "options": [
+      "had been deciding",
+      "had decided"
+    ],
+    "answer": "had decided",
+    "explanation": "Past perfect simple: decide es una acción puntual y completa."
+  },
+  {
+    "id": "ec-3A-a-3",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. …and they ___ the air tickets very cheaply.",
+    "options": [
+      "had bought",
+      "bought"
+    ],
+    "answer": "had bought",
+    "explanation": "Past perfect: sigue siendo el «pasado anterior» al día del viaje."
+  },
+  {
+    "id": "ec-3A-a-4",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. Everything ___ going to plan, until…",
+    "options": [
+      "went",
+      "was"
+    ],
+    "answer": "was",
+    "explanation": "Past continuous: situación en curso cuando ocurre otra cosa."
+  },
+  {
+    "id": "ec-3A-a-5",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. …until they ___ for the bus to take them to the airport.",
+    "options": [
+      "had waited",
+      "were waiting"
+    ],
+    "answer": "were waiting",
+    "explanation": "Past continuous: acción en curso en ese momento."
+  },
+  {
+    "id": "ec-3A-a-6",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. It was at that moment that they got a nasty surprise when David ___ he had left his passport at his office.",
+    "options": [
+      "realized",
+      "was realizing"
+    ],
+    "answer": "realized",
+    "explanation": "Past simple: realize es un verbo de estado, no va en continuo."
+  },
+  {
+    "id": "ec-3A-a-7",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. …when David realized he ___ his passport at his office.",
+    "options": [
+      "had left",
+      "was leaving"
+    ],
+    "answer": "had left",
+    "explanation": "Past perfect: ocurrió antes de darse cuenta."
+  },
+  {
+    "id": "ec-3A-a-8",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. An hour later, just as the bus ___ at the airport, a motorbike courier stopped behind it.",
+    "options": [
+      "had arrived",
+      "was arriving"
+    ],
+    "answer": "was arriving",
+    "explanation": "Past continuous con just as: acción en curso cuando ocurre otra."
+  },
+  {
+    "id": "ec-3A-a-9",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. …just as the bus was arriving at the airport, a motorbike courier ___ behind it.",
+    "options": [
+      "was stopping",
+      "stopped"
+    ],
+    "answer": "stopped",
+    "explanation": "Past simple: acción puntual que interrumpe a la otra."
+  },
+  {
+    "id": "ec-3A-a-10",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct verb form. It ___ the most stressful and expensive airport journey they had ever had, but it was worth it.",
+    "options": [
+      "was",
+      "has been"
+    ],
+    "answer": "was",
+    "explanation": "Past simple: el relato está en pasado; el present perfect no encaja."
+  },
+  {
+    "id": "ec-3A-b-0",
+    "example": true,
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "She played the violin very well until she broke her arm last year. She ___ it since she was a child. (learn)",
+    "answer": "had been learning",
+    "accepted": [
+      "'d been learning"
+    ],
+    "explanation": "Past perfect continuous: actividad prolongada anterior a otro momento pasado."
+  },
+  {
+    "id": "ec-3A-b-1",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "We ___ such an impressive performance before. It was breathtaking! (never see)",
+    "answer": "had never seen",
+    "accepted": [
+      "'d never seen"
+    ],
+    "explanation": "Past perfect simple: acción completa anterior a otra pasada."
+  },
+  {
+    "id": "ec-3A-b-2",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "It used to be a very lively area, but by 2018 it ___ completely, so I didn't want to live there anymore. (change)",
+    "answer": "had changed",
+    "explanation": "Past perfect simple: acción completa anterior a otra pasada."
+  },
+  {
+    "id": "ec-3A-b-3",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "I was so disappointed that there were no tickets left after we ___ for hours in the heat. (queue)",
+    "answer": "had been queuing",
+    "accepted": [
+      "had been queueing",
+      "'d been queuing",
+      "'d been queueing"
+    ],
+    "explanation": "Past perfect continuous: actividad prolongada anterior a otro momento pasado."
+  },
+  {
+    "id": "ec-3A-b-4",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "Most of my friends ___ the film, but they all watched it again. (see)",
+    "answer": "had seen",
+    "explanation": "Past perfect simple: acción completa anterior a otra pasada."
+  },
+  {
+    "id": "ec-3A-b-5",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "How long ___ before you realized that he was trying to trick you? (you talk)",
+    "answer": "had you been talking",
+    "explanation": "Past perfect continuous: actividad prolongada anterior a otro momento pasado."
+  },
+  {
+    "id": "ec-3A-b-6",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "Everyone was silent when I arrived, but I could see that they ___. (argue)",
+    "answer": "had been arguing",
+    "accepted": [
+      "'d been arguing"
+    ],
+    "explanation": "Past perfect continuous: actividad prolongada anterior a otro momento pasado. Se nota el resultado."
+  },
+  {
+    "id": "ec-3A-b-7",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form. (Write both forms separated by a comma.)",
+    "text": "He got to the party late because he ___ Kim's birthday present at home and he ___ go back and get it. (leave, have to)",
+    "answer": "had left, had had to",
+    "accepted": [
+      "'d left, 'd had to",
+      "had left, 'd had to",
+      "'d left, had had to"
+    ],
+    "explanation": "Past perfect simple: acción completa anterior a otra pasada."
+  },
+  {
+    "id": "ec-3A-b-8",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "She started to worry when she realized she ___ her phone at the office. (left)",
+    "answer": "had left",
+    "accepted": [
+      "'d left"
+    ],
+    "explanation": "Past perfect simple: acción completa anterior a otra pasada."
+  },
+  {
+    "id": "ec-3A-b-9",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form.",
+    "text": "The roast potatoes ___ slowly all afternoon and delicious smells filled the house, making everyone feel hungry. (cook)",
+    "answer": "had been cooking",
+    "explanation": "Past perfect continuous: actividad prolongada anterior a otro momento pasado."
+  },
+  {
+    "id": "ec-3A-b-10",
+    "unit": "3A",
+    "source": "Student’s Book, Entry Checker 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the past perfect simple or continuous form of the verb in brackets. If you think both are possible, use the continuous form. (Write both forms separated by a comma.)",
+    "text": "The insurance company ___ to pay compensation because they ___ their burglar alarm. (refuse, not set)",
+    "answer": "had refused, hadn't set",
+    "accepted": [
+      "had refused, had not set"
+    ],
+    "explanation": "Past perfect simple: acción completa anterior a otra pasada."
   }
 ]
