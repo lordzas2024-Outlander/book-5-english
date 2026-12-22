@@ -4,6 +4,7 @@ import { createProgressBackup, parseProgressBackup } from '@/lib/progressBackup'
 import StudySession from './StudySession'
 import { createStudyQueue, getStudyHint, type StudyItem } from '@/lib/studySession'
 import { compareUnitCodes, unitLabel } from '@/lib/unitNames'
+import { ALL_BLOCKS, exerciseBlock, filterExercises, listBlocks, type TypeFilter } from '@/lib/exerciseFilters'
 
 type ChoiceExercise = {
   unit: string
@@ -290,6 +291,8 @@ export default function App() {
   const [reviewQueue, setReviewQueue] = useState<ReviewExercise[]>([])
   const [session, setSession] = useState<{ items: StudyItem[]; exam: boolean } | null>(null)
   const [hintLevel, setHintLevel] = useState(0)
+  const [blockFilter, setBlockFilter] = useState<string>(ALL_BLOCKS)
+  const [typeFilter, setTypeFilter] = useState<TypeFilter>('all')
   const exerciseMainRef = useRef<HTMLElement>(null)
   const importFileInputRef = useRef<HTMLInputElement>(null)
   const { progress, warning: storageWarning } = savedProgress
@@ -310,6 +313,8 @@ export default function App() {
 
   const openUnit = (unit: UnitData, startIndex = 0) => {
     setHintLevel(0)
+    setBlockFilter(ALL_BLOCKS)
+    setTypeFilter('all')
     setIsReviewMode(false)
     setReviewQueue([])
     setSelectedUnit(unit)
@@ -334,6 +339,8 @@ export default function App() {
 
   const backToUnits = () => {
     setSession(null)
+    setBlockFilter(ALL_BLOCKS)
+    setTypeFilter('all')
     setHintLevel(0)
     setIsReviewMode(false)
     setReviewQueue([])
@@ -655,12 +662,15 @@ export default function App() {
 
   const reviewExercise = isReviewMode ? reviewQueue[exerciseIndex] : null
   const activeUnit = reviewExercise?.unit ?? selectedUnit
-  const exercise = isReviewMode ? reviewExercise?.exercise : selectedUnit.exercises[exerciseIndex]
-  const exerciseCount = isReviewMode ? reviewQueue.length : selectedUnit.exercises.length
-  const trackableExerciseCount = selectedUnit.exercises.filter(
+  const openedUnit = selectedUnit
+  const unitBlocks = listBlocks(openedUnit.exercises)
+  const visibleExercises = filterExercises(openedUnit.exercises, blockFilter, typeFilter)
+  const exercise = isReviewMode ? reviewExercise?.exercise : visibleExercises[exerciseIndex]
+  const exerciseCount = isReviewMode ? reviewQueue.length : visibleExercises.length
+  const trackableExerciseCount = visibleExercises.filter(
     (item) => !item.example,
   ).length
-  const trackableExerciseIndex = selectedUnit.exercises
+  const trackableExerciseIndex = visibleExercises
     .slice(0, exerciseIndex + 1)
     .filter((item) => !item.example).length
   const displayedExerciseIndex = isReviewMode ? exerciseIndex + 1 : trackableExerciseIndex
@@ -702,9 +712,33 @@ export default function App() {
     setSubmittedResult(null)
   }
 
+  // Changing a filter jumps to the first exercise of the selection not done yet.
+  const applyFilters = (block: string, type: TypeFilter) => {
+    const next = filterExercises(openedUnit.exercises, block, type)
+    const firstUnanswered = next.findIndex(
+      (item) =>
+        !item.example && (progress[exerciseProgressKey(openedUnit, item)]?.attempts ?? 0) === 0,
+    )
+    setBlockFilter(block)
+    setTypeFilter(type)
+    goToExercise(Math.max(0, firstUnanswered))
+  }
+
+  const chipClass = (active: boolean) =>
+    `rounded-full border px-3 py-1.5 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-40 ${
+      active
+        ? 'border-[#315c48] bg-[#315c48] text-white'
+        : 'border-[#27332e]/15 bg-white text-[#27332e]/75 hover:border-[#315c48]/50'
+    }`
+  const typeOptions: { value: TypeFilter; label: string }[] = [
+    { value: 'all', label: 'Todos' },
+    { value: 'choice', label: 'Elegir opción' },
+    { value: 'gap', label: 'Escribir' },
+  ]
+
   return (
     <main ref={exerciseMainRef} tabIndex={-1} className="min-h-screen bg-[#f7f4ed] px-5 py-6 text-[#27332e] sm:px-8 lg:px-12" onKeyDown={(event) => {
-      if (event.key !== 'Enter' || event.repeat || event.nativeEvent.isComposing || (event.target as HTMLElement).tagName === 'BUTTON') return
+      if (event.key !== 'Enter' || event.repeat || event.nativeEvent.isComposing || ['BUTTON', 'SUMMARY'].includes((event.target as HTMLElement).tagName)) return
       event.preventDefault()
       if (exercise?.example || submittedResult !== null) {
         if (exerciseIndex < exerciseCount - 1) goToExercise(exerciseIndex + 1)
@@ -741,6 +775,71 @@ export default function App() {
         )}
 
         <section className="mx-auto max-w-3xl py-10 sm:py-16">
+          {!isReviewMode && !selectedUnit.error && selectedUnit.exercises.length > 0 && (
+            <section aria-label="Filtros de la unidad" className="mb-6 rounded-[1.5rem] border border-[#27332e]/10 bg-white/70 p-5">
+              {unitBlocks.length > 1 && (
+                <div role="group" aria-label="Bloque" className="flex flex-wrap items-center gap-2">
+                  <span className="mr-1 text-xs font-semibold uppercase tracking-[0.16em] text-[#27332e]/50">Bloque</span>
+                  {[ALL_BLOCKS, ...unitBlocks].map((block) => {
+                    const count = filterExercises(selectedUnit.exercises, block, typeFilter).filter((item) => !item.example).length
+                    return (
+                      <button key={block} type="button" aria-pressed={blockFilter === block} disabled={count === 0} onClick={() => applyFilters(block, typeFilter)} className={chipClass(blockFilter === block)}>
+                        {block === ALL_BLOCKS ? 'Todos' : block} · {count}
+                      </button>
+                    )
+                  })}
+                </div>
+              )}
+              <div role="group" aria-label="Tipo" className={`flex flex-wrap items-center gap-2 ${unitBlocks.length > 1 ? 'mt-3' : ''}`}>
+                <span className="mr-1 text-xs font-semibold uppercase tracking-[0.16em] text-[#27332e]/50">Tipo</span>
+                {typeOptions.map((option) => {
+                  const count = filterExercises(selectedUnit.exercises, blockFilter, option.value).filter((item) => !item.example).length
+                  return (
+                    <button key={option.value} type="button" aria-pressed={typeFilter === option.value} disabled={count === 0} onClick={() => applyFilters(blockFilter, option.value)} className={chipClass(typeFilter === option.value)}>
+                      {option.label} · {count}
+                    </button>
+                  )
+                })}
+              </div>
+              {visibleExercises.length > 0 && (
+                <details className="mt-4">
+                  <summary className="cursor-pointer text-sm font-semibold text-[#315c48]">Ir a un ejercicio</summary>
+                  <p className="mt-3 text-xs text-[#27332e]/60">Verde: acertado · Rojo: pendiente de repasar · Blanco: sin hacer</p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {visibleExercises.map((item, index) => {
+                      const state = progress[exerciseProgressKey(selectedUnit, item)]
+                      const number = visibleExercises.slice(0, index + 1).filter((entry) => !entry.example).length
+                      const tone = item.example
+                        ? 'border-[#27332e]/10 bg-[#f7f4ed] text-[#27332e]/55'
+                        : state?.pendingReview
+                          ? 'border-[#c56d5b] bg-[#fbeeea] text-[#9a4b3d]'
+                          : (state?.correctAttempts ?? 0) > 0
+                            ? 'border-[#4f8068] bg-[#edf5f0] text-[#315c48]'
+                            : 'border-[#27332e]/15 bg-white text-[#27332e]/75'
+                      return (
+                        <button
+                          key={exerciseProgressKey(selectedUnit, item) + index}
+                          type="button"
+                          aria-label={item.example ? `Ejemplo, ${exerciseBlock(item.source)}` : `Ir al ejercicio ${number}`}
+                          aria-current={index === exerciseIndex ? 'true' : undefined}
+                          onClick={() => goToExercise(index)}
+                          className={`flex h-10 min-w-10 items-center justify-center rounded-full border px-2 text-sm font-semibold transition ${tone} ${index === exerciseIndex ? 'ring-2 ring-[#315c48] ring-offset-2' : ''}`}
+                        >
+                          {item.example ? 'Ej' : number}
+                        </button>
+                      )
+                    })}
+                  </div>
+                </details>
+              )}
+              {(blockFilter !== ALL_BLOCKS || typeFilter !== 'all') && trackableExerciseCount > 0 && (
+                <div className="study-actions">
+                  <button type="button" className="study-button secondary" onClick={() => startSession([{ ...selectedUnit, exercises: visibleExercises }])}>Sesión de 10 con esta selección</button>
+                  <button type="button" className="study-button secondary" onClick={() => startSession([{ ...selectedUnit, exercises: visibleExercises }], true)}>Examen con esta selección</button>
+                </div>
+              )}
+            </section>
+          )}
           {!isReviewMode && selectedUnit.error ? (
             <div className="rounded-[2rem] bg-white p-10 text-center shadow-[0_16px_45px_rgba(54,65,58,0.09)]">
               <p className="text-2xl font-semibold text-[#9a4b3d]">Archivo mal formado</p>
@@ -749,7 +848,7 @@ export default function App() {
           ) : !exercise ? (
             <div className="rounded-[2rem] bg-white p-10 text-center shadow-[0_16px_45px_rgba(54,65,58,0.09)]">
               <p className="text-2xl font-semibold">
-                {isReviewMode ? 'No tienes errores pendientes' : 'Próximamente'}
+                {isReviewMode ? 'No tienes errores pendientes' : selectedUnit.exercises.length > 0 ? 'No hay ejercicios con estos filtros' : 'Próximamente'}
               </p>
             </div>
           ) : (
