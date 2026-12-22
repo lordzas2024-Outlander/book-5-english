@@ -1106,35 +1106,5 @@
   "text": "Devika is studying economics in the hope of getting ___ accountancy.",
   "answer": "into",
   "explanation": "get into = entrar en (una profesión)."
- },
- {
-  "id": "sb-3A-read-c-4",
-  "unit": "3A",
-  "source": "Student’s Book 3A, Reading, ej. c",
-  "type": "choice",
-  "question": "Read the paragraph and choose the answer that best expresses the main point. «The growing backlash against dating apps sounds like an exciting prospect. Will we start chatting up people on trains, asking them what they think of the book they're reading, that you just happened to have finished two weeks ago? Emily Rhodes, who works for the Future Laboratory, a consultancy which predicts market trends, is not so sure. ‘It's become so formalized to look for dates through apps now that we've forgotten how to approach people in person. We worry if it's inappropriate, if we might say something wrong, or that the other person isn't interested. On an app you can see on the profile what a person is looking for, something serious or casual. It's all about communication, and without apps, maybe we'd have to relearn these social cues.’» According to Emily Rhodes, when dating in-person, ___",
-  "options": [
-   "people no longer remember how to behave",
-   "people prefer to meet in a formal environment",
-   "people find it easier because they can see the person they're talking to",
-   "people discover that it is preferable to online dating"
-  ],
-  "answer": "people no longer remember how to behave",
-  "explanation": "Rhodes dice que «we've forgotten how to approach people in person» y que habría que reaprender las señales sociales."
- },
- {
-  "id": "sb-3A-read-c-5",
-  "unit": "3A",
-  "source": "Student’s Book 3A, Reading, ej. c",
-  "type": "choice",
-  "question": "Read the paragraph and choose the answer that best expresses the main point. «Dating apps have changed us, and in reality, there's probably no going back. When people don't use apps, it doesn't mean they start meeting in person, it just means they don't meet anyone at all. We're now so used to conducting our dating life via our phones, when we're out we never think of meeting anyone. For Rhodes, ‘Change is going to have to come from the dating app because the app has changed the game so much.’ The amount of choice these apps provide is something we would find it hard to relinquish, even if that choice rarely translates into a date with someone you really like. ‘You can find a bigger pool of people using these formats, ones that you might not come across in your daily life. That's the benefit of digital dating, really, the sheer amount of people on there, and the ability to find people beyond your work, your circle of friends.’» Emily says that the biggest advantage of dating apps is that ___",
-  "options": [
-   "they've changed how we communicate with people",
-   "they constantly update",
-   "they allow us to meet people that we'd never otherwise meet",
-   "they make it easier to talk to people in real life"
-  ],
-  "answer": "they allow us to meet people that we'd never otherwise meet",
-  "explanation": "«A bigger pool of people… ones that you might not come across in your daily life»: la ventaja es conocer a gente fuera de tu círculo."
  }
 ]
