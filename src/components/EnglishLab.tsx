@@ -3,6 +3,7 @@ import { isGapAnswerCorrect } from '@/lib/grading'
 import { createProgressBackup, parseProgressBackup } from '@/lib/progressBackup'
 import StudySession from './StudySession'
 import { createStudyQueue, getStudyHint, type StudyItem } from '@/lib/studySession'
+import { unitLabel } from '@/lib/unitNames'
 
 type ChoiceExercise = {
   unit: string
@@ -355,7 +356,7 @@ export default function App() {
   }
 
   const resetUnit = (unit: UnitData) => {
-    if (!window.confirm(`¿Reiniciar el progreso de la unidad ${unit.code}?`)) return
+    if (!window.confirm(`¿Reiniciar el progreso de ${unitLabel(unit.code, 'la unidad')}?`)) return
 
     saveProgress(
       Object.fromEntries(
@@ -559,7 +560,7 @@ export default function App() {
                   </div>
                   <div className="p-5">
                     <p className="text-xs font-semibold uppercase tracking-[0.16em] text-[#27332e]/45">
-                      Unit {unit.code}
+                      {unitLabel(unit.code)}
                     </p>
                     {unit.error ? (
                       <h2 className="mt-2 text-base font-semibold text-[#9a4b3d]">{unit.error}</h2>
@@ -734,7 +735,7 @@ export default function App() {
           </button>
           <div className="text-right">
             <span className="block text-sm font-semibold text-[#27332e]/55">
-              {isReviewMode ? `Repaso de errores · ${activeUnit.code}` : `Unit ${activeUnit.code}`}
+              {isReviewMode ? `Repaso de errores · ${unitLabel(activeUnit.code, '').trim()}` : unitLabel(activeUnit.code)}
             </span>
             {isReviewMode && (
               <span className="text-xs text-[#9a4b3d]">

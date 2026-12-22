@@ -1,5 +1,6 @@
 import { useRef, useState } from 'react'
 import { checkStudyAnswer, getStudyHint, getStudyScore, type StudyItem } from '@/lib/studySession'
+import { unitLabel } from '@/lib/unitNames'
 
 type Props = {
   items: StudyItem[]
@@ -83,7 +84,7 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
           </div>
           <h2>{missed.length ? `${missed.length} ejercicios para repasar` : '¡Todo correcto! Buen trabajo.'}</h2>
           {queue.map((entry, i) => <article className="study-result" key={entry.key}>
-            <p><strong>{results[i] ? '✓' : '✗'} Unidad {entry.unitCode}</strong> · {entry.exercise.question}</p>
+            <p><strong>{results[i] ? '✓' : '✗'} {unitLabel(entry.unitCode, 'Unidad')}</strong> · {entry.exercise.question}</p>
             <p>Tu respuesta: {answers[i]}</p>
             {!results[i] && <p>Respuesta correcta: <strong>{entry.exercise.answer}</strong></p>}
             {entry.exercise.explanation && <p>{entry.exercise.explanation}</p>}
@@ -95,7 +96,7 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
         </section>
       ) : item ? (
         <section className="study-card" aria-labelledby="study-question">
-          <p className="study-eyebrow">Unidad {item.unitCode} · Pregunta {index + 1} de {queue.length}</p>
+          <p className="study-eyebrow">{unitLabel(item.unitCode, 'Unidad')} · Pregunta {index + 1} de {queue.length}</p>
           <progress aria-label="Avance de la sesión" value={index} max={queue.length} />
           {exam && <p className="study-note">Responde sin pistas. Verás tu nota y las soluciones al entregar.</p>}
           {item.exercise.source && <p className="study-note">{item.exercise.source}</p>}
