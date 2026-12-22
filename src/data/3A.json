@@ -1,0 +1,239 @@
+[
+  {
+    "id": "gb-3A-a-0",
+    "example": true,
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "He «got» blamed for the break-up of their marriage.",
+    "answer": "was",
+    "explanation": "get + participio = pasiva informal (was blamed)."
+  },
+  {
+    "id": "gb-3A-a-1",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "My father is «getting» increasingly bad-tempered in his old age.",
+    "answer": "becoming",
+    "explanation": "get + adjetivo = become (volverse)."
+  },
+  {
+    "id": "gb-3A-a-2",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "Do you know anywhere near here where I can «get» something to eat?",
+    "answer": "buy",
+    "accepted": [
+      "have"
+    ],
+    "explanation": "get + sustantivo = comprar / tomar."
+  },
+  {
+    "id": "gb-3A-a-3",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "Could you «get» your brother to lend you the money?",
+    "answer": "persuade",
+    "accepted": [
+      "tell"
+    ],
+    "explanation": "get + objeto + to + infinitivo = persuadir / pedir. También vale make, pero sin to."
+  },
+  {
+    "id": "gb-3A-a-4",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "We had to «get» the roof repaired, as it was damaged in the storm.",
+    "answer": "have",
+    "explanation": "get / have + objeto + participio: encargar que te hagan algo."
+  },
+  {
+    "id": "gb-3A-a-5",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "I «got» an email out of the blue today from an old school friend.",
+    "answer": "received",
+    "explanation": "get + sustantivo = recibir."
+  },
+  {
+    "id": "gb-3A-a-6",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "If I «get» the 7.30 train, would you be able to pick me up at the station?",
+    "answer": "catch",
+    "accepted": [
+      "take"
+    ],
+    "explanation": "get + transporte = coger."
+  },
+  {
+    "id": "gb-3A-a-7",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "What time do you think we'll «get to» the hotel?",
+    "answer": "arrive at",
+    "explanation": "get to + lugar = llegar a (arrive at)."
+  },
+  {
+    "id": "gb-3A-a-8",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "If you're going upstairs, could you «get» me my jacket? It's on the bed.",
+    "answer": "fetch",
+    "accepted": [
+      "bring"
+    ],
+    "explanation": "get + sustantivo = ir a buscar / traer."
+  },
+  {
+    "id": "gb-3A-a-9",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "You're going to «get» fined if you park there.",
+    "answer": "be",
+    "explanation": "get + participio = pasiva informal (be fined)."
+  },
+  {
+    "id": "gb-3A-a-10",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. a",
+    "type": "gap",
+    "question": "Replace the verb in «guillemets» (a form of get) with another verb in the correct form so that the sentence means the same.",
+    "text": "How can I «get» you to change your mind?",
+    "answer": "persuade",
+    "explanation": "get + objeto + to + infinitivo = persuadir. También vale make, pero sin to."
+  },
+  {
+    "id": "gb-3A-b-0",
+    "example": true,
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "I think we ought to stop playing now. It's ___. (cold)",
+    "answer": "getting cold",
+    "explanation": "get + adjetivo = volverse, ponerse."
+  },
+  {
+    "id": "gb-3A-b-1",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "I only just ___ in time. It was about to run out. (my work permit / renew)",
+    "answer": "got my work permit renewed",
+    "explanation": "get + objeto + participio: encargar un servicio."
+  },
+  {
+    "id": "gb-3A-b-2",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "My husband has only been in the UK for two months and he just can't ___ on the left. (used / drive)",
+    "answer": "get used to driving",
+    "explanation": "get used to + -ing: acostumbrarse a."
+  },
+  {
+    "id": "gb-3A-b-3",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "Monica's fiancé ___ in a car crash. He only just survived. (nearly / kill)",
+    "answer": "nearly got killed",
+    "explanation": "get + participio: pasiva informal, a menudo para algo malo o inesperado."
+  },
+  {
+    "id": "gb-3A-b-4",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "I can ___ tomorrow night, so we can go out. (my sister / babysit)",
+    "answer": "get my sister to babysit",
+    "explanation": "get + objeto + to + infinitivo: conseguir que alguien haga algo."
+  },
+  {
+    "id": "gb-3A-b-5",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "If you can't find your keys, we'll have to ___. (all the locks / change)",
+    "answer": "get all the locks changed",
+    "explanation": "get + objeto + participio: encargar un servicio."
+  },
+  {
+    "id": "gb-3A-b-6",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "We ___ by the police today. They were looking for a stolen car. (stop)",
+    "answer": "got stopped",
+    "explanation": "get + participio: pasiva informal."
+  },
+  {
+    "id": "gb-3A-b-7",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "I went to the optician's yesterday to ___. (eyes / test)",
+    "answer": "get my eyes tested",
+    "explanation": "get + objeto + participio: encargar un servicio."
+  },
+  {
+    "id": "gb-3A-b-8",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "We could drive there if you could ___ their car. (your parents / lend)",
+    "answer": "get your parents to lend us",
+    "explanation": "get + objeto + to + infinitivo: conseguir que alguien haga algo."
+  },
+  {
+    "id": "gb-3A-b-9",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "My job has ___ over the last few years. (more stressful)",
+    "answer": "got more stressful",
+    "accepted": [
+      "been getting more stressful"
+    ],
+    "explanation": "get + comparativo = volverse más…"
+  },
+  {
+    "id": "gb-3A-b-10",
+    "unit": "3A",
+    "source": "Student’s Book, Grammar Bank 3A, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of get and the words in brackets.",
+    "text": "We really want to ___ soon. (the kitchen / replace)",
+    "answer": "get the kitchen replaced",
+    "explanation": "get + objeto + participio: encargar un servicio."
+  }
+]
