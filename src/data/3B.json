@@ -1,0 +1,297 @@
+[
+  {
+    "id": "gb-3B-a-0",
+    "example": true,
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. A: What a good film! I really enjoyed it. Did you? B: ___, I didn't like it very much.",
+    "options": [
+      "Actually",
+      "Incidentally"
+    ],
+    "answer": "Actually",
+    "explanation": "Actually introduce información inesperada."
+  },
+  {
+    "id": "gb-3B-a-1",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. A: Why not? B: ___, I thought the plot was completely unbelievable.",
+    "options": [
+      "Basically",
+      "After all"
+    ],
+    "answer": "Basically",
+    "explanation": "Basically introduce el punto más importante."
+  },
+  {
+    "id": "gb-3B-a-2",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. A: I wouldn't call it unbelievable. ___, it wasn't supposed to be a true story.",
+    "options": [
+      "In other words",
+      "In any case"
+    ],
+    "answer": "In any case",
+    "explanation": "In any case: lo anterior importa menos que lo que se dice ahora."
+  },
+  {
+    "id": "gb-3B-a-3",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. B: I know, but it was set in a specific historical period. ___, you can't expect the dialogue to be totally authentic…",
+    "options": [
+      "Otherwise",
+      "Obviously"
+    ],
+    "answer": "Obviously",
+    "explanation": "Obviously introduce un hecho evidente."
+  },
+  {
+    "id": "gb-3B-a-4",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. …you can't expect the dialogue to be totally authentic, ___, nobody knows exactly how people spoke in Roman times…",
+    "options": [
+      "I mean",
+      "on the other hand"
+    ],
+    "answer": "I mean",
+    "explanation": "I mean aclara o da más detalles."
+  },
+  {
+    "id": "gb-3B-a-5",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. …nobody knows exactly how people spoke in Roman times, but ___ the details should be right.",
+    "options": [
+      "besides",
+      "at least"
+    ],
+    "answer": "at least",
+    "explanation": "At least matiza lo dicho o introduce un punto positivo."
+  },
+  {
+    "id": "gb-3B-a-6",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. There were cannons in the battle scene and they weren't invented till a thousand years later! ___, I thought it was a pretty awful film.",
+    "options": [
+      "All in all",
+      "That is to say"
+    ],
+    "answer": "All in all",
+    "explanation": "All in all: teniéndolo todo en cuenta."
+  },
+  {
+    "id": "gb-3B-a-7",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. A: We'll have to agree to disagree then. ___, do you know what time the last bus leaves?",
+    "options": [
+      "By the way",
+      "As a matter of fact"
+    ],
+    "answer": "By the way",
+    "explanation": "By the way cambia de tema."
+  },
+  {
+    "id": "gb-3B-a-8",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. I don't want to miss it. ___, I'll have to get a taxi home.",
+    "options": [
+      "Otherwise",
+      "In any case"
+    ],
+    "answer": "Otherwise",
+    "explanation": "Otherwise: de lo contrario."
+  },
+  {
+    "id": "gb-3B-a-9",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. B: 11.40. Don't worry, we've got plenty of time. ___, I think we've even got time to have something to eat.",
+    "options": [
+      "In fact",
+      "Besides"
+    ],
+    "answer": "In fact",
+    "explanation": "In fact añade información sorprendente."
+  },
+  {
+    "id": "gb-3B-a-10",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct discourse marker. A: Good idea. ___ Italian food, I made a wonderful mushroom risotto last night…",
+    "options": [
+      "As I was saying",
+      "Talking of"
+    ],
+    "answer": "Talking of",
+    "explanation": "Talking of enlaza con lo que se acaba de decir."
+  },
+  {
+    "id": "gb-3B-b-0",
+    "example": true,
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "The film was a box office disaster. ___, it cost more to produce than it made in receipts.",
+    "answer": "That is to say",
+    "explanation": "That is to say introduce una aclaración."
+  },
+  {
+    "id": "gb-3B-b-1",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "A: Did you buy the shoes in the end? B: No, they were too expensive. And ___, I decided that I didn't really like them that much.",
+    "answer": "anyway",
+    "accepted": [
+      "in any case",
+      "besides"
+    ],
+    "explanation": "Anyway / in any case / besides: añade un punto que resta importancia al anterior."
+  },
+  {
+    "id": "gb-3B-b-2",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "I really think you ought to apply for the post of Head of Department. ___ you've got nothing to lose.",
+    "answer": "After all",
+    "accepted": [
+      "I mean"
+    ],
+    "explanation": "After all introduce un argumento que el otro quizá no ha considerado."
+  },
+  {
+    "id": "gb-3B-b-3",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "A: I've just read a brilliant book that Simon lent me. B: ___ Simon, did you know he's moving?",
+    "answer": "Talking of",
+    "accepted": [
+      "Speaking of"
+    ],
+    "explanation": "Talking of / Speaking of enlaza con lo que se acaba de decir."
+  },
+  {
+    "id": "gb-3B-b-4",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "A: How was your day? B: Fine. I finished work earlier than usual. ___, did you remember to get a birthday present for Mum?",
+    "answer": "By the way",
+    "accepted": [
+      "Incidentally"
+    ],
+    "explanation": "By the way / Incidentally cambia de tema."
+  },
+  {
+    "id": "gb-3B-b-5",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "___ salary, you will be paid on the last day of each month, with a bonus in December.",
+    "answer": "As regards",
+    "accepted": [
+      "Regarding"
+    ],
+    "explanation": "As regards / Regarding introduce un tema nuevo."
+  },
+  {
+    "id": "gb-3B-b-6",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "It was a very overcast day, but ___ it didn't rain.",
+    "answer": "at least",
+    "accepted": [
+      "on the other hand"
+    ],
+    "explanation": "At least introduce un punto positivo tras algo negativo."
+  },
+  {
+    "id": "gb-3B-b-7",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible. (Write both expressions separated by a comma.)",
+    "text": "I'm not sure what the best solution is. ___, buying our own place would mean not paying rent, but ___, I'm not sure we can afford a mortgage.",
+    "answer": "On the one hand, on the other hand",
+    "accepted": [
+      "On the one hand on the other hand"
+    ],
+    "explanation": "On the one hand… on the other hand contrapone dos ideas."
+  },
+  {
+    "id": "gb-3B-b-8",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "They've employed me as a troubleshooter – ___, somebody who sorts out any problems.",
+    "answer": "in other words",
+    "accepted": [
+      "that's to say",
+      "that is to say"
+    ],
+    "explanation": "In other words / that's to say: decirlo de otra manera."
+  },
+  {
+    "id": "gb-3B-b-9",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "The food was delicious and the service was excellent. ___, the meal was a great success.",
+    "answer": "All in all",
+    "explanation": "All in all: teniéndolo todo en cuenta."
+  },
+  {
+    "id": "gb-3B-b-10",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "A: Do your wife's parents live near you, then? B: ___, they live in the flat below us. It's not ideal, but it does have some advantages.",
+    "answer": "Actually",
+    "accepted": [
+      "In fact",
+      "As a matter of fact"
+    ],
+    "explanation": "Actually / In fact / As a matter of fact añade información sorprendente."
+  },
+  {
+    "id": "gb-3B-b-11",
+    "unit": "3B",
+    "source": "Student’s Book, Grammar Bank 3B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a discourse marker. Sometimes more than one answer is possible.",
+    "text": "You'd better hurry up with your homework, ___ you won't be able to watch TV tonight.",
+    "answer": "otherwise",
+    "explanation": "Otherwise: de lo contrario."
+  }
+]
