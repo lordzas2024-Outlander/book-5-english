@@ -1,0 +1,5 @@
+[
+{"capability":"code","source":"GitHub lordzas2024-Outlander/book-5-english-actual (TanStack Start app: EnglishLab, StudySession, lib helpers, unit JSON data, tests)","outcome":"migrate","status":"verified","next_action":null},
+{"capability":"schema/records/auth/storage/endpoints/schedules/secrets","source":"none detected","outcome":"not applicable","status":"verified","next_action":null},
+{"capability":"progress persistence","source":"browser localStorage + JSON backup export/import","outcome":"preserved","status":"verified (code and tests; backup import/export not clicked through in browser)","next_action":null}
+]

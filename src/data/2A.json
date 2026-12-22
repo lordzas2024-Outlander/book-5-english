@@ -1,0 +1,1414 @@
+[
+  {
+    "id": "wb-2A-1-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "hit: The players always ___ (sl…) each other on the back when someone scores a goal.",
+    "answer": "slap",
+    "explanation": "Slap: dar una palmada."
+  },
+  {
+    "id": "wb-2A-1-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "run quickly: At lunchtime, the children always ___ (ru…) to the school canteen to be first in the queue.",
+    "answer": "rush",
+    "explanation": "Rush: correr, precipitarse."
+  },
+  {
+    "id": "wb-2A-1-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "boiling continuously: There's always something ___ (bu…) ___ (aw…) in a pot on the stove at my grandparents' house.",
+    "answer": "bubbling away",
+    "explanation": "Bubble away: hervir a fuego lento."
+  },
+  {
+    "id": "wb-2A-1-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "take quickly: When I was little, I used to ___ (gr…) my mother's hand if we came across a big dog in the street.",
+    "answer": "grab",
+    "explanation": "Grab: agarrar rápidamente."
+  },
+  {
+    "id": "wb-2A-1-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "creating by mixing together: My aunt is always ___ (con…) different kinds of recipes out of whatever she can find in the fridge.",
+    "answer": "concocting",
+    "explanation": "Concoct: inventar mezclando ingredientes."
+  },
+  {
+    "id": "wb-2A-1-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "imagine: If I'm feeling anxious, I try to ___ (pic…) a long beach with white sand, and I soon calm down.",
+    "answer": "picture",
+    "explanation": "Picture: imaginar, visualizar."
+  },
+  {
+    "id": "wb-2A-1-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 1",
+    "type": "gap",
+    "question": "Complete the sentences with the synonym of the bold word (the first letters are given).",
+    "text": "jump: Whenever my boss calls us, he expects us to ___ (le…) from our seats to go and see what he wants.",
+    "answer": "leap",
+    "explanation": "Leap: saltar, levantarse de un salto."
+  },
+  {
+    "id": "wb-2A-2a-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "I «'d been hiding in the bushes» for over an hour before I realized that everyone else had gone home. → ___",
+    "answer": "✓",
+    "accepted": [
+      "correct",
+      "right",
+      "v",
+      "yes",
+      "✔"
+    ],
+    "explanation": "Past perfect continuous: acción en curso antes de otro momento pasado."
+  },
+  {
+    "id": "wb-2A-2a-2",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "My brother «climbed a tree» when he slipped and fell. → ___",
+    "answer": "was climbing",
+    "explanation": "Acción en curso interrumpida por otra: was climbing."
+  },
+  {
+    "id": "wb-2A-2a-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "I wasn't surprised when my car broke down – «it had made a funny noise» all morning. → ___",
+    "answer": "it had been making",
+    "explanation": "Past perfect continuous para un ruido continuo anterior."
+  },
+  {
+    "id": "wb-2A-2a-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "Most days we rode our bikes to school, but «sometimes we were catching the bus». → ___",
+    "answer": "sometimes we caught",
+    "accepted": [
+      "sometimes we used to catch",
+      "sometimes we would catch"
+    ],
+    "explanation": "Hábito pasado: caught / used to catch / would catch."
+  },
+  {
+    "id": "wb-2A-2a-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "I'll never forget the day «my father used to forget to pick me up» from school. → ___",
+    "answer": "my father forgot to pick me up",
+    "accepted": [
+      "my father forgot to pick me up from school"
+    ],
+    "explanation": "Un hecho concreto de un día: pasado simple."
+  },
+  {
+    "id": "wb-2A-2a-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "When we were kids, «our parents would give us a packed lunch» and send us out to play for the day. → ___",
+    "answer": "✓",
+    "accepted": [
+      "correct",
+      "right",
+      "v",
+      "yes",
+      "✔"
+    ],
+    "explanation": "Would expresa hábito pasado; correcto."
+  },
+  {
+    "id": "wb-2A-2a-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "«Anisa's grandparents would live» in an old farmhouse in the heart of the countryside. → ___",
+    "answer": "Anisa's grandparents lived",
+    "accepted": [
+      "Anisa's grandparents used to live",
+      "Anisa’s grandparents lived",
+      "Anisa’s grandparents used to live"
+    ],
+    "explanation": "Would no se usa con verbos de estado como live: lived / used to live."
+  },
+  {
+    "id": "wb-2A-2a-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "«Matt was always losing his glasses» when he was younger. → ___",
+    "answer": "✓",
+    "accepted": [
+      "correct",
+      "right",
+      "v",
+      "yes",
+      "✔"
+    ],
+    "explanation": "Was always + -ing: queja sobre un hábito pasado; correcto."
+  },
+  {
+    "id": "wb-2A-2a-9",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "When we got home from school that evening, «our parents still decorated the hall». → ___",
+    "answer": "our parents were still decorating",
+    "explanation": "Acción en curso en un momento pasado: past continuous."
+  },
+  {
+    "id": "wb-2A-2a-10",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2a",
+    "type": "gap",
+    "question": "Right (✓) or wrong (✗)? If the highlighted phrase is correct, write ✓. If not, write the corrected phrase.",
+    "text": "I burst into tears when I saw «what had happened to my sticker collection». → ___",
+    "answer": "✓",
+    "accepted": [
+      "correct",
+      "right",
+      "v",
+      "yes",
+      "✔"
+    ],
+    "explanation": "Past perfect para lo ocurrido antes de verlo; correcto."
+  },
+  {
+    "id": "wb-2A-2b-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. My little sister was sitting on the side of the pool when she suddenly ___ in.",
+    "options": [
+      "fell",
+      "used to fall",
+      "was falling",
+      "All three are possible"
+    ],
+    "answer": "fell",
+    "explanation": "Hecho puntual en pasado: pasado simple."
+  },
+  {
+    "id": "wb-2A-2b-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. We ___ on holiday to the same place every year when I was a kid.",
+    "options": [
+      "used to go",
+      "went",
+      "would go",
+      "All three are possible"
+    ],
+    "answer": "All three are possible",
+    "explanation": "Hábito pasado: las tres formas valen."
+  },
+  {
+    "id": "wb-2A-2b-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. Hassan isn't looking forward to his first day as a security guard – he isn't used to ___ at night.",
+    "options": [
+      "work",
+      "working",
+      "works",
+      "All three are possible"
+    ],
+    "answer": "working",
+    "explanation": "Be used to + -ing: estar acostumbrado a."
+  },
+  {
+    "id": "wb-2A-2b-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. When I got to the airport, I realized that I ___ my passport at home.",
+    "options": [
+      "had been leaving",
+      "had left",
+      "was leaving",
+      "All three are possible"
+    ],
+    "answer": "had left",
+    "explanation": "Past perfect: acción anterior terminada."
+  },
+  {
+    "id": "wb-2A-2b-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. When I lived in Paris, I ___ breakfast in a café.",
+    "options": [
+      "always had",
+      "would always have",
+      "always used to have",
+      "All three are possible"
+    ],
+    "answer": "All three are possible",
+    "explanation": "Hábito pasado: las tres formas valen."
+  },
+  {
+    "id": "wb-2A-2b-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. I felt terribly guilty when I saw what I ___.",
+    "options": [
+      "did",
+      "had been doing",
+      "had done",
+      "All three are possible"
+    ],
+    "answer": "had done",
+    "explanation": "Past perfect: lo hecho antes de sentirse culpable."
+  },
+  {
+    "id": "wb-2A-2b-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. Rob had a shower as soon as he got home because he ___.",
+    "options": [
+      "jogged",
+      "had been jogging",
+      "had jogged",
+      "All three are possible"
+    ],
+    "answer": "had been jogging",
+    "explanation": "Past perfect continuous: causa continua anterior."
+  },
+  {
+    "id": "wb-2A-2b-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. There ___ a bus stop on the corner of my street, but recently they moved it.",
+    "options": [
+      "used to be",
+      "were",
+      "would be",
+      "All three are possible"
+    ],
+    "answer": "used to be",
+    "explanation": "Estado pasado: used to be (no would con verbos de estado)."
+  },
+  {
+    "id": "wb-2A-2b-9",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. Emma can't get used to ___ with her parents again after having her own flat.",
+    "options": [
+      "lived",
+      "live",
+      "living",
+      "All three are possible"
+    ],
+    "answer": "living",
+    "explanation": "Get used to + -ing."
+  },
+  {
+    "id": "wb-2A-2b-10",
+    "unit": "2A",
+    "source": "Workbook 2A, p.12, ej. 2b",
+    "type": "choice",
+    "question": "Choose the correct form. Choose 'All three are possible' if all three forms are possible. In the summer, my dad ___ us all ice creams after school.",
+    "options": [
+      "bought",
+      "used to buy",
+      "would buy",
+      "All three are possible"
+    ],
+    "answer": "All three are possible",
+    "explanation": "Hábito pasado: las tres formas valen."
+  },
+  {
+    "id": "wb-2A-2c-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "When I was little, I ___ (share) a bedroom with my sister, Catherine.",
+    "answer": "shared",
+    "accepted": [
+      "used to share"
+    ],
+    "explanation": "Estado pasado: shared / used to share."
+  },
+  {
+    "id": "wb-2A-2c-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "As I was eight years her junior, I obviously ___ (go) to bed earlier than her.",
+    "answer": "went",
+    "accepted": [
+      "used to go",
+      "would go"
+    ],
+    "explanation": "Hábito pasado: went / used to go / would go."
+  },
+  {
+    "id": "wb-2A-2c-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "As soon as I ___ (clean) my teeth, my mum used to lie on my sister's bed and sing me nursery rhymes.",
+    "answer": "had cleaned",
+    "accepted": [
+      "'d cleaned",
+      "’d cleaned"
+    ],
+    "explanation": "Past perfect: acción anterior a la de mi madre."
+  },
+  {
+    "id": "wb-2A-2c-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...my mum ___ (lie) on my sister's bed and sing me nursery rhymes until I fell asleep.",
+    "answer": "used to lie",
+    "accepted": [
+      "would lie"
+    ],
+    "explanation": "Hábito pasado: used to lie / would lie."
+  },
+  {
+    "id": "wb-2A-2c-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...and sing me nursery rhymes until I ___ (fall) asleep.",
+    "answer": "fell",
+    "accepted": [
+      "had fallen"
+    ],
+    "explanation": "Pasado simple o past perfect tras until."
+  },
+  {
+    "id": "wb-2A-2c-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "One night when my mum ___ (sing) for about five minutes, she suddenly stopped and stood up.",
+    "answer": "had been singing",
+    "explanation": "Past perfect continuous: acción en curso antes de parar."
+  },
+  {
+    "id": "wb-2A-2c-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...she suddenly ___ (stop) and stood up.",
+    "answer": "stopped",
+    "explanation": "Pasado simple: acción puntual."
+  },
+  {
+    "id": "wb-2A-2c-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...she suddenly stopped and ___ (stand) up.",
+    "answer": "stood",
+    "explanation": "Pasado simple irregular: stand → stood."
+  },
+  {
+    "id": "wb-2A-2c-9",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "I ___ (look) over at her and saw that she was staring at something.",
+    "answer": "looked",
+    "explanation": "Pasado simple: acción puntual."
+  },
+  {
+    "id": "wb-2A-2c-10",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...and saw that she ___ (stare) at something on the wall above my head.",
+    "answer": "was staring",
+    "explanation": "Past continuous: acción en curso en ese momento."
+  },
+  {
+    "id": "wb-2A-2c-11",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "Without raising her voice, she ___ (tell) me very gently to go downstairs.",
+    "answer": "told",
+    "explanation": "Pasado simple: tell → told."
+  },
+  {
+    "id": "wb-2A-2c-12",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...to go downstairs where my dad ___ (watch) TV.",
+    "answer": "was watching",
+    "explanation": "Past continuous: acción en curso."
+  },
+  {
+    "id": "wb-2A-2c-13",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "The next morning, she told me she ___ (see) a big, hairy spider climb out of the air grille.",
+    "answer": "had seen",
+    "explanation": "Past perfect: anterior a told me."
+  },
+  {
+    "id": "wb-2A-2c-14",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with the correct form of the verb in brackets. Use a narrative tense or would / used to. More than one answer may be possible.",
+    "text": "...and she ___ (send) me downstairs while she got rid of it.",
+    "answer": "had sent",
+    "explanation": "Past perfect: anterior a told me."
+  },
+  {
+    "id": "wb-2A-3a-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "achieve → ___",
+    "answer": "achievement",
+    "explanation": "Sustantivo abstracto de «achieve»: achievement."
+  },
+  {
+    "id": "wb-2A-3a-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "adult → ___",
+    "answer": "adulthood",
+    "explanation": "Sustantivo abstracto de «adult»: adulthood."
+  },
+  {
+    "id": "wb-2A-3a-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "possible → ___",
+    "answer": "possibility",
+    "explanation": "Sustantivo abstracto de «possible»: possibility."
+  },
+  {
+    "id": "wb-2A-3a-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "improve → ___",
+    "answer": "improvement",
+    "explanation": "Sustantivo abstracto de «improve»: improvement."
+  },
+  {
+    "id": "wb-2A-3a-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "frustrate → ___",
+    "answer": "frustration",
+    "explanation": "Sustantivo abstracto de «frustrate»: frustration."
+  },
+  {
+    "id": "wb-2A-3a-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "relation → ___",
+    "answer": "relationship",
+    "explanation": "Sustantivo abstracto de «relation»: relationship."
+  },
+  {
+    "id": "wb-2A-3a-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "excite → ___",
+    "answer": "excitement",
+    "explanation": "Sustantivo abstracto de «excite»: excitement."
+  },
+  {
+    "id": "wb-2A-3a-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "kind → ___",
+    "answer": "kindness",
+    "explanation": "Sustantivo abstracto de «kind»: kindness."
+  },
+  {
+    "id": "wb-2A-3a-9",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "disappoint → ___",
+    "answer": "disappointment",
+    "explanation": "Sustantivo abstracto de «disappoint»: disappointment."
+  },
+  {
+    "id": "wb-2A-3a-10",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "partner → ___",
+    "answer": "partnership",
+    "explanation": "Sustantivo abstracto de «partner»: partnership."
+  },
+  {
+    "id": "wb-2A-3a-11",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "generous → ___",
+    "answer": "generosity",
+    "explanation": "Sustantivo abstracto de «generous»: generosity."
+  },
+  {
+    "id": "wb-2A-3a-12",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "imagine → ___",
+    "answer": "imagination",
+    "explanation": "Sustantivo abstracto de «imagine»: imagination."
+  },
+  {
+    "id": "wb-2A-3a-13",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "free → ___",
+    "answer": "freedom",
+    "explanation": "Sustantivo abstracto de «free»: freedom."
+  },
+  {
+    "id": "wb-2A-3a-14",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "tempt → ___",
+    "answer": "temptation",
+    "explanation": "Sustantivo abstracto de «tempt»: temptation."
+  },
+  {
+    "id": "wb-2A-3a-15",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "aware → ___",
+    "answer": "awareness",
+    "explanation": "Sustantivo abstracto de «aware»: awareness."
+  },
+  {
+    "id": "wb-2A-3a-16",
+    "unit": "2A",
+    "source": "Workbook 2A, p.13, ej. 3a",
+    "type": "gap",
+    "question": "Write the abstract noun of the word.",
+    "text": "happy → ___",
+    "answer": "happiness",
+    "explanation": "Sustantivo abstracto de «happy»: happiness."
+  },
+  {
+    "id": "wb-2A-3b-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "They met at primary school and their ___ has lasted for 20 years. (friend)",
+    "answer": "friendship",
+    "explanation": "Formación de sustantivo abstracto: friendship."
+  },
+  {
+    "id": "wb-2A-3b-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "In many communities around the world, the older generation is respected for their ___. (wise)",
+    "answer": "wisdom",
+    "explanation": "Formación de sustantivo abstracto: wisdom."
+  },
+  {
+    "id": "wb-2A-3b-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "There were lots of kids of my age in my ___ when I was growing up. (neighbour)",
+    "answer": "neighbourhood",
+    "explanation": "Formación de sustantivo abstracto: neighbourhood."
+  },
+  {
+    "id": "wb-2A-3b-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "Ruth tried to hide the ___ in her eyes as she left the house forever. (sad)",
+    "answer": "sadness",
+    "explanation": "Formación de sustantivo abstracto: sadness."
+  },
+  {
+    "id": "wb-2A-3b-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "We had a big family ___ for my dad's 80th birthday. (celebrate)",
+    "answer": "celebration",
+    "explanation": "Formación de sustantivo abstracto: celebration."
+  },
+  {
+    "id": "wb-2A-3b-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "I must remember to renew my gym ___ before the end of the month. (member)",
+    "answer": "membership",
+    "explanation": "Formación de sustantivo abstracto: membership."
+  },
+  {
+    "id": "wb-2A-3b-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "My grandmother will be staying in a nursing home until she has fully recovered from her ___. (ill)",
+    "answer": "illness",
+    "explanation": "Formación de sustantivo abstracto: illness."
+  },
+  {
+    "id": "wb-2A-3b-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "We dread our history lectures because every week we nearly die of ___. (bored)",
+    "answer": "boredom",
+    "explanation": "Formación de sustantivo abstracto: boredom."
+  },
+  {
+    "id": "wb-2A-3b-9",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "Young children show great ___ about the world they live in. (curious)",
+    "answer": "curiosity",
+    "explanation": "Formación de sustantivo abstracto: curiosity."
+  },
+  {
+    "id": "wb-2A-3b-10",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "We all looked at Hannah in ___ when she announced that she was resigning. (amaze)",
+    "answer": "amazement",
+    "explanation": "Formación de sustantivo abstracto: amazement."
+  },
+  {
+    "id": "wb-2A-3e-1",
+    "example": true,
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "Rosie's face burned with ___ when the teacher caught her cheating. (ashamed)",
+    "answer": "shame",
+    "explanation": "Sustantivo abstracto: shame."
+  },
+  {
+    "id": "wb-2A-3e-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "It's important to be able to express ___ without losing your temper. (angry)",
+    "answer": "anger",
+    "explanation": "Sustantivo abstracto: anger."
+  },
+  {
+    "id": "wb-2A-3e-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "Children's lives are in ___ every time they cross the road outside the school. (dangerous)",
+    "answer": "danger",
+    "explanation": "Sustantivo abstracto: danger."
+  },
+  {
+    "id": "wb-2A-3e-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "The intense ___ between the two communities eventually resulted in violence. (hate)",
+    "answer": "hatred",
+    "explanation": "Sustantivo abstracto: hatred."
+  },
+  {
+    "id": "wb-2A-3e-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "The whole country mourned the ___ of the former president. (dead)",
+    "answer": "death",
+    "explanation": "Sustantivo abstracto: death."
+  },
+  {
+    "id": "wb-2A-3e-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "There is a ___ among some young people that education is a waste of time. (believe)",
+    "answer": "belief",
+    "explanation": "Sustantivo abstracto: belief."
+  },
+  {
+    "id": "wb-2A-3e-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "Jack felt a real sense of ___ after his best friend emigrated to Australia. (lose)",
+    "answer": "loss",
+    "explanation": "Sustantivo abstracto: loss."
+  },
+  {
+    "id": "wb-2A-3e-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3e",
+    "type": "gap",
+    "question": "Complete the sentences with the abstract noun of the word in brackets.",
+    "text": "The teacher forgot my name again. Honestly – he's got a terrible ___. (remember)",
+    "answer": "memory",
+    "explanation": "Sustantivo abstracto: memory."
+  },
+  {
+    "id": "wb-2A-3f-1",
+    "example": true,
+    "struck": [
+      "belief, bread is not the best food to give to birds."
+    ],
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. Contrary to popular ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "belief, bread is not the best food to give to birds.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-2",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. It must be a serious ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "relationship – they're talking about marriage!",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-3",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. There's a strong ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "possibility it'll rain tomorrow.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-4",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. To my complete ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "amazement, my old teachers remembered me.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-5",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. My little brother has a very vivid ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "imagination and gets scared very easily.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-6",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. I'm so very sorry for your terrible ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "loss – let me know if there's anything I can do.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-7",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. It was a huge ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "disappointment when the party was cancelled.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "wb-2A-3f-8",
+    "unit": "2A",
+    "source": "Workbook 2A, p.14, ej. 3f",
+    "type": "choice",
+    "question": "Match the sentence halves. There's no immediate ___",
+    "options": [
+      "amazement, my old teachers remembered me.",
+      "belief, bread is not the best food to give to birds.",
+      "imagination and gets scared very easily.",
+      "loss – let me know if there's anything I can do.",
+      "possibility it'll rain tomorrow.",
+      "danger, but we need to be careful.",
+      "relationship – they're talking about marriage!",
+      "disappointment when the party was cancelled."
+    ],
+    "answer": "danger, but we need to be careful.",
+    "explanation": "Colocación con sustantivo abstracto."
+  },
+  {
+    "id": "gb-2A-a-1",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. When I came into the room, my aunt ___ with her back to me.",
+    "options": [
+      "sat",
+      "was sitting",
+      "Both"
+    ],
+    "answer": "was sitting",
+    "explanation": "Pasado continuo para describir la escena."
+  },
+  {
+    "id": "gb-2A-a-2",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. When she turned round, I could see that she ___.",
+    "options": [
+      "had been crying",
+      "had cried",
+      "Both"
+    ],
+    "answer": "had been crying",
+    "explanation": "Acción previa prolongada con huella visible."
+  },
+  {
+    "id": "gb-2A-a-3",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. Our grandmother ___ a surprise waiting for us when we visited.",
+    "options": [
+      "always used to have",
+      "would always have",
+      "Both"
+    ],
+    "answer": "Both",
+    "explanation": "Hábito pasado con referencia temporal: ambas."
+  },
+  {
+    "id": "gb-2A-a-4",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. My sister ___ on her own, ...",
+    "options": [
+      "used to live",
+      "would live",
+      "Both"
+    ],
+    "answer": "used to live",
+    "explanation": "Estado pasado: would no se usa con estados."
+  },
+  {
+    "id": "gb-2A-a-5",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. ... but then she ___ a flat with her boyfriend.",
+    "options": [
+      "was buying",
+      "bought",
+      "Both"
+    ],
+    "answer": "bought",
+    "explanation": "Acción puntual: pasado simple."
+  },
+  {
+    "id": "gb-2A-a-6",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. My brother ___ at all like my father, but now he does.",
+    "options": [
+      "didn't use to look",
+      "wouldn't look",
+      "Both"
+    ],
+    "answer": "didn't use to look",
+    "explanation": "Estado: solo used to."
+  },
+  {
+    "id": "gb-2A-a-7",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. When I was small, I ___ into trouble at school...",
+    "options": [
+      "was always getting",
+      "always used to get",
+      "Both"
+    ],
+    "answer": "Both",
+    "explanation": "always + continuo o used to: hábito."
+  },
+  {
+    "id": "gb-2A-a-8",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. ... and my parents ___ me by not letting me play with my friends at the weekend.",
+    "options": [
+      "used to punish",
+      "would punish",
+      "Both"
+    ],
+    "answer": "Both",
+    "explanation": "Acción repetida: ambas."
+  },
+  {
+    "id": "gb-2A-a-9",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. Suddenly, we heard a tremendous bang and we saw that a car ___ into a tree...",
+    "options": [
+      "crashed",
+      "had crashed",
+      "Both"
+    ],
+    "answer": "had crashed",
+    "explanation": "Acción anterior: pasado perfecto."
+  },
+  {
+    "id": "gb-2A-a-10",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. a",
+    "type": "choice",
+    "question": "Circle the correct form, or choose 'Both' if both are possible. ... and petrol ___ onto the road.",
+    "options": [
+      "poured",
+      "was pouring",
+      "Both"
+    ],
+    "answer": "was pouring",
+    "explanation": "Acción en curso."
+  },
+  {
+    "id": "gb-2A-b-1",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "we children often ___ (spend) weekends at her flat.",
+    "answer": "would spend",
+    "explanation": "Hábito pasado.",
+    "accepted": [
+      "used to spend",
+      "spent"
+    ]
+  },
+  {
+    "id": "gb-2A-b-2",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "My grandfather ___ (die) a couple of years earlier.",
+    "answer": "had died",
+    "explanation": "Anterior al relato: pasado perfecto."
+  },
+  {
+    "id": "gb-2A-b-3",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "as my grandmother ___ (cook) special meals for us",
+    "answer": "would cook",
+    "explanation": "Hábito pasado.",
+    "accepted": [
+      "used to cook",
+      "cooked"
+    ]
+  },
+  {
+    "id": "gb-2A-b-4",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "and ___ (take) us for lovely walks in Regent's Park",
+    "answer": "would take",
+    "explanation": "Hábito pasado.",
+    "accepted": [
+      "used to take",
+      "took"
+    ]
+  },
+  {
+    "id": "gb-2A-b-5",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "when she ___ (invite) me to stay with her on my own",
+    "answer": "invited",
+    "explanation": "Acción puntual."
+  },
+  {
+    "id": "gb-2A-b-6",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "after lunch, my grandmother ___ (go) for her rest.",
+    "answer": "went",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-7",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "I ___ (try) to sleep too, but I couldn't",
+    "answer": "tried",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-8",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "so after a while I ___ (get up)",
+    "answer": "got up",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-9",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "and ___ (decide) to explore the flat.",
+    "answer": "decided",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-10",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "I was convinced that my grandmother ___ (sleep).",
+    "answer": "was sleeping",
+    "explanation": "Acción en curso."
+  },
+  {
+    "id": "gb-2A-b-11",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "The room I most ___ (want) to explore was my grandfather's study",
+    "answer": "wanted",
+    "explanation": "Verbo de estado: pasado simple."
+  },
+  {
+    "id": "gb-2A-b-12",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "because she ___ (tell) me not to go in there.",
+    "answer": "had told",
+    "explanation": "Anterior: pasado perfecto."
+  },
+  {
+    "id": "gb-2A-b-13",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "I ___ (climb) onto the chair",
+    "answer": "climbed",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-14",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "and ___ (see) on the desk a green pen",
+    "answer": "saw",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-15",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "I ___ (ask) my parents for a real pen for a long time",
+    "answer": "had been asking",
+    "explanation": "Acción prolongada anterior."
+  },
+  {
+    "id": "gb-2A-b-16",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "but they ___ (refuse), foreseeing the mess",
+    "answer": "had refused",
+    "explanation": "Anterior: pasado perfecto.",
+    "accepted": [
+      "had always refused"
+    ]
+  },
+  {
+    "id": "gb-2A-b-17",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "At that moment, I ___ (hear) my grandmother's voice",
+    "answer": "heard",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-18",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "To my horror, I ___ (realize) that my grandmother",
+    "answer": "realized",
+    "explanation": "Acción principal.",
+    "accepted": [
+      "realised"
+    ]
+  },
+  {
+    "id": "gb-2A-b-19",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "that my grandmother ___ (get up)",
+    "answer": "had got up",
+    "explanation": "Anterior: pasado perfecto.",
+    "accepted": [
+      "had gotten up"
+    ]
+  },
+  {
+    "id": "gb-2A-b-20",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "and ___ (come) towards the study.",
+    "answer": "was coming",
+    "explanation": "Acción en curso."
+  },
+  {
+    "id": "gb-2A-b-21",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "Two seconds later, she ___ (open) the door.",
+    "answer": "opened",
+    "explanation": "Acción principal."
+  },
+  {
+    "id": "gb-2A-b-22",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "the awful feeling of shame that she ___ (catch) me",
+    "answer": "had caught",
+    "explanation": "Anterior al sentimiento."
+  },
+  {
+    "id": "gb-2A-b-23",
+    "unit": "2A",
+    "source": "Student’s Book, Grammar Bank 2A, ej. b",
+    "type": "gap",
+    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
+    "text": "doing something that she ___ (forbid) me to do.",
+    "answer": "had forbidden",
+    "explanation": "Anterior: pasado perfecto."
+  }
+]

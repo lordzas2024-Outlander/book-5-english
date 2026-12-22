@@ -1,0 +1,1288 @@
+[
+  {
+    "id": "wb-2B-1-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «s» in steady / sarcastic",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "S (same)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-2",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «i» in wise / wisdom",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "D (different)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «aw» in lawyer / prawn",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "D (different)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «ir» in thirst / circle",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "S (same)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «wh» in whatever / whom",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "D (different)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «j» in objective / judge",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "S (same)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «h» in exhausted / comprehensive",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "D (different)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «ch» in choice / choir",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "D (different)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-9",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «wor» in workforce / worldwide",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "S (same)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-1-10",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 1a",
+    "type": "choice",
+    "question": "Do the bold letters have the same (S) or different (D) pronunciation in the two words? «ow» in allow / below",
+    "options": [
+      "S (same)",
+      "D (different)"
+    ],
+    "answer": "D (different)",
+    "explanation": "Según el Answer Key del Workbook."
+  },
+  {
+    "id": "wb-2B-2a-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. This is a delicious cake. Did you make it ___?",
+    "options": [
+      "you",
+      "your",
+      "yourself"
+    ],
+    "answer": "yourself",
+    "explanation": "Pronombre reflexivo: lo hiciste tú mismo."
+  },
+  {
+    "id": "wb-2B-2a-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. ___ needs to listen to both sides of the story in order to find out the truth.",
+    "options": [
+      "One",
+      "We",
+      "You"
+    ],
+    "answer": "One",
+    "explanation": "One + verbo en 3.ª persona (needs)."
+  },
+  {
+    "id": "wb-2B-2a-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. Two of my friends aren't talking to ___ because they've had a big argument.",
+    "options": [
+      "each other",
+      "ourselves",
+      "themselves"
+    ],
+    "answer": "each other",
+    "explanation": "Each other: acción recíproca."
+  },
+  {
+    "id": "wb-2B-2a-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. As soon as he woke up, Yusuf ___ and left the house.",
+    "options": [
+      "washed and dressed",
+      "washed and dressed himself",
+      "washed and dressed yourself"
+    ],
+    "answer": "washed and dressed",
+    "explanation": "Wash y dress no necesitan reflexivo en acciones habituales."
+  },
+  {
+    "id": "wb-2B-2a-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. The receptionist accompanied us to the meeting and said we should help ___ to tea and coffee.",
+    "options": [
+      "ourselves",
+      "us",
+      "herself"
+    ],
+    "answer": "ourselves",
+    "explanation": "Help yourself/ourselves: servirse."
+  },
+  {
+    "id": "wb-2B-2a-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. One has an obligation to ___ friends, and it's important not to let them down.",
+    "options": [
+      "ones",
+      "one's",
+      "ones'"
+    ],
+    "answer": "one's",
+    "explanation": "Posesivo de one: one's."
+  },
+  {
+    "id": "wb-2B-2a-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. When a guest leaves ___ room, we recommend locking the door.",
+    "options": [
+      "your",
+      "our",
+      "their"
+    ],
+    "answer": "their",
+    "explanation": "Their para un sujeto singular indefinido."
+  },
+  {
+    "id": "wb-2B-2a-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2a",
+    "type": "choice",
+    "question": "Choose the correct answer. I much prefer travelling ___.",
+    "options": [
+      "by my own",
+      "by myself",
+      "on myself"
+    ],
+    "answer": "by myself",
+    "explanation": "By myself: sin compañía."
+  },
+  {
+    "id": "wb-2B-2b-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: Who hasn't handed in ___ homework? B: Me. Sorry. Here it is.",
+    "answer": "their",
+    "explanation": "Their: posesivo para un sujeto indefinido."
+  },
+  {
+    "id": "wb-2B-2b-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: What a gorgeous dress! Where did you get it? B: Well, actually, I made it ___.",
+    "answer": "myself",
+    "explanation": "Myself: lo hice yo misma."
+  },
+  {
+    "id": "wb-2B-2b-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: Why isn't Judy with Pete tonight? B: They're not going out with ___ any more.",
+    "answer": "each other",
+    "explanation": "Each other: recíproco."
+  },
+  {
+    "id": "wb-2B-2b-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: What do you think about climate change? B: In my opinion, it's about time ___ started taking it seriously.",
+    "answer": "we",
+    "explanation": "It's about time + sujeto + pasado."
+  },
+  {
+    "id": "wb-2B-2b-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: I've just been promoted! B: Well done! You must be really proud of ___!",
+    "answer": "yourself",
+    "explanation": "Yourself: reflexivo de you."
+  },
+  {
+    "id": "wb-2B-2b-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: Why don't you join the army? B: I don't know. ___ say it's really tough.",
+    "answer": "They",
+    "explanation": "They say: se dice que."
+  },
+  {
+    "id": "wb-2B-2b-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: Who's Grace going round Europe with? B: No one. She's going by ___.",
+    "answer": "herself",
+    "explanation": "By herself: sola."
+  },
+  {
+    "id": "wb-2B-2b-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.15, ej. 2b",
+    "type": "gap",
+    "question": "Complete the conversations with a suitable pronoun.",
+    "text": "A: People say ___ shouldn't stay in a draught. B: Rubbish! There's nothing wrong with a bit of fresh air.",
+    "answer": "you",
+    "explanation": "You impersonal: uno."
+  },
+  {
+    "id": "wb-2B-2c-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "___ takes me ages to get to work, although it's only a few miles from my house to the office.",
+    "answer": "It",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "...takes me ages to get to work, although ___'s only a few miles from my house to the office.",
+    "answer": "it",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "___ isn't too much traffic on the roads when I leave home.",
+    "answer": "There",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "...but ___'s impossible to park by the time I reach the city centre.",
+    "answer": "it",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "___ are always loads of cars driving around looking for a parking space.",
+    "answer": "There",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "...and these days ___ are a few car parks, but they're really expensive.",
+    "answer": "there",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "___ used to be a company bus, but they stopped it.",
+    "answer": "There",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "...they stopped it because ___ were only a few of us that used it.",
+    "answer": "there",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-9",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "___'s all right for those people with a motorbike.",
+    "answer": "It",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-2c-10",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 2c",
+    "type": "gap",
+    "question": "Complete the text with it or there.",
+    "text": "...but ___'s really frustrating for us car drivers!",
+    "answer": "it",
+    "explanation": "There + be: existencia. It + be: sujeto formal o lugar/tiempo/sensación."
+  },
+  {
+    "id": "wb-2B-3a-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. To my ___ amazement, I got the job!",
+    "options": [
+      "complete",
+      "full"
+    ],
+    "answer": "complete",
+    "explanation": "Complete amazement."
+  },
+  {
+    "id": "wb-2B-3a-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. Doing an internship abroad can be a good ___ move.",
+    "options": [
+      "career",
+      "job"
+    ],
+    "answer": "career",
+    "explanation": "Career move."
+  },
+  {
+    "id": "wb-2B-3a-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. My brother has been suffering from ___ health for the last few years.",
+    "options": [
+      "sick",
+      "ill"
+    ],
+    "answer": "ill",
+    "explanation": "Ill health."
+  },
+  {
+    "id": "wb-2B-3a-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. My uncle has a ___ temper, but he doesn't stay angry for long.",
+    "options": [
+      "fast",
+      "quick"
+    ],
+    "answer": "quick",
+    "explanation": "Quick temper."
+  },
+  {
+    "id": "wb-2B-3a-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. I had another piece of cake because I didn't want to ___ my grandmother's feelings.",
+    "options": [
+      "damage",
+      "hurt"
+    ],
+    "answer": "hurt",
+    "explanation": "Hurt someone's feelings."
+  },
+  {
+    "id": "wb-2B-3a-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. Rosie has a high-powered job, so she's ___ a lot of pressure at the moment.",
+    "options": [
+      "below",
+      "under"
+    ],
+    "answer": "under",
+    "explanation": "Under pressure."
+  },
+  {
+    "id": "wb-2B-3a-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. They didn't have any money and were living in ___ poverty.",
+    "options": [
+      "deep",
+      "abject"
+    ],
+    "answer": "abject",
+    "explanation": "Abject poverty."
+  },
+  {
+    "id": "wb-2B-3a-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. I've got a ___ relative in Canada, but I've never met her.",
+    "options": [
+      "distant",
+      "remote"
+    ],
+    "answer": "distant",
+    "explanation": "Distant relative."
+  },
+  {
+    "id": "wb-2B-3a-9",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. We haven't booked accommodation yet, but we have ___ itinerary.",
+    "options": [
+      "an approximate",
+      "a rough"
+    ],
+    "answer": "a rough",
+    "explanation": "A rough itinerary."
+  },
+  {
+    "id": "wb-2B-3a-10",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3a",
+    "type": "choice",
+    "question": "Choose the correct word or phrase to complete the collocation. Can I ask you some questions? It'll only take a ___ of minutes.",
+    "options": [
+      "couple",
+      "pair"
+    ],
+    "answer": "couple",
+    "explanation": "A couple of minutes."
+  },
+  {
+    "id": "wb-2B-3b-1",
+    "example": true,
+    "struck": [
+      "up an excuse for why he didn't attend the lesson."
+    ],
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. The student decided to make ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "up an excuse for why he didn't attend the lesson.",
+    "explanation": "Make up an excuse: inventar una excusa."
+  },
+  {
+    "id": "wb-2B-3b-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. Tony wants to put ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "together a list of things we need for our holiday.",
+    "explanation": "Put together: preparar, elaborar."
+  },
+  {
+    "id": "wb-2B-3b-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. We've decided to put ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "off our wedding until next year.",
+    "explanation": "Put off: aplazar."
+  },
+  {
+    "id": "wb-2B-3b-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. He expects his employees to carry ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "out his instructions exactly as he says.",
+    "explanation": "Carry out: llevar a cabo."
+  },
+  {
+    "id": "wb-2B-3b-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. Evie spent all afternoon going ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "round the shops, but didn't find anything to buy.",
+    "explanation": "Go round the shops: dar una vuelta por las tiendas."
+  },
+  {
+    "id": "wb-2B-3b-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. We have to dress ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "up for the party – the theme is Star Wars.",
+    "explanation": "Dress up: disfrazarse, arreglarse."
+  },
+  {
+    "id": "wb-2B-3b-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. My colleague came ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "up with a brilliant name for our new product.",
+    "explanation": "Come up with: idear."
+  },
+  {
+    "id": "wb-2B-3b-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. The recipe looked hard, but it turned ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "out to be quite easy to make.",
+    "explanation": "Turn out: resultar."
+  },
+  {
+    "id": "wb-2B-3b-9",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. Lara was laid ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "off when the shop closed.",
+    "explanation": "Be laid off: ser despedido por reducción de plantilla."
+  },
+  {
+    "id": "wb-2B-3b-10",
+    "unit": "2B",
+    "source": "Workbook 2B, p.16, ej. 3b",
+    "type": "choice",
+    "question": "Match the sentence halves. You aren't supposed to carry ___",
+    "options": [
+      "out his instructions exactly as he says.",
+      "off when the shop closed.",
+      "up an excuse for why he didn't attend the lesson.",
+      "up with a brilliant name for our new product.",
+      "together a list of things we need for our holiday.",
+      "on talking when the teacher enters the room.",
+      "out to be quite easy to make.",
+      "off our wedding until next year.",
+      "up for the party – the theme is Star Wars.",
+      "round the shops, but didn't find anything to buy."
+    ],
+    "answer": "on talking when the teacher enters the room.",
+    "explanation": "Carry on: continuar."
+  },
+  {
+    "id": "wb-2B-3c-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "I'm much less spontaneous than my «siblings».",
+    "answer": "brothers and sisters",
+    "explanation": "Brothers and sisters: más informal que siblings."
+  },
+  {
+    "id": "wb-2B-3c-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "A «man» called this morning wanting to speak to you. (g…)",
+    "answer": "guy",
+    "explanation": "Guy: tipo, más informal que man."
+  },
+  {
+    "id": "wb-2B-3c-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "He's a(n) «expert» when it comes to local history. (g…)",
+    "answer": "geek",
+    "explanation": "Geek: experto apasionado (informal)."
+  },
+  {
+    "id": "wb-2B-3c-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "My sister prepared a(n) «itinerary» for her trip around Scotland. (t… p…)",
+    "answer": "travel plan",
+    "explanation": "Travel plan: más informal que itinerary."
+  },
+  {
+    "id": "wb-2B-3c-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "Why did your tennis coach «resign»? (qu…)",
+    "answer": "quit",
+    "explanation": "Quit: dimitir (informal)."
+  },
+  {
+    "id": "wb-2B-3c-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "Increasing our market share is going to be a difficult «task». (j…)",
+    "answer": "job",
+    "explanation": "Job: tarea, más informal."
+  },
+  {
+    "id": "wb-2B-3c-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "I had a long «conversation» with my aunt yesterday. (c…)",
+    "answer": "chat",
+    "explanation": "Chat: charla."
+  },
+  {
+    "id": "wb-2B-3c-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "Does your new job come with any «benefits»? (p…)",
+    "answer": "perks",
+    "explanation": "Perks: ventajas del trabajo (informal)."
+  },
+  {
+    "id": "wb-2B-3c-9",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "You don't «require» any previous experience to apply for the job. (n…)",
+    "answer": "need",
+    "explanation": "Need: más informal que require."
+  },
+  {
+    "id": "wb-2B-3c-10",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3c",
+    "type": "gap",
+    "question": "Replace the bold word with a more informal word or expression.",
+    "text": "They wanted to leave earlier, but there was a «delay» at the last minute. (h…-u…)",
+    "answer": "hold-up",
+    "accepted": [
+      "hold up"
+    ],
+    "explanation": "Hold-up: retraso."
+  },
+  {
+    "id": "wb-2B-3d-1",
+    "example": true,
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets.",
+    "text": "I have a ___ that something is going to go wrong with this new project. (gut)",
+    "answer": "gut feeling",
+    "explanation": "Gut feeling: corazonada."
+  },
+  {
+    "id": "wb-2B-3d-2",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets.",
+    "text": "She told a ___ because she didn't want to get into trouble. (white)",
+    "answer": "white lie",
+    "explanation": "White lie: mentira piadosa."
+  },
+  {
+    "id": "wb-2B-3d-3",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets.",
+    "text": "I didn't enjoy living with my cousins because they never ___ and I had to do all the housework. (finger)",
+    "answer": "lifted a finger",
+    "explanation": "Not lift a finger: no mover ni un dedo."
+  },
+  {
+    "id": "wb-2B-3d-4",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets. (Write the two missing words separated by a comma.)",
+    "text": "I ___ the instructions ___, but I couldn't get the printer to work. (letter)",
+    "answer": "followed, to the letter",
+    "accepted": [
+      "followed to the letter"
+    ],
+    "explanation": "Follow to the letter: seguir al pie de la letra."
+  },
+  {
+    "id": "wb-2B-3d-5",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets.",
+    "text": "Although my father-in-law is incredibly rich, he's very ___ and makes me feel at home. (earth)",
+    "answer": "down to earth",
+    "explanation": "Down to earth: sencillo, sin aires."
+  },
+  {
+    "id": "wb-2B-3d-6",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets. (Write the two missing words separated by a comma.)",
+    "text": "My brother is very kind and loves helping people. He has a ___ of ___. (gold)",
+    "answer": "heart, gold",
+    "accepted": [
+      "heart gold"
+    ],
+    "explanation": "A heart of gold: gran corazón."
+  },
+  {
+    "id": "wb-2B-3d-7",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets. (Write the two missing words separated by a comma.)",
+    "text": "My best friend is a lot of fun to be with. She's always the ___ and ___ of the party. (soul)",
+    "answer": "life, soul",
+    "accepted": [
+      "life soul"
+    ],
+    "explanation": "The life and soul of the party: el alma de la fiesta."
+  },
+  {
+    "id": "wb-2B-3d-8",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets. (Write the two missing words separated by a comma.)",
+    "text": "I tried to ___ your ___ at the party, but you didn't see me. (eye)",
+    "answer": "catch, eye",
+    "accepted": [
+      "catch eye"
+    ],
+    "explanation": "Catch someone's eye: llamar su atención con la mirada."
+  },
+  {
+    "id": "wb-2B-3d-9",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets. (Write the two missing words separated by a comma.)",
+    "text": "The match is very close, and either team could win. The result is very ___ to ___. (call)",
+    "answer": "hard, call",
+    "accepted": [
+      "hard call"
+    ],
+    "explanation": "Hard to call: difícil de predecir."
+  },
+  {
+    "id": "wb-2B-3d-10",
+    "unit": "2B",
+    "source": "Workbook 2B, p.17, ej. 3d",
+    "type": "gap",
+    "question": "Complete the sentences with an idiom containing the word in brackets.",
+    "text": "My old car is a real ___; it's always breaking down. (pain)",
+    "answer": "pain in the neck",
+    "explanation": "A pain in the neck: una molestia."
+  },
+  {
+    "id": "gb-2B-a-1",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. ___ can often tell where people are from by the way they speak.",
+    "options": [
+      "One",
+      "You",
+      "Both"
+    ],
+    "answer": "Both",
+    "explanation": "one (formal) y you significan 'la gente'."
+  },
+  {
+    "id": "gb-2B-a-2",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. Can you put my case on the rack above ___?",
+    "options": [
+      "yourself",
+      "you",
+      "Both"
+    ],
+    "answer": "you",
+    "explanation": "Tras preposición de lugar: pronombre objeto."
+  },
+  {
+    "id": "gb-2B-a-3",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. Sally and her sister look incredibly like ___. Are they twins?",
+    "options": [
+      "each other",
+      "one another",
+      "Both"
+    ],
+    "answer": "Both",
+    "explanation": "Recíprocos intercambiables."
+  },
+  {
+    "id": "gb-2B-a-4",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. Steve is a really private person – he rarely talks about ___.",
+    "options": [
+      "him",
+      "himself",
+      "Both"
+    ],
+    "answer": "himself",
+    "explanation": "Sujeto y complemento iguales: reflexivo."
+  },
+  {
+    "id": "gb-2B-a-5",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. Either Elena or Marco has left ___ book behind.",
+    "options": [
+      "her",
+      "their",
+      "Both"
+    ],
+    "answer": "their",
+    "explanation": "their para persona sin género definido."
+  },
+  {
+    "id": "gb-2B-a-6",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. When a person goes to live abroad, it may take ___ a while to pick up the language.",
+    "options": [
+      "them",
+      "him",
+      "Both"
+    ],
+    "answer": "them",
+    "explanation": "them para persona genérica."
+  },
+  {
+    "id": "gb-2B-a-7",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct pronoun, or choose 'Both' if both are possible. ___ say that eating tomatoes can help protect the body against certain diseases.",
+    "options": [
+      "They",
+      "One",
+      "Both"
+    ],
+    "answer": "They",
+    "explanation": "They = la gente en general."
+  },
+  {
+    "id": "gb-2B-b-1",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "If anyone has not yet paid ___ course fees, ... should go to registration immediately.",
+    "answer": "their",
+    "explanation": "their para anyone."
+  },
+  {
+    "id": "gb-2B-b-2",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "If anyone has not yet paid their course fees, ___ should go to registration immediately.",
+    "answer": "they",
+    "explanation": "they para anyone."
+  },
+  {
+    "id": "gb-2B-b-3",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "Isabel is very quick-tempered. She finds it very hard to control ___.",
+    "answer": "herself",
+    "explanation": "Reflexivo."
+  },
+  {
+    "id": "gb-2B-b-4",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "I wouldn't stay in that hotel – ___ say the rooms are tiny and the service is awful.",
+    "answer": "they",
+    "explanation": "they = la gente.",
+    "accepted": [
+      "people"
+    ]
+  },
+  {
+    "id": "gb-2B-b-5",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "They've never got on. They just don't like ___ at all.",
+    "answer": "each other",
+    "explanation": "Recíproco.",
+    "accepted": [
+      "one another"
+    ]
+  },
+  {
+    "id": "gb-2B-b-6",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "Did they enjoy ___ at the festival?",
+    "answer": "themselves",
+    "explanation": "enjoy + reflexivo sin otro objeto."
+  },
+  {
+    "id": "gb-2B-b-7",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "Are you going to have the flat repainted, or will you and Jo do it ___?",
+    "answer": "yourselves",
+    "explanation": "Reflexivo enfático plural."
+  },
+  {
+    "id": "gb-2B-b-8",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "It's always the same with taxis. ___ can never find one when you need one!",
+    "answer": "You",
+    "explanation": "you genérico."
+  },
+  {
+    "id": "gb-2B-b-9",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. b",
+    "type": "gap",
+    "question": "Complete the sentences with a pronoun.",
+    "text": "It's always the same with taxis. You can never find one when ___ need one!",
+    "answer": "you",
+    "explanation": "you genérico."
+  },
+  {
+    "id": "gb-2B-c-1",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "Look. ___'s a spelling mistake in this word.",
+    "answer": "There",
+    "explanation": "there + be: existencia."
+  },
+  {
+    "id": "gb-2B-c-2",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "Look. There's a spelling mistake in this word. ___ should be j, not g.",
+    "answer": "It",
+    "explanation": "it se refiere a la letra."
+  },
+  {
+    "id": "gb-2B-c-3",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "___'s illegal to use a handheld mobile while you're driving.",
+    "answer": "It",
+    "explanation": "it como sujeto preparatorio."
+  },
+  {
+    "id": "gb-2B-c-4",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "___ used to be a lot of accidents caused by this.",
+    "answer": "There",
+    "explanation": "there used to be: existencia."
+  },
+  {
+    "id": "gb-2B-c-5",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "How many miles is ___ to Manchester from here?",
+    "answer": "it",
+    "explanation": "it para distancias."
+  },
+  {
+    "id": "gb-2B-c-6",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "___'s scorching today.",
+    "answer": "It",
+    "explanation": "it para el tiempo."
+  },
+  {
+    "id": "gb-2B-c-7",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "It's scorching today. ___ must be at least 35 degrees.",
+    "answer": "It",
+    "explanation": "it para temperatura."
+  },
+  {
+    "id": "gb-2B-c-8",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "___'s no need to hurry. The train doesn't leave for ages.",
+    "answer": "There",
+    "explanation": "there's no need."
+  },
+  {
+    "id": "gb-2B-c-9",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "___'s not worth reading the paper today.",
+    "answer": "It",
+    "explanation": "it's not worth + -ing."
+  },
+  {
+    "id": "gb-2B-c-10",
+    "unit": "2B",
+    "source": "Student’s Book, Grammar Bank 2B, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with it or there.",
+    "text": "It's not worth reading the paper today. ___'s absolutely nothing interesting in it.",
+    "answer": "There",
+    "explanation": "there + be: existencia."
+  }
+]

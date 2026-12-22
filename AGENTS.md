@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- The English Lab app lives in src/components/EnglishLab.tsx with unit data in src/data/*.json; the / route is ssr:false because progress loads from localStorage on first render (kept from the source app, which offers JSON backup export/import).
+- StudySession owns transient practice/exam state; studySession.ts holds queue, hints and grading helpers so their rules can be tested independently.
+- Session results flow through EnglishLab's existing progress writer; exam results are recorded only on final submission to prevent early feedback.
+- Both exercise screens accept blank submissions as incorrect attempts; keep post-submission guards to avoid duplicate progress writes.

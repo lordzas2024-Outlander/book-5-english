@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "wb-1A-1-1",
+    "example": true,
+    "struck": [
+      "rights involve being able to decide how their child will grow up."
+    ],
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 1",
+    "type": "choice",
+    "question": "Match the sentence halves. A mother or father's parental ___",
+    "options": [
+      "health and took up cooking as a pastime.",
+      "disproved the accusation that he was the thief.",
+      "different from her brother.",
+      "the myth that she was a talented basketball player.",
+      "rights involve being able to decide how their child will grow up.",
+      "poverty, deprived of basic human needs."
+    ],
+    "answer": "rights involve being able to decide how their child will grow up.",
+    "explanation": "Parental rights: derechos de los padres sobre sus hijos."
+  },
+  {
+    "id": "wb-1A-1-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 1",
+    "type": "choice",
+    "question": "Match the sentence halves. My cousin's considerable height fuelled ___",
+    "options": [
+      "health and took up cooking as a pastime.",
+      "disproved the accusation that he was the thief.",
+      "different from her brother.",
+      "the myth that she was a talented basketball player.",
+      "rights involve being able to decide how their child will grow up.",
+      "poverty, deprived of basic human needs."
+    ],
+    "answer": "the myth that she was a talented basketball player.",
+    "explanation": "Fuel a myth: alimentar un mito."
+  },
+  {
+    "id": "wb-1A-1-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 1",
+    "type": "choice",
+    "question": "Match the sentence halves. The fact that he had an alibi conclusively ___",
+    "options": [
+      "health and took up cooking as a pastime.",
+      "disproved the accusation that he was the thief.",
+      "different from her brother.",
+      "the myth that she was a talented basketball player.",
+      "rights involve being able to decide how their child will grow up.",
+      "poverty, deprived of basic human needs."
+    ],
+    "answer": "disproved the accusation that he was the thief.",
+    "explanation": "Conclusively disprove: refutar de forma definitiva."
+  },
+  {
+    "id": "wb-1A-1-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 1",
+    "type": "choice",
+    "question": "Match the sentence halves. One in five people live in abject ___",
+    "options": [
+      "health and took up cooking as a pastime.",
+      "disproved the accusation that he was the thief.",
+      "different from her brother.",
+      "the myth that she was a talented basketball player.",
+      "rights involve being able to decide how their child will grow up.",
+      "poverty, deprived of basic human needs."
+    ],
+    "answer": "poverty, deprived of basic human needs.",
+    "explanation": "Abject poverty: pobreza extrema."
+  },
+  {
+    "id": "wb-1A-1-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 1",
+    "type": "choice",
+    "question": "Match the sentence halves. He was forced to retire due to ill ___",
+    "options": [
+      "health and took up cooking as a pastime.",
+      "disproved the accusation that he was the thief.",
+      "different from her brother.",
+      "the myth that she was a talented basketball player.",
+      "rights involve being able to decide how their child will grow up.",
+      "poverty, deprived of basic human needs."
+    ],
+    "answer": "health and took up cooking as a pastime.",
+    "explanation": "Ill health: mala salud."
+  },
+  {
+    "id": "wb-1A-1-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 1",
+    "type": "choice",
+    "question": "Match the sentence halves. Although they're siblings, she looks strikingly ___",
+    "options": [
+      "health and took up cooking as a pastime.",
+      "disproved the accusation that he was the thief.",
+      "different from her brother.",
+      "the myth that she was a talented basketball player.",
+      "rights involve being able to decide how their child will grow up.",
+      "poverty, deprived of basic human needs."
+    ],
+    "answer": "different from her brother.",
+    "explanation": "Strikingly different: sorprendentemente distinto."
+  },
+  {
+    "id": "wb-1A-2a-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. She ___ any siblings, so she's an only child.",
+    "options": [
+      "doesn't have",
+      "haven't",
+      "has got"
+    ],
+    "answer": "doesn't have",
+    "explanation": "Negativa con she: doesn't have (o hasn't got)."
+  },
+  {
+    "id": "wb-1A-2a-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. Our car broke down yesterday, and we only ___ it serviced last week!",
+    "options": [
+      "had",
+      "had got",
+      "have got"
+    ],
+    "answer": "had",
+    "explanation": "Have something done en pasado: had + objeto + participio."
+  },
+  {
+    "id": "wb-1A-2a-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. If I ___ time for a coffee, I wouldn't have fallen asleep in the meeting!",
+    "options": [
+      "had",
+      "have",
+      "had had"
+    ],
+    "answer": "had had",
+    "explanation": "Tercer condicional: if + had had."
+  },
+  {
+    "id": "wb-1A-2a-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. I ___ wear a uniform when I was at school.",
+    "options": [
+      "didn't have to",
+      "hadn't got to",
+      "hadn't to"
+    ],
+    "answer": "didn't have to",
+    "explanation": "Obligación en pasado, negativa: didn't have to."
+  },
+  {
+    "id": "wb-1A-2a-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. Some friends of ours ___ a nasty car accident last night.",
+    "options": [
+      "had",
+      "had got",
+      "have had"
+    ],
+    "answer": "had",
+    "explanation": "Con un hecho concreto en pasado: had (a nasty accident)."
+  },
+  {
+    "id": "wb-1A-2a-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. ___ a good time at your nephew's wedding?",
+    "options": [
+      "Did you have",
+      "Had you",
+      "Have you got"
+    ],
+    "answer": "Did you have",
+    "explanation": "Have como acción (pasarlo bien) usa did en pasado."
+  },
+  {
+    "id": "wb-1A-2a-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. ___ to work late tonight? It's our anniversary.",
+    "options": [
+      "Have you",
+      "Do you have got",
+      "Have you got"
+    ],
+    "answer": "Have you got",
+    "explanation": "Have you got to...? = ¿Tienes que...?"
+  },
+  {
+    "id": "wb-1A-2a-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2a",
+    "type": "choice",
+    "question": "Circle the correct word or phrase. The boss ___ heard the news yet because he's been off sick.",
+    "options": [
+      "didn't have",
+      "hadn't",
+      "won't have"
+    ],
+    "answer": "won't have",
+    "explanation": "Won't have + participio: suposición (seguramente no se ha enterado)."
+  },
+  {
+    "id": "wb-1A-2b-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible.",
+    "text": "They couldn't go to the concert because they ___ tickets.",
+    "answer": "didn't have",
+    "accepted": [
+      "didn’t have"
+    ],
+    "explanation": "Posesión en pasado, negativa."
+  },
+  {
+    "id": "wb-1A-2b-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible.",
+    "text": "Jessica doesn't need a company car because she ___ visit customers.",
+    "answer": "doesn't have to",
+    "accepted": [
+      "doesn’t have to",
+      "hasn't got to",
+      "hasn’t got to"
+    ],
+    "explanation": "No hace falta: doesn't have to / hasn't got to."
+  },
+  {
+    "id": "wb-1A-2b-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible.",
+    "text": "This is a great car, Alex. How long ___ it?",
+    "answer": "have you had",
+    "explanation": "Present perfect con how long."
+  },
+  {
+    "id": "wb-1A-2b-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible.",
+    "text": "Let's take a taxi. We ___ time to walk.",
+    "answer": "don't have",
+    "accepted": [
+      "don’t have",
+      "haven't",
+      "haven't got",
+      "haven’t",
+      "haven’t got"
+    ],
+    "explanation": "Posesión en presente, negativa."
+  },
+  {
+    "id": "wb-1A-2b-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible.",
+    "text": "My dad hates ___ his photo taken.",
+    "answer": "having",
+    "explanation": "Hate + -ing; have something done: hates having his photo taken."
+  },
+  {
+    "id": "wb-1A-2b-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible.",
+    "text": "I shower every morning – I ___ a bath for years!",
+    "answer": "haven't had",
+    "accepted": [
+      "haven’t had"
+    ],
+    "explanation": "Present perfect negativo con for years."
+  },
+  {
+    "id": "wb-1A-2b-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible. (Write both words separated by a comma.)",
+    "text": "Welcome to the UK. ___ you ___ a good flight?",
+    "answer": "Did, have",
+    "accepted": [
+      "Did have",
+      "Have had",
+      "Have, had"
+    ],
+    "explanation": "Did you have...? / Have you had...?"
+  },
+  {
+    "id": "wb-1A-2b-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.4, ej. 2b",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of have. More than one answer may be possible. (Write both words separated by a comma.)",
+    "text": "I'll give you a lift. What time ___ you ___ to be at the airport?",
+    "answer": "do, have",
+    "accepted": [
+      "do have",
+      "have got",
+      "have, got"
+    ],
+    "explanation": "What time do you have to...? / have you got to...?"
+  },
+  {
+    "id": "wb-1A-2c-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: Did you have a good time last night? B: Yes, ___ laugh! I didn't want to come home! (such)",
+    "answer": "we had such a",
+    "explanation": "Have a laugh: pasárselo muy bien."
+  },
+  {
+    "id": "wb-1A-2c-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: Guess what! Caleb is getting married! B: I don't believe you! You're ___! (on)",
+    "answer": "having me on",
+    "explanation": "Have someone on: tomar el pelo."
+  },
+  {
+    "id": "wb-1A-2c-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: Why don't you get on with your boss? B: She ___ for me. She's always criticizing my work. (in)",
+    "answer": "has it in",
+    "explanation": "Have it in for someone: tenerle manía."
+  },
+  {
+    "id": "wb-1A-2c-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: My colleague never pays when we go out for coffee. B: It sounds like you need to ___ with him. (out)",
+    "answer": "have it out",
+    "explanation": "Have it out with someone: aclarar las cosas discutiendo."
+  },
+  {
+    "id": "wb-1A-2c-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: I'm not sure about ice-skating. I've never done it before. B: Why don't you ___? I'm sure you'll enjoy it. (go)",
+    "answer": "have a go",
+    "explanation": "Have a go: intentarlo."
+  },
+  {
+    "id": "wb-1A-2c-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: Do you think Oliver will ever tell his colleagues what he really thinks of them? B: No, he ___ in him! (got)",
+    "answer": "hasn't got it",
+    "accepted": [
+      "hasn’t got it"
+    ],
+    "explanation": "Not have it in you: no tener el valor para hacerlo."
+  },
+  {
+    "id": "wb-1A-2c-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2c",
+    "type": "gap",
+    "question": "Complete the idioms and expressions using the word in brackets.",
+    "text": "A: Why aren't you studying for your exams? B: I ___ with school. I'm going to leave and get a job. (it)",
+    "answer": "'ve had it",
+    "accepted": [
+      "have had it",
+      "’ve had it"
+    ],
+    "explanation": "Have had it with: estar harto de."
+  },
+  {
+    "id": "wb-1A-2d-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "How long ___ you ___ studying English?",
+    "answer": "have, been",
+    "accepted": [
+      "have been"
+    ],
+    "explanation": "Present perfect continuous con how long."
+  },
+  {
+    "id": "wb-1A-2d-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "What time ___ you ___ to leave home to avoid the rush hour?",
+    "answer": "have, got",
+    "accepted": [
+      "have got"
+    ],
+    "explanation": "Obligación: have got to."
+  },
+  {
+    "id": "wb-1A-2d-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "___ you ___ any repairs done in your house recently? What?",
+    "answer": "Have, had",
+    "accepted": [
+      "Have had"
+    ],
+    "explanation": "Have something done en present perfect."
+  },
+  {
+    "id": "wb-1A-2d-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "___ any of your teachers ___ it in for you when you were at school? Do you know why?",
+    "answer": "Did, have",
+    "accepted": [
+      "Did have"
+    ],
+    "explanation": "Have it in for someone en pasado."
+  },
+  {
+    "id": "wb-1A-2d-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "___ you ___ any cousins you've never met? Who are they?",
+    "answer": "Have, got",
+    "accepted": [
+      "Have got"
+    ],
+    "explanation": "Posesión: have got."
+  },
+  {
+    "id": "wb-1A-2d-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "___ you ___ a go at doing something new recently? What?",
+    "answer": "Have, had",
+    "accepted": [
+      "Have had"
+    ],
+    "explanation": "Have a go en present perfect."
+  },
+  {
+    "id": "wb-1A-2d-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "___ you ___ to wear any special clothes to do your job? What?",
+    "answer": "Do, have",
+    "accepted": [
+      "Do have"
+    ],
+    "explanation": "Obligación habitual: do you have to...?"
+  },
+  {
+    "id": "wb-1A-2d-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 2d",
+    "type": "gap",
+    "question": "Complete the questions with the correct form of have or have got. If both are possible, use have got. (Write both words separated by a comma.)",
+    "text": "___ you ___ a party for your next birthday?",
+    "answer": "Are, having",
+    "accepted": [
+      "Are having"
+    ],
+    "explanation": "Have como acción en presente continuo (futuro planeado)."
+  },
+  {
+    "id": "wb-1A-3a-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "She's a ___ (c…) pupil – she does all her work carefully and correctly.",
+    "answer": "conscientious",
+    "explanation": "Conscientious: concienzudo, que trabaja con cuidado."
+  },
+  {
+    "id": "wb-1A-3a-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Karen is such a good manager because she's so ___ (r…) – she always manages to find a way to solve problems.",
+    "answer": "resourceful",
+    "explanation": "Resourceful: ingenioso para resolver problemas."
+  },
+  {
+    "id": "wb-1A-3a-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My boyfriend is very ___ (str…) – he's honest and always says what he thinks.",
+    "answer": "straightforward",
+    "explanation": "Straightforward: directo y sincero."
+  },
+  {
+    "id": "wb-1A-3a-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "I had a terrible day at work, but my friend didn't care. She isn't very ___ (s…).",
+    "answer": "sympathetic",
+    "explanation": "Sympathetic: comprensivo, que muestra compasión."
+  },
+  {
+    "id": "wb-1A-3a-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My first teacher was a calm and ___ (g…) woman, who was extremely kind.",
+    "answer": "gentle",
+    "explanation": "Gentle: amable y delicado."
+  },
+  {
+    "id": "wb-1A-3a-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My grandmother doesn't need any help – she's completely ___ (s…-s…).",
+    "answer": "self-sufficient",
+    "explanation": "Self-sufficient: autosuficiente."
+  },
+  {
+    "id": "wb-1A-3a-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My doctor is very ___ (th…). He does lots of different checks before making a diagnosis.",
+    "answer": "thorough",
+    "explanation": "Thorough: minucioso."
+  },
+  {
+    "id": "wb-1A-3a-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "I don't like my boss much. He can be very ___ (s…) and tries to make people feel small.",
+    "answer": "sarcastic",
+    "explanation": "Sarcastic: sarcástico."
+  },
+  {
+    "id": "wb-1A-3a-9",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Harry is a ___ (st…) kind of guy who you can always rely on.",
+    "answer": "steady",
+    "explanation": "Steady: estable, constante y fiable."
+  },
+  {
+    "id": "wb-1A-3a-10",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Nothing will stop Amara getting the job she wants – she's an extremely ___ (d…) young woman.",
+    "answer": "determined",
+    "explanation": "Determined: decidida, resuelta."
+  },
+  {
+    "id": "wb-1A-3a-11",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My niece is very ___ (br…). You only have to explain something once to her and she gets it.",
+    "answer": "bright",
+    "explanation": "Bright: lista, que aprende rápido."
+  },
+  {
+    "id": "wb-1A-3a-12",
+    "unit": "1A",
+    "source": "Workbook 1A, p.5, ej. 3a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "I'm very different from my sister – she's very ___ (sp…), whereas I like to plan things.",
+    "answer": "spontaneous",
+    "explanation": "Spontaneous: espontáneo, que no planifica."
+  },
+  {
+    "id": "wb-1A-3b-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "She seems to be quite efficient, but actually she's a disaster. → She ___ quite efficient, but actually she's a disaster. (comes)",
+    "answer": "comes across as",
+    "explanation": "Come across as: dar la impresión de ser."
+  },
+  {
+    "id": "wb-1A-3b-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "In general, the company's had a positive year. → ___, the company's had a positive year. (whole)",
+    "answer": "On the whole",
+    "explanation": "On the whole: en general."
+  },
+  {
+    "id": "wb-1A-3b-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "My husband is rather a hypochondriac. → My husband is ___ a hypochondriac. (bit)",
+    "answer": "a bit of",
+    "explanation": "A bit of a + sustantivo: algo así como."
+  },
+  {
+    "id": "wb-1A-3b-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "My aunt can seem unfriendly, but actually she's very kind. → My aunt can seem unfriendly, but ___ she's very kind. (down)",
+    "answer": "deep down",
+    "explanation": "Deep down: en el fondo."
+  },
+  {
+    "id": "wb-1A-3b-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "Amy's quite shy – she often gets embarrassed. → Amy's quite shy – she ___ get embarrassed when she meets new people. (tends)",
+    "answer": "tends to",
+    "explanation": "Tend to + infinitivo: tender a."
+  },
+  {
+    "id": "wb-1A-3b-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "I find her rather disorganized. → She's ___ disorganized for me. (bit)",
+    "answer": "a bit too",
+    "accepted": [
+      "a bit"
+    ],
+    "explanation": "A bit too + adjetivo: demasiado."
+  },
+  {
+    "id": "wb-1A-3b-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use the word in brackets.",
+    "text": "Lucas gives the impression of not caring, but I'm sure he does. → ___, Lucas seems not to care, but I'm sure he does really. (surface)",
+    "answer": "On the surface",
+    "explanation": "On the surface: en apariencia."
+  },
+  {
+    "id": "wb-1A-3c-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "My dad is «very easily persuaded». I can get him to do whatever I want. (soft)",
+    "answer": "a soft touch",
+    "explanation": "A soft touch: alguien fácil de convencer."
+  },
+  {
+    "id": "wb-1A-3c-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "Our new neighbour is «very reserved and unfriendly». (fish)",
+    "answer": "a cold fish",
+    "explanation": "A cold fish: persona fría y distante."
+  },
+  {
+    "id": "wb-1A-3c-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "My uncle can be a bit impatient, but he's got «a very kind personality». (heart)",
+    "answer": "a heart of gold",
+    "explanation": "A heart of gold: gran corazón."
+  },
+  {
+    "id": "wb-1A-3c-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "Ryan looks quite aggressive at times, but actually he «is very kind and gentle». (fly)",
+    "answer": "wouldn't hurt a fly",
+    "accepted": [
+      "wouldn’t hurt a fly"
+    ],
+    "explanation": "Wouldn't hurt a fly: incapaz de hacer daño."
+  },
+  {
+    "id": "wb-1A-3c-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "That customer is «really annoying» – he's always calling to complain. (neck)",
+    "answer": "a real pain in the neck",
+    "explanation": "A pain in the neck: persona o cosa muy molesta."
+  },
+  {
+    "id": "wb-1A-3c-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "My grandfather «got angry very easily», so we always did as he said. (quick)",
+    "answer": "had a very quick temper",
+    "explanation": "Quick temper: mal genio, se enfada rápido."
+  },
+  {
+    "id": "wb-1A-3c-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "We're going to miss Kate. She was «always such a laugh». (party)",
+    "answer": "the life and soul of the party",
+    "explanation": "Life and soul of the party: el alma de la fiesta."
+  },
+  {
+    "id": "wb-1A-3c-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "My sister-in-law «didn't make any effort» to help clear up after dinner. (finger)",
+    "answer": "lift a finger",
+    "explanation": "Not lift a finger: no mover ni un dedo."
+  },
+  {
+    "id": "wb-1A-3c-9",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "I can't stand our new boss – she's «so sure of her own importance». (full)",
+    "answer": "full of herself",
+    "explanation": "Full of yourself: creído, engreído."
+  },
+  {
+    "id": "wb-1A-3c-10",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 3c",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with a personality idiom using the word in brackets.",
+    "text": "My parents are «very sensible and practical»; they have no pretensions. (earth)",
+    "answer": "down to earth",
+    "explanation": "Down to earth: con los pies en la tierra."
+  },
+  {
+    "id": "wb-1A-4a-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˌkɒnʃiˈenʃəs/",
+    "answer": "conscientious",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/rɪˈsɔːsfl/",
+    "answer": "resourceful",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/spɒnˈteɪniəs/",
+    "answer": "spontaneous",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˌsɪmpəˈθetɪk/",
+    "answer": "sympathetic",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/dɪˈtɜːmɪnd/",
+    "answer": "determined",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/sɑːˈkæstɪk/",
+    "answer": "sarcastic",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˈstedi/",
+    "answer": "steady",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˈθʌrə/",
+    "answer": "thorough",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-9",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˈdʒentl/",
+    "answer": "gentle",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-10",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˌself səˈfɪʃnt/",
+    "answer": "self-sufficient",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4a-11",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4a",
+    "type": "gap",
+    "question": "Look at the phonetics and write the adjective of personality.",
+    "text": "/ˌstreɪtˈfɔːwəd/",
+    "answer": "straightforward",
+    "explanation": "Adjetivo de personalidad a partir de su transcripción fonética."
+  },
+  {
+    "id": "wb-1A-4b-1",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «conscientious»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Third syllable",
+    "explanation": "El acento de «conscientious» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «resourceful»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Second syllable",
+    "explanation": "El acento de «resourceful» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «spontaneous»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Second syllable",
+    "explanation": "El acento de «spontaneous» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «sympathetic»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Third syllable",
+    "explanation": "El acento de «sympathetic» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «determined»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Second syllable",
+    "explanation": "El acento de «determined» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «sarcastic»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Second syllable",
+    "explanation": "El acento de «sarcastic» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «steady»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "First syllable",
+    "explanation": "El acento de «steady» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «thorough»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "First syllable",
+    "explanation": "El acento de «thorough» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-9",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «gentle»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "First syllable",
+    "explanation": "El acento de «gentle» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-10",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «self-sufficient»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Third syllable",
+    "explanation": "El acento de «self-sufficient» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-4b-11",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 4b",
+    "type": "choice",
+    "question": "Which syllable is stressed in «straightforward»?",
+    "options": [
+      "First syllable",
+      "Second syllable",
+      "Third syllable"
+    ],
+    "answer": "Second syllable",
+    "explanation": "El acento de «straightforward» recae en la sílaba indicada."
+  },
+  {
+    "id": "wb-1A-5-1",
+    "example": true,
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "I followed the recipe to the ___ (l…), but my cake looked nothing like the one in the picture.",
+    "answer": "letter",
+    "explanation": "To the letter: al pie de la letra."
+  },
+  {
+    "id": "wb-1A-5-2",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "Maria got ___ (st…) on a question, so she couldn't finish her homework.",
+    "answer": "stuck",
+    "explanation": "Get stuck: quedarse atascado."
+  },
+  {
+    "id": "wb-1A-5-3",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "It's best to put ___ (t…) a list of points for discussion before you hold a meeting.",
+    "answer": "together",
+    "explanation": "Put together: preparar, elaborar."
+  },
+  {
+    "id": "wb-1A-5-4",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "The jacket in the window caught my ___ (e…), so I went into the shop to try it on.",
+    "answer": "eye",
+    "explanation": "Catch your eye: llamar la atención."
+  },
+  {
+    "id": "wb-1A-5-5",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "Shall we sit in the park, or would you prefer to go ___ (r…) the shops?",
+    "answer": "round",
+    "explanation": "Go round the shops: dar una vuelta por las tiendas."
+  },
+  {
+    "id": "wb-1A-5-6",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "He had a ___ (g…) feeling that his girlfriend was going to end the relationship, and he was right.",
+    "answer": "gut",
+    "explanation": "Gut feeling: corazonada."
+  },
+  {
+    "id": "wb-1A-5-7",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "A good manager faces problems ___ (h…)-on in order to solve them as quickly as possible.",
+    "answer": "head",
+    "explanation": "Head-on: de frente, sin evitarlo."
+  },
+  {
+    "id": "wb-1A-5-8",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "My flatmate always puts ___ (o…) doing the washing-up until there aren't any clean plates left.",
+    "answer": "off",
+    "explanation": "Put off: aplazar."
+  },
+  {
+    "id": "wb-1A-5-9",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "I told my sister a ___ (wh…) lie when I said that the dress really suited her – I didn't want to hurt her feelings.",
+    "answer": "white",
+    "explanation": "White lie: mentira piadosa."
+  },
+  {
+    "id": "wb-1A-5-10",
+    "unit": "1A",
+    "source": "Workbook 1A, p.6, ej. 5",
+    "type": "gap",
+    "question": "Complete the sentences (the first letters are given).",
+    "text": "I'm going to ___ (c…) on working through my lunch break today, as I have to finish this report.",
+    "answer": "carry",
+    "explanation": "Carry on: seguir, continuar."
+  },
+  {
+    "id": "gb-1A-a-1",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "I don't think you should drive until [you've had your brakes fixed].",
+    "answer": "right",
+    "explanation": "have + objeto + participio: encargar un servicio.",
+    "accepted": [
+      "✓",
+      "correct"
+    ]
+  },
+  {
+    "id": "gb-1A-a-2",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "I can't come on holiday because [I haven't got any money].",
+    "answer": "right",
+    "explanation": "have got para posesión en presente: correcto.",
+    "accepted": [
+      "✓",
+      "correct"
+    ]
+  },
+  {
+    "id": "gb-1A-a-3",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "[Has your husband to] work tomorrow?",
+    "answer": "Does your husband have to",
+    "explanation": "have to como verbo principal necesita do en preguntas, o usar have got to.",
+    "accepted": [
+      "Has your husband got to"
+    ]
+  },
+  {
+    "id": "gb-1A-a-4",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "The staff [don't have to dress formally] in this company – they can wear what they like.",
+    "answer": "right",
+    "explanation": "don't have to = no es obligatorio.",
+    "accepted": [
+      "✓",
+      "correct"
+    ]
+  },
+  {
+    "id": "gb-1A-a-5",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "[How long have you been having] your flat in London?",
+    "answer": "How long have you had",
+    "explanation": "have (posesión) es estativo: no va en forma continua."
+  },
+  {
+    "id": "gb-1A-a-6",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "What time [are we having dinner] tonight?",
+    "answer": "right",
+    "explanation": "have dinner es acción: admite continuo.",
+    "accepted": [
+      "✓",
+      "correct"
+    ]
+  },
+  {
+    "id": "gb-1A-a-7",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "[My parents had got a lot of problems] with my sister when she was a teenager.",
+    "answer": "My parents had a lot of problems",
+    "explanation": "En pasado se usa had, no had got."
+  },
+  {
+    "id": "gb-1A-a-8",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "[I don't have a holiday] for 18 months. I really need a break.",
+    "answer": "I haven't had a holiday",
+    "explanation": "for + periodo hasta ahora: presente perfecto."
+  },
+  {
+    "id": "gb-1A-a-9",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. a",
+    "type": "gap",
+    "question": "Right or wrong? Write the correct phrase, or write 'right' if it is correct.",
+    "text": "[Have we got to do] this exercise now?",
+    "answer": "right",
+    "explanation": "have got to: obligación concreta, informal.",
+    "accepted": [
+      "✓",
+      "correct"
+    ]
+  },
+  {
+    "id": "gb-1A-b-1",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "She's an only child. → She ___ brothers or sisters.",
+    "answer": "hasn't got any",
+    "explanation": "Posesión negativa con have got / have.",
+    "accepted": [
+      "doesn't have any",
+      "has no",
+      "hasn’t got any",
+      "doesn’t have any"
+    ]
+  },
+  {
+    "id": "gb-1A-b-2",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "We used to pay someone to take a family photograph every year. → We used ___ every year.",
+    "answer": "to have a family photograph taken",
+    "explanation": "have + objeto + participio.",
+    "accepted": [
+      "to have a family photo taken"
+    ]
+  },
+  {
+    "id": "gb-1A-b-3",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "Having car insurance is compulsory for all drivers. → All ___ car insurance.",
+    "answer": "drivers have to have",
+    "explanation": "have to = obligación impuesta por normas.",
+    "accepted": [
+      "drivers have got to have",
+      "drivers must have"
+    ]
+  },
+  {
+    "id": "gb-1A-b-4",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "He's seeing his father tomorrow. He last saw him two years ago. → He's seeing his father tomorrow. He ___ two years.",
+    "answer": "hasn't seen him for",
+    "explanation": "Presente perfecto + for.",
+    "accepted": [
+      "hasn’t seen him for",
+      "has not seen him for"
+    ]
+  },
+  {
+    "id": "gb-1A-b-5",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "He lacks the right qualifications for this job. → He ___ for this job.",
+    "answer": "doesn't have the right qualifications",
+    "explanation": "lack = no tener.",
+    "accepted": [
+      "hasn't got the right qualifications",
+      "doesn’t have the right qualifications",
+      "hasn’t got the right qualifications"
+    ]
+  },
+  {
+    "id": "gb-1A-b-6",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "It isn't necessary for us to do it now; we can do it later. → We ___; we can do it later.",
+    "answer": "don't have to do it now",
+    "explanation": "don't have to = no es necesario.",
+    "accepted": [
+      "haven't got to do it now",
+      "don’t have to do it now",
+      "haven’t got to do it now"
+    ]
+  },
+  {
+    "id": "gb-1A-b-7",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "The sea was amazingly clear and warm – we swam every morning. → The sea was amazingly clear and warm – we ___ every morning.",
+    "answer": "had a swim",
+    "explanation": "have + sustantivo de acción: have a swim."
+  },
+  {
+    "id": "gb-1A-b-8",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "When did you start to get on badly? → How long ___ badly?",
+    "answer": "have you been getting on",
+    "explanation": "Presente perfecto continuo con How long.",
+    "accepted": [
+      "have you got on"
+    ]
+  },
+  {
+    "id": "gb-1A-b-9",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. b",
+    "type": "gap",
+    "question": "Complete the second sentence so that it means the same as the first. Use a form of have or have got.",
+    "text": "I need someone to fix the central heating. → I need ___.",
+    "answer": "to have the central heating fixed",
+    "explanation": "have + objeto + participio.",
+    "accepted": [
+      "to get the central heating fixed"
+    ]
+  },
+  {
+    "id": "gb-1A-c-1",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "He was a good interviewee, but I don't think he has it in ___ to do the job.",
+    "answer": "him",
+    "explanation": "have (got) it in you = sentirse capaz."
+  },
+  {
+    "id": "gb-1A-c-2",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "We went on a girls' night out last weekend, and we had a real ___.",
+    "answer": "laugh",
+    "explanation": "have a laugh = pasarlo bien."
+  },
+  {
+    "id": "gb-1A-c-3",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "Are you really going to do a bungee jump or are you having me ___?",
+    "answer": "on",
+    "explanation": "have sb on = tomar el pelo."
+  },
+  {
+    "id": "gb-1A-c-4",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "My maths teacher has really ___ it in for me. She's much stricter with me than with the rest of the class.",
+    "answer": "got",
+    "explanation": "have (got) it in for sb = tenerle manía."
+  },
+  {
+    "id": "gb-1A-c-5",
+    "unit": "1A",
+    "source": "Student’s Book, Grammar Bank 1A, ej. c",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "I've ___ it with always tidying up after you.",
+    "answer": "had",
+    "explanation": "have had it with = estar harto de."
+  }
+]
