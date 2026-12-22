@@ -293,5 +293,284 @@
     "text": "You'd better hurry up with your homework, ___ you won't be able to watch TV tonight.",
     "answer": "otherwise",
     "explanation": "Otherwise: de lo contrario."
+  },
+  {
+    "id": "ec-3B-a-0",
+    "example": true,
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "Mario arrived very late home last night.",
+    "answer": "Mario arrived home very late last night",
+    "explanation": "Los adverbios de tiempo van después del lugar (home)."
+  },
+  {
+    "id": "ec-3B-a-1",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "I was extremely tired yesterday.",
+    "answer": "OK",
+    "accepted": [
+      "✓",
+      "correct",
+      "right"
+    ],
+    "explanation": "Correcta: adverbio de grado antes del adjetivo y tiempo al final."
+  },
+  {
+    "id": "ec-3B-a-2",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "She was reluctant a bit to tell me everything that had happened.",
+    "answer": "She was a bit reluctant to tell me everything that had happened",
+    "explanation": "a bit va delante del adjetivo."
+  },
+  {
+    "id": "ec-3B-a-3",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "We luckily had taken enough money for the bus fare.",
+    "answer": "Luckily, we had taken enough money for the bus fare",
+    "accepted": [
+      "We had luckily taken enough money for the bus fare"
+    ],
+    "explanation": "Los adverbios de opinión suelen ir al principio de la frase."
+  },
+  {
+    "id": "ec-3B-a-4",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "I think two people were injured badly in the car crash.",
+    "answer": "I think two people were badly injured in the car crash",
+    "explanation": "Con verbos en pasiva, el adverbio de modo va antes del verbo principal."
+  },
+  {
+    "id": "ec-3B-a-5",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "Paula has been apparently promoted to managing director.",
+    "answer": "Paula has apparently been promoted to managing director",
+    "accepted": [
+      "Apparently, Paula has been promoted to managing director"
+    ],
+    "explanation": "Con dos auxiliares, el adverbio va después del primero (o al principio)."
+  },
+  {
+    "id": "ec-3B-a-6",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "He forgot Mother's Day almost, but fortunately his sister reminded him.",
+    "answer": "He almost forgot Mother's Day, but fortunately his sister reminded him",
+    "explanation": "almost va antes del verbo."
+  },
+  {
+    "id": "ec-3B-a-7",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "Sophie liked very much the play.",
+    "answer": "Sophie liked the play very much",
+    "explanation": "very much va después del verbo y su objeto."
+  },
+  {
+    "id": "ec-3B-a-8",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "The police arrived at the house after a few hours.",
+    "answer": "OK",
+    "accepted": [
+      "✓",
+      "correct",
+      "right"
+    ],
+    "explanation": "Correcta: lugar y después tiempo, al final."
+  },
+  {
+    "id": "ec-3B-a-9",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "Mateo doesn't always go running in the mornings – he sometimes thinks it's too cold.",
+    "answer": "OK",
+    "accepted": [
+      "✓",
+      "correct",
+      "right"
+    ],
+    "explanation": "Correcta: los adverbios de frecuencia van antes del verbo principal."
+  },
+  {
+    "id": "ec-3B-a-10",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. a",
+    "type": "gap",
+    "question": "Is the adverb order right? If it is, write OK. If it is wrong, rewrite the whole sentence correctly.",
+    "text": "We are going to be unfortunately late.",
+    "answer": "Unfortunately, we are going to be late",
+    "accepted": [
+      "Unfortunately, we're going to be late",
+      "We are unfortunately going to be late",
+      "We're unfortunately going to be late"
+    ],
+    "explanation": "Los adverbios de opinión suelen ir al principio de la frase."
+  },
+  {
+    "id": "ec-3B-b-0",
+    "example": true,
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "Tricia and Zoe left and they didn't say goodbye. (early, even)",
+    "answer": "Tricia and Zoe left early and they didn't even say goodbye",
+    "explanation": "early (tiempo) al final de la oración; even en posición media."
+  },
+  {
+    "id": "ec-3B-b-1",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "I've met a handsome French man. (just, really)",
+    "answer": "I've just met a really handsome French man",
+    "accepted": [
+      "I have just met a really handsome French man"
+    ],
+    "explanation": "just en posición media; really antes del adjetivo."
+  },
+  {
+    "id": "ec-3B-b-2",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "Tereza seems sensible. (always, incredibly)",
+    "answer": "Tereza always seems incredibly sensible",
+    "explanation": "Frecuencia antes del verbo; grado antes del adjetivo."
+  },
+  {
+    "id": "ec-3B-b-3",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "The painting was damaged in the robbery. (badly, last year)",
+    "answer": "The painting was badly damaged in the robbery last year",
+    "accepted": [
+      "Last year the painting was badly damaged in the robbery",
+      "Last year, the painting was badly damaged in the robbery"
+    ],
+    "explanation": "Modo antes del participio en pasiva; tiempo al final."
+  },
+  {
+    "id": "ec-3B-b-4",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "They go out with their friends. (usually, in the evening)",
+    "answer": "They usually go out with their friends in the evening",
+    "accepted": [
+      "In the evening they usually go out with their friends",
+      "Usually they go out with their friends in the evening"
+    ],
+    "explanation": "Frecuencia antes del verbo; tiempo al final."
+  },
+  {
+    "id": "ec-3B-b-5",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "Luis got the best chemistry exam results in the whole country. (apparently)",
+    "answer": "Apparently, Luis got the best chemistry exam results in the whole country",
+    "accepted": [
+      "Luis apparently got the best chemistry exam results in the whole country"
+    ],
+    "explanation": "Los adverbios de opinión suelen ir al principio."
+  },
+  {
+    "id": "ec-3B-b-6",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "They're going to that party. (probably, tonight)",
+    "answer": "They're probably going to that party tonight",
+    "accepted": [
+      "They are probably going to that party tonight"
+    ],
+    "explanation": "probably en posición media; tiempo al final."
+  },
+  {
+    "id": "ec-3B-b-7",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "Jessica is at the gym. (often, in the morning)",
+    "answer": "Jessica is often at the gym in the morning",
+    "accepted": [
+      "In the morning Jessica is often at the gym"
+    ],
+    "explanation": "Frecuencia después de be; tiempo al final."
+  },
+  {
+    "id": "ec-3B-b-8",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "I go swimming. (rarely, nowadays)",
+    "answer": "I rarely go swimming nowadays",
+    "accepted": [
+      "Nowadays I rarely go swimming",
+      "Nowadays, I rarely go swimming"
+    ],
+    "explanation": "Frecuencia antes del verbo; tiempo al final o al principio."
+  },
+  {
+    "id": "ec-3B-b-9",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "He realized that he was going to find the place by himself. (quickly, never)",
+    "answer": "He quickly realized that he was never going to find the place by himself",
+    "accepted": [
+      "He quickly realised that he was never going to find the place by himself",
+      "He realized quickly that he was never going to find the place by himself"
+    ],
+    "explanation": "Modo antes del verbo; never después del auxiliar."
+  },
+  {
+    "id": "ec-3B-b-10",
+    "unit": "3B",
+    "source": "Student’s Book, Entry Checker 3B, ej. b",
+    "type": "gap",
+    "question": "Put the adverbs in brackets in the correct position. Write the whole sentence.",
+    "text": "He wasn't injured when he fell off his bike. (seriously)",
+    "answer": "He wasn't seriously injured when he fell off his bike",
+    "accepted": [
+      "He was not seriously injured when he fell off his bike"
+    ],
+    "explanation": "Con pasiva, el adverbio de modo va antes del participio."
   }
 ]
