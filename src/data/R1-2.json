@@ -1,0 +1,718 @@
+[
+  {
+    "id": "rc-ga-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "We need to ___ the broken window fixed soon, before it starts getting cold.",
+    "answer": "have",
+    "explanation": "have + objeto + participio: encargar que arreglen algo."
+  },
+  {
+    "id": "rc-ga-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "The Chinese economy is growing, and ___ a result, the standard of living is rising.",
+    "answer": "as",
+    "explanation": "as a result = como resultado."
+  },
+  {
+    "id": "rc-ga-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "We were very late ___ of an accident on the motorway.",
+    "answer": "because",
+    "explanation": "because of + sustantivo = a causa de."
+  },
+  {
+    "id": "rc-ga-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "Everybody seemed to enjoy the barbecue, even ___ the weather wasn’t very good.",
+    "answer": "though",
+    "explanation": "even though = aunque."
+  },
+  {
+    "id": "rc-ga-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "She wants to take six months’ unpaid leave ___ she can travel round the world.",
+    "answer": "so",
+    "explanation": "so (that) + presente = para que (finalidad)."
+  },
+  {
+    "id": "rc-ga-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "When I was young, my family ___ spend every summer holiday at the seaside.",
+    "answer": "would",
+    "explanation": "would + infinitivo para hábitos del pasado."
+  },
+  {
+    "id": "rc-ga-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "This street looks different from when I was a child. Didn’t ___ use to be a sweet shop on the corner?",
+    "answer": "there",
+    "explanation": "there used to be = existía (existencia en el pasado)."
+  },
+  {
+    "id": "rc-ga-8",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "Will the person who left ___ boarding pass at security please go back and collect it?",
+    "answer": "their",
+    "explanation": "their se usa con sujetos de género desconocido (the person)."
+  },
+  {
+    "id": "rc-ga-9",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "If we lived closer to ___ another, we’d probably spend more time together.",
+    "answer": "one",
+    "explanation": "one another = el uno al otro."
+  },
+  {
+    "id": "rc-ga-10",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar a",
+    "type": "gap",
+    "question": "Complete the sentences with one word.",
+    "text": "Joe is quite reserved – he never talks about ___.",
+    "answer": "himself",
+    "explanation": "Pronombre reflexivo: talks about himself."
+  },
+  {
+    "id": "rc-gb-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: I need to pick my mum up from the station. (got)",
+    "text": "I ___.",
+    "answer": "have got to pick my mum up from the station",
+    "accepted": [
+      "'ve got to pick my mum up from the station",
+      "’ve got to pick my mum up from the station"
+    ],
+    "explanation": "have got to = tener que (obligación)."
+  },
+  {
+    "id": "rc-gb-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: If we buy a dishwasher, it won’t be necessary to do the washing-up. (have)",
+    "text": "If we buy a dishwasher, ___.",
+    "answer": "we won’t have to do the washing-up",
+    "accepted": [
+      "we will not have to do the washing up",
+      "we will not have to do the washing-up",
+      "we won't have to do the washing up",
+      "we won't have to do the washing-up",
+      "we won’t have to do the washing up"
+    ],
+    "explanation": "won’t have to = no será necesario."
+  },
+  {
+    "id": "rc-gb-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: The last time I saw him was in 2010. (seen)",
+    "text": "I ___ 2010.",
+    "answer": "haven’t seen him since",
+    "accepted": [
+      "have not seen him since",
+      "haven't seen him since"
+    ],
+    "explanation": "Present perfect + since = no lo veo desde…"
+  },
+  {
+    "id": "rc-gb-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: They managed to get here, even though the traffic was heavy. (despite)",
+    "text": "They managed to get here ___.",
+    "answer": "despite the heavy traffic",
+    "accepted": [
+      "despite the fact that the traffic was heavy",
+      "despite the traffic being heavy"
+    ],
+    "explanation": "despite + sustantivo / -ing / the fact that."
+  },
+  {
+    "id": "rc-gb-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: It was snowing, so the train was cancelled. (due)",
+    "text": "The train was cancelled ___.",
+    "answer": "due to snow",
+    "accepted": [
+      "due to the snow"
+    ],
+    "explanation": "due to + sustantivo = a causa de."
+  },
+  {
+    "id": "rc-gb-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: She wore dark glasses so that she wouldn’t be recognized. (so as)",
+    "text": "She wore dark glasses ___.",
+    "answer": "so as not to be recognized",
+    "explanation": "so as not to + infinitivo = para no…"
+  },
+  {
+    "id": "rc-gb-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: My aunt always used to bake biscuits for us. (was)",
+    "text": "My aunt ___ for us.",
+    "answer": "was always baking biscuits",
+    "explanation": "was always + -ing: hábito repetido (a menudo molesto o cariñoso)."
+  },
+  {
+    "id": "rc-gb-8",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: If you learn a bit of the language, the local people really appreciate it. (one)",
+    "text": "___, the local people really appreciate it.",
+    "answer": "If one learns a bit of the language",
+    "explanation": "one = pronombre impersonal formal (one learns)."
+  },
+  {
+    "id": "rc-gb-9",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: Ella sees Martha once a month. (each)",
+    "text": "Ella and Martha ___ once a month.",
+    "answer": "see each other",
+    "explanation": "each other = el uno al otro."
+  },
+  {
+    "id": "rc-gb-10",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Grammar b",
+    "type": "gap",
+    "question": "Complete the sentence using the bold word(s). Frase original: The children wrapped the present on their own. (by)",
+    "text": "The children wrapped the present ___.",
+    "answer": "by themselves",
+    "explanation": "by themselves = solos, sin ayuda."
+  },
+  {
+    "id": "rc-va-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "He sometimes co___ ac___ as quite sarcastic, but he doesn’t mean it.",
+    "answer": "comes across",
+    "explanation": "come across as = dar la impresión de."
+  },
+  {
+    "id": "rc-va-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "They suddenly got married on holiday in Las Vegas – they’re very sp___.",
+    "answer": "spontaneous",
+    "explanation": "spontaneous = espontáneo."
+  },
+  {
+    "id": "rc-va-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "She never asks for anyone’s help. She’s completely se___-su___.",
+    "answer": "self-sufficient",
+    "accepted": [
+      "self sufficient"
+    ],
+    "explanation": "self-sufficient = autosuficiente."
+  },
+  {
+    "id": "rc-va-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "Alexa can always find a way of solving problems – she’s very re___.",
+    "answer": "resourceful",
+    "explanation": "resourceful = ingenioso, con recursos."
+  },
+  {
+    "id": "rc-va-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "My brother wasn’t very sy___ when I failed my driving test – in fact, he just laughed!",
+    "answer": "sympathetic",
+    "explanation": "sympathetic = comprensivo."
+  },
+  {
+    "id": "rc-va-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "He was de___ to be a musician, even as a boy.",
+    "answer": "determined",
+    "explanation": "determined = decidido, con determinación."
+  },
+  {
+    "id": "rc-va-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "She’s always open and honest – she’s just really st___ to work with.",
+    "answer": "straightforward",
+    "explanation": "straightforward = directo, sincero y fácil de tratar."
+  },
+  {
+    "id": "rc-va-8",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary a",
+    "type": "gap",
+    "question": "Complete the missing words.",
+    "text": "On the surface he seems tough, but de___ do___ he’s quite sensitive.",
+    "answer": "deep down",
+    "explanation": "deep down = en el fondo."
+  },
+  {
+    "id": "rc-vb-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "My kids can be a real ___ in the neck when we eat out – they’re so fussy!",
+    "answer": "pain",
+    "explanation": "a pain in the neck = un fastidio."
+  },
+  {
+    "id": "rc-vb-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "My grandmother has always had a quick ___. We were quite scared of her when we were young.",
+    "answer": "temper",
+    "explanation": "a quick temper = mal genio."
+  },
+  {
+    "id": "rc-vb-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "He can be a bit bad-tempered, but he’s got a ___ of gold.",
+    "answer": "heart",
+    "explanation": "a heart of gold = un corazón de oro."
+  },
+  {
+    "id": "rc-vb-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "My boss is very down to ___; you can talk to her about anything.",
+    "answer": "earth",
+    "explanation": "down to earth = sencillo, con los pies en la tierra."
+  },
+  {
+    "id": "rc-vb-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "When you’re doing your tax return, you have to follow the instructions to the ___.",
+    "answer": "letter",
+    "explanation": "to the letter = al pie de la letra."
+  },
+  {
+    "id": "rc-vb-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "A Who do you think is going to win? B Hard to ___. They’re both playing really well.",
+    "answer": "call",
+    "explanation": "hard to call = difícil de predecir."
+  },
+  {
+    "id": "rc-vb-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b",
+    "type": "gap",
+    "question": "Complete the idioms with one word.",
+    "text": "My sister is always the ___ and soul of all family gatherings.",
+    "answer": "life",
+    "explanation": "the life and soul of the party = el alma de la fiesta."
+  },
+  {
+    "id": "rc-vc-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: She’s been ___ work for three days with the flu.",
+    "options": [
+      "off",
+      "out of"
+    ],
+    "answer": "off",
+    "explanation": "off work = ausente temporalmente (por enfermedad); out of work = sin empleo."
+  },
+  {
+    "id": "rc-vc-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: I won’t get that job; I don’t have the ___.",
+    "options": [
+      "qualifications",
+      "benefits"
+    ],
+    "answer": "qualifications",
+    "explanation": "qualifications = titulaciones exigidas para un puesto."
+  },
+  {
+    "id": "rc-vc-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: He resigned before they could ___ him.",
+    "options": [
+      "quit",
+      "sack"
+    ],
+    "answer": "sack",
+    "explanation": "sack sb = despedir a alguien; quit/resign = dimitir."
+  },
+  {
+    "id": "rc-vc-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: I’m hoping to get ___ to a more senior post.",
+    "options": [
+      "promoted",
+      "a rise"
+    ],
+    "answer": "promoted",
+    "explanation": "get promoted = ascender de puesto."
+  },
+  {
+    "id": "rc-vc-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: I don’t earn much, but it’s a very ___ job.",
+    "options": [
+      "rewarding",
+      "high-powered"
+    ],
+    "answer": "rewarding",
+    "explanation": "rewarding = gratificante."
+  },
+  {
+    "id": "rc-vc-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: ___ can be really demoralizing.",
+    "options": [
+      "Job-searching",
+      "Job-hunting"
+    ],
+    "answer": "Job-hunting",
+    "explanation": "job-hunting = búsqueda de empleo (collocation)."
+  },
+  {
+    "id": "rc-vc-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: Factory work is often a bit ___.",
+    "options": [
+      "monotonous",
+      "motivating"
+    ],
+    "answer": "monotonous",
+    "explanation": "monotonous = monótono."
+  },
+  {
+    "id": "rc-vc-8",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.26, Vocabulary c",
+    "type": "choice",
+    "question": "Circle the correct word or phrase: The manager is in charge of 400 ___.",
+    "options": [
+      "staff",
+      "workforce"
+    ],
+    "answer": "staff",
+    "explanation": "in charge of 400 staff = a cargo de 400 empleados."
+  },
+  {
+    "id": "rc-vd-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "I wish there were more good restaurants in our ___. (neighbour)",
+    "answer": "neighbourhood",
+    "explanation": "neighbour → neighbourhood (sufijo -hood)."
+  },
+  {
+    "id": "rc-vd-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "We have been able to build a new library thanks to the ___ of the local community. (generous)",
+    "answer": "generosity",
+    "explanation": "generous → generosity (sufijo -ity; cambia el acento)."
+  },
+  {
+    "id": "rc-vd-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "Please don’t let this misunderstanding get in the way of our ___. (friend)",
+    "answer": "friendship",
+    "explanation": "friend → friendship (sufijo -ship)."
+  },
+  {
+    "id": "rc-vd-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "The ___ of his job affected him very badly. (lose)",
+    "answer": "loss",
+    "explanation": "lose → loss (sustantivo irregular)."
+  },
+  {
+    "id": "rc-vd-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "___ of speech is a basic human right. (free)",
+    "answer": "Freedom",
+    "explanation": "free → freedom (sufijo -dom)."
+  },
+  {
+    "id": "rc-vd-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "The news of their engagement caused great ___. (excite)",
+    "answer": "excitement",
+    "explanation": "excite → excitement (sufijo -ment)."
+  },
+  {
+    "id": "rc-vd-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Vocabulary d",
+    "type": "gap",
+    "question": "Complete the sentences with the correct form of the word in brackets.",
+    "text": "My ___ is getting worse as I get older. (remember)",
+    "answer": "memory",
+    "explanation": "remember → memory (sustantivo distinto del verbo)."
+  },
+  {
+    "id": "rc-ta-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? a",
+    "type": "gap",
+    "question": "Read the article «How children learn language» and complete the heading. Párrafo: Children don’t even wait until they are born to start listening to language. Speech can be heard in the womb clearly enough to identify the basic rhythm and certain features of the speaker’s voice. At birth, babies prefer their mother’s voice to other female voices…",
+    "text": "1 It begins e___ → ___",
+    "answer": "early",
+    "explanation": "It begins early = empieza pronto (antes de nacer)."
+  },
+  {
+    "id": "rc-ta-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? a",
+    "type": "gap",
+    "question": "Read the article «How children learn language» and complete the heading. Párrafo: Between age two and six, children average ten new words a day. By age six, they have a vocabulary of about 14,000 words, and over the next few years, they learn as many as 20 new words per day…",
+    "text": "2 It happens f___ → ___",
+    "answer": "fast",
+    "explanation": "It happens fast = ocurre rápido (muchas palabras nuevas al día)."
+  },
+  {
+    "id": "rc-ta-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? a",
+    "type": "gap",
+    "question": "Read the article «How children learn language» and complete the heading. Párrafo: Some children are initially better than others at identifying individual words… Other children memorize and produce relatively large chunks of speech…",
+    "text": "3 No two children are the s___ → ___",
+    "answer": "same",
+    "explanation": "No two children are the same = no hay dos niños iguales."
+  },
+  {
+    "id": "rc-ta-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? a",
+    "type": "gap",
+    "question": "Read the article «How children learn language» and complete the heading. Párrafo: Children make many mistakes when they learn language, such as ‘goed’ for went… mistakes are a normal part of the language acquisition process…",
+    "text": "4 Errors are g___ → ___",
+    "answer": "good",
+    "explanation": "Errors are good = los errores son buenos (forman parte del aprendizaje)."
+  },
+  {
+    "id": "rc-ta-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? a",
+    "type": "gap",
+    "question": "Read the article «How children learn language» and complete the heading. Párrafo: Children most need to hear language being used to talk about things they can see and feel… So, talk to children about what matters to them.",
+    "text": "5 It’s w___ you say → ___",
+    "answer": "what",
+    "explanation": "It’s what you say = importa lo que dices (hablar de lo que les importa)."
+  },
+  {
+    "id": "rc-tb-1",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Babies can distinguish between different voices before they are born.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "Verdadero (párrafo 1): oyen la voz en el útero y al nacer prefieren la de su madre."
+  },
+  {
+    "id": "rc-tb-2",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Newborn babies can recognize languages other than their own.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "Falso. Corrección: They can only recognize that a sentence in their own language sounds different from a sentence in a different language."
+  },
+  {
+    "id": "rc-tb-3",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: The first kinds of words a toddler learns are words describing coloured objects.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "Falso. Corrección: They learn objects first (objetos, no colores ni texturas)."
+  },
+  {
+    "id": "rc-tb-4",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Children watch adults carefully when trying to learn new words.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "Verdadero (párrafo 2): notan pistas sutiles en el comportamiento de los adultos."
+  },
+  {
+    "id": "rc-tb-5",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Until they are two years old, children can only name people or objects.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "Falso. Corrección: They can often use simple words to say how they feel or what they want."
+  },
+  {
+    "id": "rc-tb-6",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Small children all learn and say single words before they learn and say groups of words.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "False",
+    "explanation": "Falso. Corrección: Some produce larger chunks (algunos producen frases enteras)."
+  },
+  {
+    "id": "rc-tb-7",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Children tend to learn regular verb forms before irregular ones.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "Verdadero (párrafo 4): por eso dicen «goed» en vez de «went»."
+  },
+  {
+    "id": "rc-tb-8",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Making mistakes is an effective way to learn language.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "Verdadero (párrafo 4): los errores son parte normal de la adquisición."
+  },
+  {
+    "id": "rc-tb-9",
+    "unit": "R1-2",
+    "source": "Student’s Book, 1&2 Revise and Check, p.27, Can you understand this text? b",
+    "type": "choice",
+    "question": "Read the article again. Mark the sentence True or False: Children pick up grammar rules without being taught.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": "True",
+    "explanation": "Verdadero (párrafo 5): descubren las reglas a partir de lo que oyen."
+  }
+]

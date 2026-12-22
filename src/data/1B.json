@@ -1,0 +1,1055 @@
+[
+  {
+    "id": "wb-1B-1a-1",
+    "example": true,
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My father is a bus driver, driving the same route every day, but he doesn't find it ___ (mon…).",
+    "answer": "monotonous",
+    "explanation": "Monotonous: monótono, siempre igual."
+  },
+  {
+    "id": "wb-1B-1a-2",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Arvin is working in a ___ (d…-e…) job with no chances of promotion.",
+    "answer": "dead-end",
+    "accepted": [
+      "dead end"
+    ],
+    "explanation": "Dead-end job: trabajo sin posibilidades de ascenso."
+  },
+  {
+    "id": "wb-1B-1a-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "My job as a nurse is very ___ (dem…), mainly because I have so many patients to look after.",
+    "answer": "demanding",
+    "explanation": "Demanding: que exige mucho esfuerzo."
+  },
+  {
+    "id": "wb-1B-1a-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Chloe is very ambitious; her dream is to get a ___ (h…-p…) job in finance.",
+    "answer": "high-powered",
+    "accepted": [
+      "high powered"
+    ],
+    "explanation": "High-powered: de alto nivel y mucha responsabilidad."
+  },
+  {
+    "id": "wb-1B-1a-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Being a psychologist tests my abilities, and I often find it ___ (ch…), but I love it!",
+    "answer": "challenging",
+    "explanation": "Challenging: que supone un reto."
+  },
+  {
+    "id": "wb-1B-1a-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Factory work can be extremely ___ (rep…); you often do the same thing every day.",
+    "answer": "repetitive",
+    "explanation": "Repetitive: repetitivo."
+  },
+  {
+    "id": "wb-1B-1a-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "The most ___ (mot…) thing about being a physical therapist is helping people get better.",
+    "answer": "motivating",
+    "explanation": "Motivating: motivador."
+  },
+  {
+    "id": "wb-1B-1a-8",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Being a sports coach is very ___ (rew…) when your team is doing well.",
+    "answer": "rewarding",
+    "explanation": "Rewarding: gratificante."
+  },
+  {
+    "id": "wb-1B-1a-9",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1a",
+    "type": "gap",
+    "question": "Complete the adjective (the first letters are given).",
+    "text": "Working nights as a security guard can be ___ (ted…) because nothing usually happens.",
+    "answer": "tedious",
+    "explanation": "Tedious: tedioso, aburrido."
+  },
+  {
+    "id": "wb-1B-1b-1",
+    "example": true,
+    "struck": [
+      "move"
+    ],
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: a change that you make in order to get a better job → ___",
+    "answer": "career move",
+    "explanation": "Career move: cambio profesional para mejorar."
+  },
+  {
+    "id": "wb-1B-1b-2",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: the act of looking for employment → ___",
+    "answer": "job-hunting",
+    "accepted": [
+      "job hunting"
+    ],
+    "explanation": "Job-hunting: búsqueda de empleo."
+  },
+  {
+    "id": "wb-1B-1b-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: a person who plans and organizes festivals and conferences, etc. → ___",
+    "answer": "events manager",
+    "explanation": "Events manager: organizador de eventos."
+  },
+  {
+    "id": "wb-1B-1b-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: examinations you have passed at school, college or university, etc. → ___",
+    "answer": "academic qualifications",
+    "explanation": "Academic qualifications: titulaciones académicas."
+  },
+  {
+    "id": "wb-1B-1b-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: the jobs you have done so far in your life → ___",
+    "answer": "work experience",
+    "explanation": "Work experience: experiencia laboral."
+  },
+  {
+    "id": "wb-1B-1b-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: a series of jobs within a company or profession, from the lowest paid to the highest paid → ___",
+    "answer": "career ladder",
+    "explanation": "Career ladder: escalafón profesional."
+  },
+  {
+    "id": "wb-1B-1b-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: people who work for government departments → ___",
+    "answer": "civil servants",
+    "explanation": "Civil servants: funcionarios."
+  },
+  {
+    "id": "wb-1B-1b-8",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1b",
+    "type": "gap",
+    "question": "Match the words in A to the words in B to make the collocation that fits the definition. A: academic, career (x2), civil, events, fast, job, work. B: experience, hunting, ladder, manager, move, qualifications, servants, track.",
+    "text": "Definition: a quick way to achieve a high position in a job → ___",
+    "answer": "fast track",
+    "explanation": "Fast track: vía rápida de ascenso."
+  },
+  {
+    "id": "wb-1B-1c-1",
+    "example": true,
+    "struck": [
+      "maternity",
+      "permanent"
+    ],
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "After his trial period, the company offered my husband a ___.",
+    "answer": "permanent contract",
+    "explanation": "Permanent contract: contrato indefinido."
+  },
+  {
+    "id": "wb-1B-1c-2",
+    "example": true,
+    "struck": [
+      "maternity",
+      "permanent"
+    ],
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "Ivy has just had a baby, so she's on ___.",
+    "answer": "maternity leave",
+    "explanation": "Maternity leave: baja por maternidad."
+  },
+  {
+    "id": "wb-1B-1c-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "Most people with a ___ work for at least 35 hours per week.",
+    "answer": "full-time contract",
+    "accepted": [
+      "full time contract"
+    ],
+    "explanation": "Full-time contract: contrato a jornada completa."
+  },
+  {
+    "id": "wb-1B-1c-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "My boss has flu, so he's been on ___ all week.",
+    "answer": "sick leave",
+    "explanation": "Sick leave: baja por enfermedad."
+  },
+  {
+    "id": "wb-1B-1c-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "Holly wants a ___ so she can look after her children in the afternoons.",
+    "answer": "part-time contract",
+    "accepted": [
+      "part time contract"
+    ],
+    "explanation": "Part-time contract: contrato a tiempo parcial."
+  },
+  {
+    "id": "wb-1B-1c-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "Being self-employed, I have a ___ with several different employers.",
+    "answer": "freelance contract",
+    "explanation": "Freelance contract: contrato como autónomo."
+  },
+  {
+    "id": "wb-1B-1c-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "I've used all my holiday, so I'll have to take ___ if I go to the Champions League final.",
+    "answer": "unpaid leave",
+    "explanation": "Unpaid leave: permiso sin sueldo."
+  },
+  {
+    "id": "wb-1B-1c-8",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "Tom's wife is ill in hospital, so he's on ___.",
+    "answer": "compassionate leave",
+    "explanation": "Compassionate leave: permiso por motivos familiares graves."
+  },
+  {
+    "id": "wb-1B-1c-9",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "The project is only running for three months, so they've given me a ___.",
+    "answer": "temporary contract",
+    "explanation": "Temporary contract: contrato temporal."
+  },
+  {
+    "id": "wb-1B-1c-10",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "Eddie and Sienna have got a new baby, so he's taken ___.",
+    "answer": "paternity leave",
+    "explanation": "Paternity leave: permiso por paternidad."
+  },
+  {
+    "id": "wb-1B-1c-11",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1c",
+    "type": "gap",
+    "question": "Complete the sentences with a collocation made from a word from the list + leave or contract. List: compassionate, freelance, full-time, maternity, part-time, paternity, permanent, sick, temporary, unpaid, zero-hours.",
+    "text": "One of the main disadvantages of a ___ is not knowing how much you'll earn from week to week.",
+    "answer": "zero-hours contract",
+    "accepted": [
+      "zero hours contract"
+    ],
+    "explanation": "Zero-hours contract: contrato sin horas garantizadas."
+  },
+  {
+    "id": "wb-1B-1d-1",
+    "example": true,
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. Where I work, there's a good relationship between management and the ___.",
+    "options": [
+      "staff",
+      "workforce",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Staff y workforce significan 'plantilla'; ambas valen."
+  },
+  {
+    "id": "wb-1B-1d-2",
+    "example": true,
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. We're looking for someone with good people ___ to fill this position.",
+    "options": [
+      "qualifications",
+      "skills",
+      "Both are possible"
+    ],
+    "answer": "skills",
+    "explanation": "People skills: habilidades sociales. Qualifications son titulaciones."
+  },
+  {
+    "id": "wb-1B-1d-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. ___ offered by the company include a car and free meals in the staff canteen.",
+    "options": [
+      "Benefits",
+      "Perks",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Benefits y perks: ventajas laborales."
+  },
+  {
+    "id": "wb-1B-1d-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. We're having a party after work tonight for one of my ___ who's retiring.",
+    "options": [
+      "colleagues",
+      "co-workers",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Colleagues y co-workers: compañeros de trabajo."
+  },
+  {
+    "id": "wb-1B-1d-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. Daisy's company ___ her for being late.",
+    "options": [
+      "fired",
+      "sacked",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Fire y sack: despedir."
+  },
+  {
+    "id": "wb-1B-1d-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. I got ___ last week, but they won't increase my salary until next year.",
+    "options": [
+      "a pay rise",
+      "promoted",
+      "Both are possible"
+    ],
+    "answer": "promoted",
+    "explanation": "Get promoted: ascender. Pay rise sí implicaría más sueldo."
+  },
+  {
+    "id": "wb-1B-1d-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. We're looking to ___ somebody with a positive, can-do attitude.",
+    "options": [
+      "employ",
+      "hire",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Employ y hire: contratar."
+  },
+  {
+    "id": "wb-1B-1d-8",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. If they don't offer me more money by the end of the year, I'm going to ___.",
+    "options": [
+      "quit",
+      "resign",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Quit y resign: dimitir."
+  },
+  {
+    "id": "wb-1B-1d-9",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. My husband is ___ with a bad back at the moment.",
+    "options": [
+      "off work",
+      "out of work",
+      "Both are possible"
+    ],
+    "answer": "off work",
+    "explanation": "Off work: de baja. Out of work: en paro."
+  },
+  {
+    "id": "wb-1B-1d-10",
+    "unit": "1B",
+    "source": "Workbook 1B, p.7, ej. 1d",
+    "type": "choice",
+    "question": "Choose the correct word. Choose 'Both are possible' if both words are possible. The company has announced that hundreds of employees will be ___.",
+    "options": [
+      "laid off",
+      "made redundant",
+      "Both are possible"
+    ],
+    "answer": "Both are possible",
+    "explanation": "Laid off y made redundant: despedidos por reducción de plantilla."
+  },
+  {
+    "id": "wb-1B-3-1",
+    "example": true,
+    "struck": [
+      "turf them out"
+    ],
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 3",
+    "type": "gap",
+    "question": "Complete the sentences with a phrase from the list: a bit cocky, a true geek, dire warnings, harder to call, major hold-ups, turf them out.",
+    "text": "I don't mind colleagues coming into my office to chat, but when I've got work to do, I have to ___.",
+    "answer": "turf them out",
+    "explanation": "Turf someone out: echar a alguien (informal)."
+  },
+  {
+    "id": "wb-1B-3-2",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 3",
+    "type": "gap",
+    "question": "Complete the sentences with a phrase from the list: a bit cocky, a true geek, dire warnings, harder to call, major hold-ups, turf them out.",
+    "text": "He didn't make a good impression on his first day at work because he was ___.",
+    "answer": "a bit cocky",
+    "explanation": "A bit cocky: algo chulo, demasiado seguro de sí."
+  },
+  {
+    "id": "wb-1B-3-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 3",
+    "type": "gap",
+    "question": "Complete the sentences with a phrase from the list: a bit cocky, a true geek, dire warnings, harder to call, major hold-ups, turf them out.",
+    "text": "The CEO gave a series of ___ about what would happen to our jobs if we lost the contract.",
+    "answer": "dire warnings",
+    "explanation": "Dire warnings: advertencias terribles."
+  },
+  {
+    "id": "wb-1B-3-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 3",
+    "type": "gap",
+    "question": "Complete the sentences with a phrase from the list: a bit cocky, a true geek, dire warnings, harder to call, major hold-ups, turf them out.",
+    "text": "I usually reach my office on time unless there are any ___.",
+    "answer": "major hold-ups",
+    "accepted": [
+      "major hold ups"
+    ],
+    "explanation": "Major hold-ups: retrasos importantes."
+  },
+  {
+    "id": "wb-1B-3-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 3",
+    "type": "gap",
+    "question": "Complete the sentences with a phrase from the list: a bit cocky, a true geek, dire warnings, harder to call, major hold-ups, turf them out.",
+    "text": "Some diseases are easy for doctors to diagnose, while others are much ___.",
+    "answer": "harder to call",
+    "explanation": "Harder to call: más difíciles de decidir."
+  },
+  {
+    "id": "wb-1B-3-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 3",
+    "type": "gap",
+    "question": "Complete the sentences with a phrase from the list: a bit cocky, a true geek, dire warnings, harder to call, major hold-ups, turf them out.",
+    "text": "My niece has won a scholarship to study software engineering – she's ___.",
+    "answer": "a true geek",
+    "explanation": "A true geek: un auténtico friki de la informática."
+  },
+  {
+    "id": "wb-1B-4a-1",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? We set off at dawn ___ avoid the rush-hour traffic.",
+    "options": [
+      "owing to",
+      "in order to",
+      "so as to"
+    ],
+    "answer": "owing to",
+    "explanation": "Para expresar finalidad: in order to / so as to. Owing to indica causa."
+  },
+  {
+    "id": "wb-1B-4a-2",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? Laila and her manager didn't get on at first. ___, Laila grew to like and respect her.",
+    "options": [
+      "However",
+      "Nevertheless",
+      "Consequently"
+    ],
+    "answer": "Consequently",
+    "explanation": "Aquí hace falta contraste (however/nevertheless); consequently indica resultado."
+  },
+  {
+    "id": "wb-1B-4a-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? ___ being the better player, Richard ended up losing the match.",
+    "options": [
+      "In spite of",
+      "Even though",
+      "Despite"
+    ],
+    "answer": "Even though",
+    "explanation": "Even though va seguido de sujeto + verbo, no de -ing."
+  },
+  {
+    "id": "wb-1B-4a-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? Sales figures have fallen drastically ___ the economic downturn.",
+    "options": [
+      "due to",
+      "because",
+      "owing to"
+    ],
+    "answer": "because",
+    "explanation": "Because necesita oración (sujeto + verbo); aquí va un sustantivo."
+  },
+  {
+    "id": "wb-1B-4a-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? The decorators covered the furniture with sheets ___ splash it with paint.",
+    "options": [
+      "so as not to",
+      "not to",
+      "in order not to"
+    ],
+    "answer": "not to",
+    "explanation": "Finalidad negativa: so as not to / in order not to."
+  },
+  {
+    "id": "wb-1B-4a-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? After his accident, my brother had to sell his car ___ he couldn't afford the insurance.",
+    "options": [
+      "as",
+      "since",
+      "due to"
+    ],
+    "answer": "due to",
+    "explanation": "Due to va con sustantivo; aquí sigue una oración completa."
+  },
+  {
+    "id": "wb-1B-4a-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? We accept full responsibility for the error and ___ wish to offer you a full refund.",
+    "options": [
+      "nevertheless",
+      "consequently",
+      "therefore"
+    ],
+    "answer": "nevertheless",
+    "explanation": "Aquí hace falta resultado (consequently/therefore), no contraste."
+  },
+  {
+    "id": "wb-1B-4a-8",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4a",
+    "type": "choice",
+    "question": "Which linker is NOT possible? I decided to extend my holiday ___ it meant I would have to ask for some unpaid leave.",
+    "options": [
+      "although",
+      "in case",
+      "even though"
+    ],
+    "answer": "in case",
+    "explanation": "In case = por si acaso; no expresa contraste."
+  },
+  {
+    "id": "wb-1B-4b-1",
+    "example": true,
+    "struck": [
+      "nevertheless",
+      "nonetheless"
+    ],
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "There's little chance that we will change the company director's mind. «However», it's important that we try. → ___",
+    "answer": "Nevertheless",
+    "accepted": [
+      "Nonetheless"
+    ],
+    "explanation": "Nevertheless / nonetheless: sin embargo (formal)."
+  },
+  {
+    "id": "wb-1B-4b-2",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "The company is trying to reduce costs, and «so» employees who leave are not being replaced. → ___",
+    "answer": "consequently",
+    "accepted": [
+      "therefore"
+    ],
+    "explanation": "Consequently / therefore: por lo tanto (formal)."
+  },
+  {
+    "id": "wb-1B-4b-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "I left a message «because» the head of human resources wasn't at her desk. → ___",
+    "answer": "as",
+    "accepted": [
+      "seeing as",
+      "since"
+    ],
+    "explanation": "As / seeing as / since: dado que."
+  },
+  {
+    "id": "wb-1B-4b-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "The project had to be abandoned «because of» a lack of funding. → ___",
+    "answer": "due to",
+    "accepted": [
+      "owing to"
+    ],
+    "explanation": "Due to / owing to: debido a (+ sustantivo)."
+  },
+  {
+    "id": "wb-1B-4b-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "She arrived early «to» get a good seat. → ___",
+    "answer": "in order to",
+    "accepted": [
+      "so as to"
+    ],
+    "explanation": "In order to / so as to: para (finalidad)."
+  },
+  {
+    "id": "wb-1B-4b-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "I knew that my supervisor was angry, «though» she hadn't said anything. → ___",
+    "answer": "although",
+    "accepted": [
+      "despite the fact that",
+      "even though"
+    ],
+    "explanation": "Although / even though / despite the fact that: aunque."
+  },
+  {
+    "id": "wb-1B-4b-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.8, ej. 4b",
+    "type": "gap",
+    "question": "Replace the word in «guillemets» with a more formal linker from the list (any valid one). List: although, as, consequently, despite the fact that, due to, even though, in order to, nevertheless, nonetheless, owing to, seeing as, since, so as to, therefore, yet.",
+    "text": "He has a well-paid job, «but» he never seems to have any money. → ___",
+    "answer": "yet",
+    "explanation": "Yet: pero, sin embargo (más formal que but)."
+  },
+  {
+    "id": "wb-1B-4c-1",
+    "example": true,
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "We have not received payment for your last bill. Consequently, you are being sent a reminder. (since) → You are being sent a reminder ___.",
+    "answer": "since we have not received payment for your last bill",
+    "explanation": "Since = dado que (causa)."
+  },
+  {
+    "id": "wb-1B-4c-2",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "She wrote down the appointment so that she wouldn't forget it. (so as) → She wrote down the appointment ___.",
+    "answer": "so as not to forget it",
+    "explanation": "So as not to + infinitivo: para no + verbo."
+  },
+  {
+    "id": "wb-1B-4c-3",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "The motorway is being resurfaced, and so it will be closed until the end of the year. (result) → The motorway is being resurfaced, and ___.",
+    "answer": "as a result it will be closed until the end of the year",
+    "accepted": [
+      "as a result will be closed until the end of the year"
+    ],
+    "explanation": "As a result: como resultado."
+  },
+  {
+    "id": "wb-1B-4c-4",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "I might be going out, so you'd better take your keys. (in case) → You'd better take your keys ___.",
+    "answer": "in case I go out",
+    "explanation": "In case + presente: por si acaso."
+  },
+  {
+    "id": "wb-1B-4c-5",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "He decided to apply for the job although he didn't meet all the requirements. (despite) → He decided to apply for the job ___.",
+    "answer": "despite not meeting all the requirements",
+    "accepted": [
+      "despite the fact that he didn't meet all the requirements",
+      "despite the fact that he didn’t meet all the requirements"
+    ],
+    "explanation": "Despite + -ing, o despite the fact that + oración."
+  },
+  {
+    "id": "wb-1B-4c-6",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "I had an early night in order to be ready for the exam the next day. (so that) → I had an early night ___.",
+    "answer": "so that I would be ready for the exam the next day",
+    "explanation": "So that + would/could: finalidad en pasado."
+  },
+  {
+    "id": "wb-1B-4c-7",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "She was offered the job, even though she wasn't able to go to the interview. (spite) → She was offered the job ___.",
+    "answer": "in spite of not being able to go to the interview",
+    "accepted": [
+      "in spite of the fact that she wasn't able to go to the interview",
+      "in spite of the fact that she wasn’t able to go to the interview"
+    ],
+    "explanation": "In spite of + -ing, o in spite of the fact that + oración."
+  },
+  {
+    "id": "wb-1B-4c-8",
+    "unit": "1B",
+    "source": "Workbook 1B, p.9, ej. 4c",
+    "type": "gap",
+    "question": "Complete the second sentence so that it has a similar meaning to the first sentence. Use the words in brackets.",
+    "text": "He was unable to attend the conference because he was ill. (owing) → He was unable to attend the conference ___.",
+    "answer": "owing to being ill",
+    "accepted": [
+      "owing to the fact he was ill",
+      "owing to the fact that he was ill"
+    ],
+    "explanation": "Owing to + -ing o sustantivo, o owing to the fact (that) + oración."
+  },
+  {
+    "id": "gb-1B-a-1",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. We can't afford to have a holiday this year ___ we've got an overdraft at the bank.",
+    "options": [
+      "as",
+      "yet"
+    ],
+    "answer": "as",
+    "explanation": "as introduce la causa."
+  },
+  {
+    "id": "gb-1B-a-2",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. Could we rearrange my timetable ___ I don't have so many classes on Fridays?",
+    "options": [
+      "so that",
+      "in case"
+    ],
+    "answer": "so that",
+    "explanation": "so that expresa propósito."
+  },
+  {
+    "id": "gb-1B-a-3",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. I got to the interview on time ___ the fact that my train was late.",
+    "options": [
+      "due to",
+      "in spite of"
+    ],
+    "answer": "in spite of",
+    "explanation": "Contraste: a pesar de."
+  },
+  {
+    "id": "gb-1B-a-4",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. It isn't worth phoning Alex, ___ he's arriving in five minutes.",
+    "options": [
+      "seeing that",
+      "so that"
+    ],
+    "answer": "seeing that",
+    "explanation": "seeing that = ya que."
+  },
+  {
+    "id": "gb-1B-a-5",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. He gets a good salary ___ the job itself is quite monotonous.",
+    "options": [
+      "though",
+      "since"
+    ],
+    "answer": "though",
+    "explanation": "Contraste."
+  },
+  {
+    "id": "gb-1B-b-1",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. b",
+    "type": "choice",
+    "question": "Circle the better option according to register. I've been off work for the last three days ___ this nasty cough I've got.",
+    "options": [
+      "because of",
+      "owing to"
+    ],
+    "answer": "because of",
+    "explanation": "Registro informal: because of."
+  },
+  {
+    "id": "gb-1B-b-2",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. b",
+    "type": "choice",
+    "question": "Circle the better option according to register. The organization has severe financial problems, and ___ half the staff have been laid off.",
+    "options": [
+      "so",
+      "consequently"
+    ],
+    "answer": "consequently",
+    "explanation": "Registro formal: consequently."
+  },
+  {
+    "id": "gb-1B-b-3",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. b",
+    "type": "choice",
+    "question": "Circle the better option according to register. The company has reported declining sales this year. ___, they have so far managed to avoid any staff cuts.",
+    "options": [
+      "Nevertheless",
+      "But"
+    ],
+    "answer": "Nevertheless",
+    "explanation": "Formal e inicio de oración con coma."
+  },
+  {
+    "id": "gb-1B-b-4",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. b",
+    "type": "choice",
+    "question": "Circle the better option according to register. I stopped at a service station ___ fill up with petrol.",
+    "options": [
+      "to",
+      "in order to"
+    ],
+    "answer": "to",
+    "explanation": "Informal: to."
+  },
+  {
+    "id": "gb-1B-b-5",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. b",
+    "type": "choice",
+    "question": "Circle the better option according to register. I thought it was an amazing book. It was a bit depressing, ___.",
+    "options": [
+      "though",
+      "however"
+    ],
+    "answer": "though",
+    "explanation": "though al final de frase, informal."
+  },
+  {
+    "id": "gb-1B-b-6",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. b",
+    "type": "choice",
+    "question": "Circle the better option according to register. We regret to announce that the performance has been cancelled ___ technical problems.",
+    "options": [
+      "due to",
+      "because of"
+    ],
+    "answer": "due to",
+    "explanation": "Anuncio formal: due to."
+  },
+  {
+    "id": "gb-1B-c-1",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. c",
+    "type": "gap",
+    "question": "Join the sentences using the bold word(s), making any necessary changes.",
+    "text": "Our seats were a long way from the stage. We enjoyed the play. (in spite) → We ___",
+    "answer": "enjoyed the play in spite of the fact that our seats were a long way from the stage",
+    "explanation": "in spite of + the fact that / -ing.",
+    "accepted": [
+      "We enjoyed the play in spite of the fact that our seats were a long way from the stage",
+      "enjoyed the play in spite of our seats being a long way from the stage",
+      "We enjoyed the play in spite of our seats being a long way from the stage"
+    ]
+  },
+  {
+    "id": "gb-1B-c-2",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. c",
+    "type": "gap",
+    "question": "Join the sentences using the bold word(s), making any necessary changes.",
+    "text": "It took us ages to get there. The traffic was heavy. (because of) → It ___",
+    "answer": "took us ages to get there because of the heavy traffic",
+    "explanation": "because of + sustantivo.",
+    "accepted": [
+      "It took us ages to get there because of the heavy traffic"
+    ]
+  },
+  {
+    "id": "gb-1B-c-3",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. c",
+    "type": "gap",
+    "question": "Join the sentences using the bold word(s), making any necessary changes.",
+    "text": "I took the price off the bag. I didn't want Becky to know how much it had cost. (so) → I ___",
+    "answer": "took the price off the bag so Becky wouldn't know how much it had cost",
+    "explanation": "so (that) + would con cambio de sujeto.",
+    "accepted": [
+      "I took the price off the bag so Becky wouldn't know how much it had cost",
+      "took the price off the bag so that Becky wouldn't know how much it had cost",
+      "I took the price off the bag so that Becky wouldn't know how much it had cost"
+    ]
+  },
+  {
+    "id": "gb-1B-c-4",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. c",
+    "type": "gap",
+    "question": "Join the sentences using the bold word(s), making any necessary changes.",
+    "text": "Keep the receipt for the sweater. Your dad might not like it. (in case) → Keep ___",
+    "answer": "the receipt for the sweater in case your dad doesn't like it",
+    "explanation": "in case + presente.",
+    "accepted": [
+      "Keep the receipt for the sweater in case your dad doesn't like it"
+    ]
+  },
+  {
+    "id": "gb-1B-c-5",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. c",
+    "type": "gap",
+    "question": "Join the sentences using the bold word(s), making any necessary changes.",
+    "text": "Susanna is an only child. She isn't at all spoilt. (even though) → Susanna ___",
+    "answer": "isn't at all spoilt even though she's an only child",
+    "explanation": "even though: contraste enfático.",
+    "accepted": [
+      "Susanna isn't at all spoilt even though she's an only child",
+      "isn't at all spoilt even though she is an only child"
+    ]
+  },
+  {
+    "id": "gb-1B-c-6",
+    "unit": "1B",
+    "source": "Student’s Book, Grammar Bank 1B, ej. c",
+    "type": "gap",
+    "question": "Join the sentences using the bold word(s), making any necessary changes.",
+    "text": "Prices have risen. Production costs have increased. (due to) → Prices ___",
+    "answer": "have risen due to an increase in production costs",
+    "explanation": "due to + sustantivo o the fact that.",
+    "accepted": [
+      "Prices have risen due to an increase in production costs",
+      "have risen due to the fact that production costs have increased",
+      "have risen due to increased production costs"
+    ]
+  }
+]
