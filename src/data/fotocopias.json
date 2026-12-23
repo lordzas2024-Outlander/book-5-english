@@ -1,0 +1,880 @@
+[
+  {
+    "id": "foto-1B-a-1",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. I had always wanted to be an accounts manager, ___ I was thrilled when I got the job, but little did I know what was waiting for me on my first day.",
+    "options": [
+      "so",
+      "although",
+      "despite"
+    ],
+    "answer": "so",
+    "explanation": "Expresa resultado o consecuencia: siempre quise ser accounts manager, así que (so) me entusiasmó conseguir el puesto. (Solución propuesta: el PDF no incluye clave).",
+    "example": true
+  },
+  {
+    "id": "foto-1B-a-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. For some reason, he just refused to take any responsibility for dealing with the clients, and ___, I was forced to deal with all the problems by myself.",
+    "options": [
+      "consequently",
+      "so as to",
+      "although"
+    ],
+    "answer": "consequently",
+    "explanation": "Conector de resultado entre comas tras 'and'. (Solución propuesta: el PDF no incluye clave)."
+  },
+  {
+    "id": "foto-1B-a-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. I used to stay late at the office almost every night ___ miss any of the clients' deadlines.",
+    "options": [
+      "because of",
+      "so that",
+      "so as not to"
+    ],
+    "answer": "so as not to",
+    "explanation": "Propósito negativo seguido de infinitivo (miss). 'so that' necesitaría sujeto + verbo. (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-a-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. It seems ridiculous now, but I was so stressed that I used to check my emails every five minutes, even at weekends, ___ there was an urgent message asking me to sort something out.",
+    "options": [
+      "so that",
+      "in case",
+      "as a result"
+    ],
+    "answer": "in case",
+    "explanation": "'in case' introduce una precaución ('por si acaso'). (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-a-5",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. a",
+    "type": "choice",
+    "question": "Circle the correct linker. It was worth it in the end, ___, because eventually my boss was fired and I got promoted in his place!",
+    "options": [
+      "though",
+      "but",
+      "as"
+    ],
+    "answer": "though",
+    "explanation": "Solo 'though' puede ir entre comas al final de la proposición para expresar contraste. (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-b-0",
+    "example": true,
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. b",
+    "type": "gap",
+    "struck": [
+      "although"
+    ],
+    "question": "Complete the text with a linker from the list (as, as a result, but, despite, however, so that). Two are not needed.",
+    "text": "___ I really love student life now, it wasn't so easy in the beginning.",
+    "answer": "Although",
+    "explanation": "Ejemplo resuelto en la fotocopia. 'Although' introduce contraste + sujeto y verbo."
+  },
+  {
+    "id": "foto-1B-b-1",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. b",
+    "type": "gap",
+    "struck": [
+      "although"
+    ],
+    "question": "Complete the text with a linker from the list (as, as a result, but, despite, however, so that). Two are not needed.",
+    "text": "I don't know exactly how it happened, ___ somehow, during the game, I tripped and fell really hard on my right arm and broke it.",
+    "answer": "but",
+    "explanation": "Contraste en medio de la misma oración. (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-b-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. b",
+    "type": "gap",
+    "struck": [
+      "although"
+    ],
+    "question": "Complete the text with a linker from the list (as, as a result, but, despite, however, so that). Two are not needed.",
+    "text": "___, I got really behind with my essays and I had to take an extra class later in the year...",
+    "answer": "As a result",
+    "explanation": "Consecuencia al inicio de frase seguida de coma. (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-b-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. b",
+    "type": "gap",
+    "struck": [
+      "although"
+    ],
+    "question": "Complete the text with a linker from the list (as, as a result, but, despite, however, so that). Two are not needed.",
+    "text": "...and I had to take an extra class later in the year ___ I could catch up.",
+    "answer": "so that",
+    "explanation": "Propósito seguido de sujeto + verbo modal (I could catch up). (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-b-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. b",
+    "type": "gap",
+    "struck": [
+      "although"
+    ],
+    "question": "Complete the text with a linker from the list (as, as a result, but, despite, however, so that). Two are not needed.",
+    "text": "___, things got better eventually.",
+    "answer": "However",
+    "explanation": "Contraste al principio de oración seguido de coma. (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-c-0",
+    "example": true,
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. c",
+    "type": "gap",
+    "question": "Complete the text with a suitable linker. Sometimes more than one answer is possible.",
+    "text": "___ all the free time, retirement isn't just a question of enjoying yourself and feeling happy that you never have to work again.",
+    "answer": "Despite",
+    "accepted": [
+      "In spite of"
+    ],
+    "explanation": "Ejemplo resuelto en la fotocopia. 'Despite' + sintagma nominal."
+  },
+  {
+    "id": "foto-1B-c-1",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. c",
+    "type": "gap",
+    "question": "Complete the text with a suitable linker. Sometimes more than one answer is possible.",
+    "text": "___ he had always been committed to his career, it wasn't easy just to give it up overnight.",
+    "answer": "As",
+    "accepted": [
+      "Since",
+      "Because"
+    ],
+    "explanation": "Expresa causa: como siempre había estado comprometido con su carrera… (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-c-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. c",
+    "type": "gap",
+    "question": "Complete the text with a suitable linker. Sometimes more than one answer is possible.",
+    "text": "We decided to move to the countryside ___ be nearer to our daughter and her family...",
+    "answer": "to",
+    "accepted": [
+      "so as to",
+      "in order to"
+    ],
+    "explanation": "Propósito seguido de infinitivo (be nearer). (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-c-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. c",
+    "type": "gap",
+    "question": "Complete the text with a suitable linker. Sometimes more than one answer is possible.",
+    "text": "Of course, we did babysit for our daughter sometimes ___ she could go out in the evenings...",
+    "answer": "so that",
+    "accepted": [
+      "so"
+    ],
+    "explanation": "Propósito seguido de sujeto + verbo (she could go out). (Solución propuesta)."
+  },
+  {
+    "id": "foto-1B-c-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. c",
+    "type": "gap",
+    "question": "Complete the text with a suitable linker. Sometimes more than one answer is possible.",
+    "text": "Frank wasn't keen at first, ___ once we got there, we had a wonderful time.",
+    "answer": "but",
+    "explanation": "Contraste entre dos proposiciones. (Solución propuesta).",
+    "accepted": [
+      "though",
+      "although"
+    ]
+  },
+  {
+    "id": "foto-1B-c-5",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 1B Grammar, discourse markers (1): linkers, ej. c",
+    "type": "gap",
+    "question": "Complete the text with a suitable linker. Sometimes more than one answer is possible.",
+    "text": "And it's all ___ the dance class. I don't know what we would have done without it!",
+    "answer": "because of",
+    "accepted": [
+      "thanks to",
+      "due to",
+      "down to"
+    ],
+    "explanation": "Causa positiva seguida de sustantivo (the dance class). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-1",
+    "example": true,
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Read the story and put the verb in brackets in the most appropriate form. Sometimes more than one answer is possible.",
+    "text": "I ___ (look forward) to starting school for some time...",
+    "answer": "'d been looking forward",
+    "accepted": [
+      "had been looking forward"
+    ],
+    "explanation": "Ejemplo resuelto en la fotocopia. Past perfect continuous para una acción prolongada anterior al pasado."
+  },
+  {
+    "id": "foto-2A-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "...because I ___ (not have) any siblings, so I thought it was going to be the perfect opportunity to make new friends and have fun.",
+    "answer": "didn't have",
+    "accepted": [
+      "did not have"
+    ],
+    "explanation": "Estado en pasado (have de posesión no suele ir en forma continua). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "On the first day, I ___ (play) with my new classmates when the teacher interrupted us...",
+    "answer": "was playing",
+    "explanation": "Acción en progreso en el pasado interrumpida por otra puntual. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "On the first day, I was playing with my new classmates when the teacher ___ (interrupt) us and asked us to pay attention.",
+    "answer": "interrupted",
+    "explanation": "Acción puntual que interrumpe a 'was playing'. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-5",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form. Include 'always'.",
+    "text": "He was the pet I ___ (always / want)...",
+    "answer": "had always wanted",
+    "accepted": [
+      "'d always wanted"
+    ],
+    "explanation": "Past perfect para un deseo anterior al momento narrado. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-6",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form. Include 'never'.",
+    "text": "...but ___ (never / allow) to have.",
+    "answer": "had never been allowed",
+    "accepted": [
+      "'d never been allowed"
+    ],
+    "explanation": "Past perfect en pasiva. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-7",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "I ___ (get) to school very early every day...",
+    "answer": "would get",
+    "accepted": [
+      "used to get",
+      "got"
+    ],
+    "explanation": "Hábito pasado de acción: valen 'would get', 'used to get' o 'got'. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-8",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "...and I ___ (feed) and play with him.",
+    "answer": "would feed",
+    "accepted": [
+      "used to feed"
+    ],
+    "explanation": "Hábito repetido en el pasado (acción). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-9",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "I ___ (not want) to let the other children near him because I wanted Hammy to be my new best friend!",
+    "answer": "didn't want",
+    "accepted": [
+      "did not want"
+    ],
+    "explanation": "Verbo estativo (want) en pasado simple. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-10",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "My mum hadn't been too keen on having a hamster in the house, but I'd been very persuasive – I ___ (be) very resourceful as a child – and finally she agreed.",
+    "answer": "was",
+    "accepted": [
+      "used to be"
+    ],
+    "explanation": "Estado pasado: 'was' o 'used to be' (no 'would'). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-11",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "However, as I ___ (take) him out of his cage...",
+    "answer": "was taking",
+    "explanation": "Acción en desarrollo en el momento del incidente. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-12",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "...he ___ (bite) me...",
+    "answer": "bit",
+    "explanation": "Acción puntual consecutiva (bite → bit). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-13",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "...I ___ (drop) him, and Hammy ran away!",
+    "answer": "dropped",
+    "explanation": "Acción puntual consecutiva en pasado simple. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-14",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "I ___ (not be) a child who cried very often, but on that occasion I spent all weekend crying and looking for Hammy.",
+    "answer": "wasn't",
+    "accepted": [
+      "was not",
+      "didn't use to be",
+      "did not use to be"
+    ],
+    "explanation": "Estado en el pasado: 'wasn't' o 'didn't use to be'. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-15",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "I wasn't a child who ___ (cry) very often...",
+    "answer": "cried",
+    "accepted": [
+      "used to cry",
+      "would cry"
+    ],
+    "explanation": "Hábito pasado. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-16",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "Sadly, though, Hammy ___ (go) forever and I never saw him again.",
+    "answer": "had gone",
+    "accepted": [
+      "'d gone",
+      "was gone"
+    ],
+    "explanation": "Past perfect para indicar el resultado ya consumado. (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-17",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "As I ___ (explain) to the teacher what had happened, I realized that the rest of the class were looking at me with hatred in their eyes...",
+    "answer": "was explaining",
+    "explanation": "Acción en curso cuando se dio cuenta ('realized'). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-18",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "As I was explaining to the teacher what ___ (happen)...",
+    "answer": "had happened",
+    "accepted": [
+      "'d happened"
+    ],
+    "explanation": "Acción anterior a la explicación (past perfect). (Solución propuesta)."
+  },
+  {
+    "id": "foto-2A-19",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "Nobody ___ (speak) to me for at least a week...",
+    "answer": "spoke",
+    "explanation": "Hecho pasado concreto en pasado simple (speak → spoke). (Solución propuesta).",
+    "accepted": [
+      "would speak"
+    ]
+  },
+  {
+    "id": "foto-2A-20",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 2A Grammar, the past: habitual events and specific incidents",
+    "type": "gap",
+    "question": "Put the verb in brackets in the most appropriate form.",
+    "text": "...and I remember it being the worst feeling I ___ (experience) in the four short years of my life.",
+    "answer": "had experienced",
+    "accepted": [
+      "'d experienced",
+      "had ever experienced",
+      "'d ever experienced"
+    ],
+    "explanation": "Superlativo referido a una experiencia previa en el pasado: past perfect. (Solución propuesta)."
+  },
+  {
+    "id": "foto-3A-voc-1",
+    "example": true,
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "Both of my parents are «growing older», but they still lead very active lives.",
+    "answer": "getting on",
+    "explanation": "Ejemplo resuelto en la fotocopia: get on = hacerse mayor."
+  },
+  {
+    "id": "foto-3A-voc-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "Can you stop annoying me and just let me «continue» my work?",
+    "answer": "get on with",
+    "explanation": "get on with something = continuar haciendo algo."
+  },
+  {
+    "id": "foto-3A-voc-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "My husband and I «met» at school and we've been together ever since.",
+    "answer": "got together",
+    "explanation": "Según la clave de la fotocopia: got together."
+  },
+  {
+    "id": "foto-3A-voc-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "What's the best way to «move from one place to another» in this city?",
+    "answer": "get around",
+    "explanation": "get around = desplazarse por un lugar."
+  },
+  {
+    "id": "foto-3A-voc-5",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "Could you please «throw away» all the old clothes you don't wear anymore?",
+    "answer": "get rid of",
+    "explanation": "get rid of = deshacerse de."
+  },
+  {
+    "id": "foto-3A-voc-6",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "I thought we'd made it clear that we'd meet at the restaurant, but somehow she «misunderstood» and was waiting for us to pick her up.",
+    "answer": "got the wrong end of the stick",
+    "explanation": "get the wrong end of the stick = malinterpretar una situación."
+  },
+  {
+    "id": "foto-3A-voc-7",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "Come on! We'll be late if you don't «hurry up».",
+    "answer": "get a move on",
+    "explanation": "get a move on = darse prisa."
+  },
+  {
+    "id": "foto-3A-voc-8",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "I liked him to begin with, but he's now really starting to «annoy me».",
+    "answer": "get on my nerves",
+    "explanation": "get on someone's nerves = poner de los nervios."
+  },
+  {
+    "id": "foto-3A-voc-9",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "I tried to explain the problem to my father, but I just can't «make him understand».",
+    "answer": "get through to him",
+    "explanation": "get through to someone = lograr que alguien te entienda."
+  },
+  {
+    "id": "foto-3A-voc-10",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "My parents always let my little sister «do whatever she wants» – that's why she's so spoilt.",
+    "answer": "get her own way",
+    "explanation": "get your own way = salirse con la suya."
+  },
+  {
+    "id": "foto-3A-voc-11",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "Not having enough time for myself really «depresses me».",
+    "answer": "gets me down",
+    "explanation": "get someone down = deprimir o desanimar."
+  },
+  {
+    "id": "foto-3A-voc-12",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "Martha was dumped by her ex-boyfriend and now she wants to «take revenge» on him.",
+    "answer": "get her own back",
+    "explanation": "get your own back (on someone) = vengarse."
+  },
+  {
+    "id": "foto-3A-voc-13",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "If I «had the opportunity» to go and live abroad, I think I'd probably take it.",
+    "answer": "got the chance",
+    "explanation": "get the chance = tener la oportunidad."
+  },
+  {
+    "id": "foto-3A-voc-14",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "I've told my mum time after time that I can't afford to move out, but she just doesn't seem to «hear what I'm saying»!",
+    "answer": "get the message",
+    "explanation": "get the message = captar la indirecta / entender el mensaje."
+  },
+  {
+    "id": "foto-3A-voc-15",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "You need to «change your attitude and work harder» or you'll fail all your exams.",
+    "answer": "get your act together",
+    "explanation": "get your act together = ponerse las pilas."
+  },
+  {
+    "id": "foto-3A-voc-16",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "It's difficult to «contact» George because he never has his phone switched on.",
+    "answer": "get hold of",
+    "explanation": "get hold of someone = localizar o contactar a alguien."
+  },
+  {
+    "id": "foto-3A-voc-17",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "It's not easy «managing to live» on a student grant, especially in a big city.",
+    "answer": "getting by",
+    "explanation": "get by = apañárselas (sobrevivir económicamente)."
+  },
+  {
+    "id": "foto-3A-voc-18",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Vocabulary, Phrases with get",
+    "type": "gap",
+    "question": "Replace the words in «guillemets» with the correct form of a phrase with get.",
+    "text": "I tried to walk past her, but she wouldn't «move to the side to let me pass».",
+    "answer": "get out of the way",
+    "accepted": [
+      "get out of my way"
+    ],
+    "explanation": "get out of the / my way = apartarse del camino."
+  },
+  {
+    "id": "foto-3A-gram-a-1",
+    "example": true,
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "She was in the middle of getting her hair ___, so I said I'd call her back.",
+    "answer": "done",
+    "explanation": "Ejemplo resuelto en la fotocopia. get + objeto + participio (causativa)."
+  },
+  {
+    "id": "foto-3A-gram-a-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "Quite a few of our things got ___ when we were moving into our new house.",
+    "answer": "broken",
+    "explanation": "Pasiva informal con get + participio (broken)."
+  },
+  {
+    "id": "foto-3A-gram-a-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "I got the children ___ their rooms whilst I put away the shopping.",
+    "answer": "to tidy",
+    "explanation": "get + persona + to + infinitivo = convencer o hacer que alguien haga algo."
+  },
+  {
+    "id": "foto-3A-gram-a-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "It took my brother a long time to get ___ to living in a different country.",
+    "answer": "used",
+    "explanation": "get used to + -ing = acostumbrarse a."
+  },
+  {
+    "id": "foto-3A-gram-a-5",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "Top bosses often get ___ substantial bonuses at the end of the year.",
+    "answer": "paid",
+    "explanation": "get paid = cobrar / recibir pago."
+  },
+  {
+    "id": "foto-3A-gram-a-6",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "I was wondering if you could get Elena ___ the figures for me.",
+    "answer": "to check",
+    "explanation": "get + persona + to + infinitivo."
+  },
+  {
+    "id": "foto-3A-gram-a-7",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "We got the kitchen ___ by a professional.",
+    "answer": "redesigned",
+    "explanation": "Causativa: get + objeto + participio."
+  },
+  {
+    "id": "foto-3A-gram-a-8",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "Do you think you could get Paul ___ me later?",
+    "answer": "to call",
+    "explanation": "get + persona + to + infinitivo."
+  },
+  {
+    "id": "foto-3A-gram-a-9",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "The meeting wasn't great; we couldn't get the managers ___ to our plans.",
+    "answer": "to agree",
+    "explanation": "get + persona + to + infinitivo."
+  },
+  {
+    "id": "foto-3A-gram-a-10",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. a",
+    "type": "gap",
+    "struck": [
+      "do"
+    ],
+    "question": "Complete the sentence with the correct form of a word from the list: agree, break, call, check, make, pay, redesign, tidy, use.",
+    "text": "Unfortunately, Martin got ___ redundant when the factory closed.",
+    "answer": "made",
+    "explanation": "get made redundant = ser despedido por reducción de plantilla."
+  },
+  {
+    "id": "foto-3A-gram-b-1",
+    "example": true,
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "Women should always receive the same pay as men.",
+    "answer": "Women should always get paid the same as men.",
+    "explanation": "Ejemplo resuelto en la fotocopia."
+  },
+  {
+    "id": "foto-3A-gram-b-2",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "Some business owners have enriched themselves at the expense of their workforce.",
+    "answer": "Some business owners have got rich at the expense of their workforce.",
+    "explanation": "get + adjetivo (become): enrich themselves → get rich.",
+    "accepted": [
+      "Some business owners have gotten rich at the expense of their workforce."
+    ]
+  },
+  {
+    "id": "foto-3A-gram-b-3",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "You need to go for an eye test.",
+    "answer": "You need to get your eyes tested.",
+    "explanation": "Causativa: get + objeto + participio."
+  },
+  {
+    "id": "foto-3A-gram-b-4",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "He received ten years in prison for fraud.",
+    "answer": "He got ten years in prison for fraud.",
+    "explanation": "get = receive."
+  },
+  {
+    "id": "foto-3A-gram-b-5",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "Buying food from farmers' markets is eco-friendly, but much more expensive.",
+    "answer": "Getting food from farmers' markets is eco-friendly, but much more expensive.",
+    "explanation": "get = buy."
+  },
+  {
+    "id": "foto-3A-gram-b-6",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "He's becoming more accustomed to the weather here.",
+    "answer": "He's getting used to the weather here.",
+    "accepted": [
+      "He's getting more accustomed to the weather here.",
+      "He is getting used to the weather here.",
+      "He is getting more accustomed to the weather here."
+    ],
+    "explanation": "get used to / get more accustomed to."
+  },
+  {
+    "id": "foto-3A-gram-b-7",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "Someone stole my bike last night.",
+    "answer": "My bike got stolen last night.",
+    "explanation": "Pasiva informal con get + participio."
+  },
+  {
+    "id": "foto-3A-gram-b-8",
+    "unit": "FOTOCOPIAS",
+    "source": "Fotocopia 3A Grammar, get, ej. b",
+    "type": "gap",
+    "question": "Rewrite the sentence using a form of get.",
+    "text": "You'll never make him understand.",
+    "answer": "You'll never get him to understand.",
+    "accepted": [
+      "You will never get him to understand."
+    ],
+    "explanation": "get + persona + to + infinitivo = persuadir / lograr que alguien haga algo."
+  }
+]

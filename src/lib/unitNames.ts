@@ -2,6 +2,7 @@
 // is not what the learner should read.
 const unitNames: Record<string, string> = {
   'R1-2': 'Revise and Check 1-2',
+  'FOTOCOPIAS': 'Fotocopias',
 }
 
 export function unitLabel(code: string, prefix = 'Unidad') {

@@ -10,6 +10,10 @@ describe('normalizeGapAnswer', () => {
     expect(normalizeGapAnswer('it’s')).toBe(normalizeGapAnswer("it's"))
   })
 
+  it('ignores case, extra whitespace, a final period and apostrophe style', () => {
+    expect(normalizeGapAnswer("  CAN'T  GO.  ")).toBe(normalizeGapAnswer("can’t go"))
+  })
+
   it('treats hyphen and space equally in compound words', () => {
     expect(normalizeGapAnswer('full-time')).toBe(normalizeGapAnswer('full time'))
   })

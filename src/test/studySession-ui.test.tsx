@@ -83,4 +83,35 @@ describe('Flujo de sesión', () => {
     expect(screen.getByText('Unidad 1A · Pregunta 1 de 1')).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'First question' })).toBeInTheDocument()
   })
+
+  it('Enter ignora repetición, IME y controles enfocados', () => {
+    const record = vi.fn()
+    render(<StudySession items={items} exam={false} onExit={vi.fn()} onRecord={record} />)
+    const input = screen.getByLabelText('Tu respuesta')
+    fireEvent.change(input, { target: { value: 'hello' } })
+
+    fireEvent.keyDown(input, { key: 'Enter', repeat: true })
+    fireEvent.keyDown(input, { key: 'Enter', isComposing: true })
+    expect(record).not.toHaveBeenCalled()
+
+    fireEvent.keyDown(screen.getByTestId('session-submit-button'), { key: 'Enter' })
+    fireEvent.keyDown(screen.getByTestId('session-exit-button'), { key: 'Enter' })
+    expect(record).not.toHaveBeenCalled()
+  })
+
+  it('Enter funciona fuera del main y después de seleccionar una opción', () => {
+    const record = vi.fn()
+    const choice: StudyItem = {
+      unitCode: '1A',
+      key: 'choice',
+      exercise: { type: 'choice', question: 'Choose', answer: 'hello', options: ['hello', 'world'] },
+    }
+    render(<StudySession items={[choice]} exam={false} onExit={vi.fn()} onRecord={record} />)
+
+    fireEvent.click(screen.getByTestId('session-option-A'))
+    fireEvent.keyDown(document, { key: 'Enter' })
+    expect(record).toHaveBeenCalledExactlyOnceWith([{ item: choice, correct: true }])
+    fireEvent.keyDown(document, { key: 'Enter' })
+    expect(screen.getByText('Resumen de sesión')).toBeInTheDocument()
+  })
 })

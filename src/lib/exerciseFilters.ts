@@ -7,6 +7,7 @@ type Filterable = { source?: string; type: 'choice' | 'gap' }
 
 export function exerciseBlock(source?: string): string {
   if (!source) return 'Otros'
+  if (/^Fotocopias?/i.test(source)) return 'Fotocopias'
   if (/Revise and Check/i.test(source)) {
     if (/understand this text/i.test(source)) return 'Reading'
     if (/Vocabulary/i.test(source)) return 'Vocabulary'

@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { checkStudyAnswer, getStudyHint, getStudyScore, type StudyItem } from '@/lib/studySession'
 import { unitLabel } from '@/lib/unitNames'
 import Confetti from './Confetti'
@@ -51,6 +51,31 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
     }
   }
 
+  useEffect(() => {
+    mainRef.current?.focus()
+  }, [finished, index])
+
+  useEffect(() => {
+    const handleEnter = (event: KeyboardEvent) => {
+      if (
+        event.key !== 'Enter'
+        || event.repeat
+        || event.isComposing
+        || finished
+      ) return
+
+      const target = event.target
+      if (target instanceof Element && target.closest('button, summary')) return
+
+      event.preventDefault()
+      if (result !== null) advance(answers)
+      else submit()
+    }
+
+    document.addEventListener('keydown', handleEnter)
+    return () => document.removeEventListener('keydown', handleEnter)
+  }, [finished, index, result, answer, answers, exam, queue])
+
   const retry = () => {
     setQueue(missed)
     setIndex(0)
@@ -65,13 +90,7 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
   const score = getStudyScore(results)
 
   return (
-    <main ref={mainRef} tabIndex={-1} className="study-page lab-bg outline-none" data-testid="study-session" onKeyDown={(event) => {
-      if (event.key !== 'Enter' || event.repeat || event.nativeEvent.isComposing || finished) return
-      if ((event.target as HTMLElement).tagName === 'BUTTON') return
-      event.preventDefault()
-      if (result !== null) advance(answers)
-      else submit()
-    }}>
+    <main ref={mainRef} tabIndex={-1} className="study-page lab-bg outline-none" data-testid="study-session">
       <header className="study-header">
         <button className="study-button secondary" onClick={onExit} data-testid="session-exit-button">← Volver a unidades</button>
         <span className={`study-mode-badge ${exam ? 'exam' : ''}`} data-testid="session-mode-badge">{exam ? '📝 Modo examen' : '⚡ Sesión rápida'}</span>
@@ -113,7 +132,10 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
           {item.exercise.type === 'choice' ? (
             <div className="study-options">{item.exercise.options?.map((option, i) => {
               const struck = item.exercise.struck?.some((term) => term && option.toLowerCase().includes(term.toLowerCase()))
-              return <button key={option} data-testid={`session-option-${String.fromCharCode(65 + i)}`} className={`study-option ${answer === option ? 'selected' : ''}`} disabled={Boolean(struck) || result !== null} aria-pressed={answer === option} onClick={() => setAnswer(option)}>{struck ? <del>{option}</del> : option}</button>
+              return <button key={option} data-testid={`session-option-${String.fromCharCode(65 + i)}`} className={`study-option ${answer === option ? 'selected' : ''}`} disabled={Boolean(struck) || result !== null} aria-pressed={answer === option} onClick={() => {
+                setAnswer(option)
+                mainRef.current?.focus()
+              }}>{struck ? <del>{option}</del> : option}</button>
             })}</div>
           ) : (
             <div className="study-options">

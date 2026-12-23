@@ -16,6 +16,7 @@ describe('exercise filters', () => {
     ])
     expect(exerciseBlock('Student’s Book, 1&2 Revise and Check, p.26, Grammar a')).toBe('Grammar')
     expect(exerciseBlock('Student’s Book, 1&2 Revise and Check, p.26, Vocabulary b')).toBe('Vocabulary')
+    expect(exerciseBlock('Fotocopia 1B Grammar, discourse markers (1): linkers, ej. a')).toBe('Fotocopias')
   })
 
   it('lists each block once, in book order', () => {

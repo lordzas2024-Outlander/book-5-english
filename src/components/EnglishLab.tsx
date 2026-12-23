@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { isGapAnswerCorrect } from '@/lib/grading'
 import { createProgressBackup, parseProgressBackup } from '@/lib/progressBackup'
 import StudySession from './StudySession'
@@ -143,7 +143,8 @@ function renderStruckText(text: string, struck: string[] = []): ReactNode {
 function loadUnits(): UnitData[] {
   return Object.entries(unitFiles)
     .map(([path, rawContent], index) => {
-      const code = path.split('/').pop()?.replace(/\.json$/, '') ?? ''
+      const fileCode = path.split('/').pop()?.replace(/\.json$/, '') ?? ''
+      const code = fileCode.toUpperCase() === 'FOTOCOPIAS' ? 'FOTOCOPIAS' : fileCode
 
       try {
         const parsed: unknown = JSON.parse(rawContent)
@@ -332,8 +333,32 @@ export default function App() {
   const [typeFilter, setTypeFilter] = useState<TypeFilter>('all')
   const exerciseMainRef = useRef<HTMLElement>(null)
   const importFileInputRef = useRef<HTMLInputElement>(null)
+  const enterActionRef = useRef<() => void>(() => {})
   const { progress, warning: storageWarning } = savedProgress
   const pendingReviewCount = getPendingReviewExercises(units, progress).length
+
+  useEffect(() => {
+    const handleEnter = (event: KeyboardEvent) => {
+      if (
+        event.key !== 'Enter'
+        || event.repeat
+        || event.isComposing
+      ) return
+
+      const target = event.target
+      if (target instanceof Element && target.closest('button, summary')) return
+
+      event.preventDefault()
+      enterActionRef.current()
+    }
+
+    document.addEventListener('keydown', handleEnter)
+    return () => document.removeEventListener('keydown', handleEnter)
+  }, [])
+
+  useEffect(() => {
+    if (selectedUnit && !session) exerciseMainRef.current?.focus()
+  }, [selectedUnit, session, exerciseIndex, isReviewMode])
 
   const saveProgress = (nextProgress: Record<string, ExerciseProgress>) => {
     try {
@@ -472,6 +497,7 @@ export default function App() {
   }
 
   if (session) {
+    enterActionRef.current = () => {}
     return <StudySession items={session.items} exam={session.exam} onExit={backToUnits} onRecord={(results) => {
       const nextProgress = { ...progress }
       for (const { item, correct } of results) {
@@ -488,6 +514,7 @@ export default function App() {
   }
 
   if (!selectedUnit) {
+    enterActionRef.current = () => {}
     const unitStats = units.map((unit) => ({ unit, stats: getUnitStats(unit, progress) }))
     const totalTrackable = unitStats.reduce((sum, { stats }) => sum + stats.trackable, 0)
     const totalCompleted = unitStats.reduce((sum, { stats }) => sum + stats.completed, 0)
@@ -765,6 +792,15 @@ export default function App() {
     setSubmittedResult(null)
   }
 
+  enterActionRef.current = () => {
+    if (exercise?.example || submittedResult !== null) {
+      if (exerciseIndex < exerciseCount - 1) goToExercise(exerciseIndex + 1)
+      else backToUnits()
+    } else {
+      submitAnswer()
+    }
+  }
+
   // Changing a filter jumps to the first exercise of the selection not done yet.
   const applyFilters = (block: string, type: TypeFilter) => {
     const next = filterExercises(openedUnit.exercises, block, type)
@@ -794,14 +830,7 @@ export default function App() {
     : 0
 
   return (
-    <main ref={exerciseMainRef} tabIndex={-1} data-testid="exercise-page" className="lab-bg min-h-screen text-slate-900 outline-none" onKeyDown={(event) => {
-      if (event.key !== 'Enter' || event.repeat || event.nativeEvent.isComposing || ['BUTTON', 'SUMMARY'].includes((event.target as HTMLElement).tagName)) return
-      event.preventDefault()
-      if (exercise?.example || submittedResult !== null) {
-        if (exerciseIndex < exerciseCount - 1) goToExercise(exerciseIndex + 1)
-        else backToUnits()
-      } else submitAnswer()
-    }}>
+    <main ref={exerciseMainRef} tabIndex={-1} data-testid="exercise-page" className="lab-bg min-h-screen text-slate-900 outline-none">
       <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/85 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-8">
           <button type="button" onClick={backToUnits} data-testid="exercise-back-button" className="btn3d btn3d-white btn3d-sm">
@@ -975,6 +1004,7 @@ export default function App() {
                         onClick={() => {
                           setSelectedAnswer(option)
                           setSubmittedResult(null)
+                          exerciseMainRef.current?.focus()
                         }}
                         className={`flex w-full items-center gap-4 rounded-2xl border-2 px-4 py-4 text-left text-base font-bold transition-[border-color,background-color,transform,box-shadow] duration-150 disabled:cursor-not-allowed sm:text-lg ${
                           isStruck

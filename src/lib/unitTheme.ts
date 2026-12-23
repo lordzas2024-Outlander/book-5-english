@@ -16,6 +16,7 @@ const themes: Record<string, UnitTheme> = {
   'R1-2': { primary: '#6366F1', dark: '#4338CA', light: '#EEF2FF', text: '#312E81', border: '#C7D2FE', emoji: '🏆' },
   '3A': { primary: '#EC4899', dark: '#BE185D', light: '#FDF2F8', text: '#831843', border: '#FBCFE8', emoji: '🎈' },
   '3B': { primary: '#14B8A6', dark: '#0F766E', light: '#F0FDFA', text: '#134E4A', border: '#99F6E4', emoji: '🚀' },
+  'FOTOCOPIAS': { primary: '#F43F5E', dark: '#BE123C', light: '#FFF1F2', text: '#881337', border: '#FECDD3', emoji: '📄' },
 }
 
 const fallback = Object.values(themes)
