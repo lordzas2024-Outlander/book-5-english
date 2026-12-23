@@ -1,0 +1,271 @@
+{
+  "project_name": "English Lab - English File 5 Practice App",
+  "theme": "light",
+  "visual_style": "Colorido y divertido (Gamified, tactile, rounded educational design inspired by Duolingo & modern EdTech with 3D tactile buttons, cheerful badges, vibrant unit color accents, and playful learning micro-interactions)",
+  "language_convention": "UI in Spanish (Todo en español), exercise content & grammar questions in English",
+  "locale": "es-ES",
+  "typography": {
+    "font_family_heading": "'Outfit', 'Nunito', 'Plus Jakarta Sans', sans-serif",
+    "font_family_body": "'Plus Jakarta Sans', 'DM Sans', sans-serif",
+    "google_fonts_cdn": "https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Outfit:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap",
+    "scale_px": {
+      "display": 48,
+      "h1": 36,
+      "h2": 28,
+      "h3": 22,
+      "body": 16,
+      "caption": 14
+    },
+    "letter_spacing": {
+      "headings": "-0.02em",
+      "body": "0em",
+      "labels_caps": "0.08em"
+    }
+  },
+  "colors": {
+    "palette_name": "Playful Gamified EdTech (Colorido y Divertido)",
+    "surfaces": [
+      {
+        "name": "page",
+        "kind": "solid",
+        "bg": "#F8FAFC",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#475569",
+        "roles": {
+          "link": "#0284C7",
+          "error": "#DC2626",
+          "success": "#16A34A"
+        }
+      },
+      {
+        "name": "panel",
+        "kind": "solid",
+        "bg": "#FFFFFF",
+        "on_bg": "#0F172A",
+        "on_bg_muted": "#64748B",
+        "roles": {
+          "link": "#0284C7",
+          "error": "#DC2626",
+          "success": "#16A34A",
+          "warning": "#D97706"
+        }
+      },
+      {
+        "name": "hero_banner",
+        "kind": "solid",
+        "bg": "#EFF6FF",
+        "on_bg": "#1E3A8A",
+        "on_bg_muted": "#3B82F6",
+        "roles": {
+          "highlight": "#2563EB"
+        }
+      },
+      {
+        "name": "unit_emerald",
+        "kind": "solid",
+        "bg": "#ECFDF5",
+        "on_bg": "#064E3B",
+        "on_bg_muted": "#047857"
+      },
+      {
+        "name": "unit_sky",
+        "kind": "solid",
+        "bg": "#F0F9FF",
+        "on_bg": "#0C4A6E",
+        "on_bg_muted": "#0284C7"
+      },
+      {
+        "name": "unit_purple",
+        "kind": "solid",
+        "bg": "#FAF5FF",
+        "on_bg": "#581C87",
+        "on_bg_muted": "#7E22CE"
+      },
+      {
+        "name": "unit_amber",
+        "kind": "solid",
+        "bg": "#FFFBEB",
+        "on_bg": "#78350F",
+        "on_bg_muted": "#B45309"
+      },
+      {
+        "name": "unit_rose",
+        "kind": "solid",
+        "bg": "#FFF1F2",
+        "on_bg": "#881337",
+        "on_bg_muted": "#BE123C"
+      },
+      {
+        "name": "unit_indigo",
+        "kind": "solid",
+        "bg": "#EEF2FF",
+        "on_bg": "#312E81",
+        "on_bg_muted": "#4338CA"
+      },
+      {
+        "name": "feedback_correct",
+        "kind": "solid",
+        "bg": "#DCFCE7",
+        "on_bg": "#14532D",
+        "on_bg_muted": "#166534"
+      },
+      {
+        "name": "feedback_incorrect",
+        "kind": "solid",
+        "bg": "#FEE2E2",
+        "on_bg": "#7F1D1D",
+        "on_bg_muted": "#991B1B"
+      },
+      {
+        "name": "badge_accent",
+        "kind": "solid",
+        "bg": "#FEF3C7",
+        "on_bg": "#78350F",
+        "on_bg_muted": "#92400E"
+      },
+      {
+        "name": "inverse",
+        "kind": "solid",
+        "bg": "#0F172A",
+        "on_bg": "#FFFFFF",
+        "on_bg_muted": "#CBD5E1"
+      }
+    ],
+    "accent": "#22C55E",
+    "on_accent": "#FFFFFF",
+    "unit_accents": {
+      "1A": { "primary": "#10B981", "dark": "#059669", "light": "#ECFDF5", "text": "#064E3B", "border": "#A7F3D0" },
+      "1B": { "primary": "#0EA5E9", "dark": "#0284C7", "light": "#F0F9FF", "text": "#0C4A6E", "border": "#BAE6FD" },
+      "2A": { "primary": "#8B5CF6", "dark": "#7C3AED", "light": "#F5F3FF", "text": "#4C1D95", "border": "#DDD6FE" },
+      "2B": { "primary": "#F59E0B", "dark": "#D97706", "light": "#FFFBEB", "text": "#78350F", "border": "#FDE68A" },
+      "3A": { "primary": "#EC4899", "dark": "#DB2777", "light": "#FDF2F8", "text": "#831843", "border": "#FBCFE8" },
+      "3B": { "primary": "#14B8A6", "dark": "#0D9488", "light": "#F0FDFA", "text": "#134E4A", "border": "#99F6E4" },
+      "R1-2": { "primary": "#6366F1", "dark": "#4F46E5", "light": "#EEF2FF", "text": "#312E81", "border": "#C7D2FE" }
+    }
+  },
+  "entry_surfaces": {
+    "/": "Header de marca flotante con barra de nivel + panel resumen de progreso global + acceso rápido a 'Sesión Rápida de 10' y 'Repaso de Errores' + rejilla bento de tarjetas de unidades temáticas en alta diversión",
+    "/study-session": "Modo de estudio inmersivo libre de distracciones con barra de progreso superior animada, tarjeta de ejercicio 3D centrada y barra de acciones táctiles inferiores"
+  },
+  "component_design_specs": {
+    "buttons_3d_tactile": {
+      "style": "3D chunky button style (Duolingo feel)",
+      "primary_green": "bg-emerald-500 hover:bg-emerald-400 text-white font-bold rounded-2xl shadow-[0_4px_0_0_#059669] active:translate-y-[2px] active:shadow-[0_2px_0_0_#059669] transition-all py-3.5 px-6 border-b-2 border-emerald-600",
+      "primary_sky": "bg-sky-500 hover:bg-sky-400 text-white font-bold rounded-2xl shadow-[0_4px_0_0_#0284C7] active:translate-y-[2px] active:shadow-[0_2px_0_0_#0284C7] transition-all py-3.5 px-6 border-b-2 border-sky-600",
+      "secondary_card": "bg-white hover:bg-slate-50 text-slate-800 font-bold rounded-2xl border-2 border-slate-200 shadow-[0_4px_0_0_#E2E8F0] active:translate-y-[2px] active:shadow-[0_2px_0_0_#CBD5E1] transition-all py-3 px-5",
+      "danger_red": "bg-rose-500 hover:bg-rose-400 text-white font-bold rounded-2xl shadow-[0_4px_0_0_#E11D48] active:translate-y-[2px] active:shadow-[0_2px_0_0_#BE123C] transition-all py-3 px-5",
+      "pill_badge": "rounded-full px-3 py-1 font-bold text-xs uppercase tracking-wider inline-flex items-center gap-1.5"
+    },
+    "cards_gamified": {
+      "unit_card": "bg-white rounded-3xl p-6 border-2 transition-all duration-200 hover:-translate-y-1 hover:shadow-xl relative overflow-hidden flex flex-col justify-between",
+      "overall_progress_panel": "bg-gradient-to-br from-indigo-600 via-sky-600 to-emerald-500 text-white rounded-3xl p-6 sm:p-8 shadow-xl relative overflow-hidden"
+    },
+    "exercise_elements": {
+      "option_button_default": "w-full text-left p-4 sm:p-5 rounded-2xl border-2 border-slate-200 bg-white hover:border-sky-400 hover:bg-sky-50/50 text-slate-800 font-semibold text-base sm:text-lg transition-all shadow-[0_3px_0_0_#E2E8F0] active:translate-y-[2px] flex items-center justify-between",
+      "option_button_selected": "w-full text-left p-4 sm:p-5 rounded-2xl border-2 border-sky-500 bg-sky-50 text-sky-900 font-bold text-base sm:text-lg transition-all shadow-[0_3px_0_0_#0284C7] ring-2 ring-sky-200 flex items-center justify-between",
+      "option_button_correct": "w-full text-left p-4 sm:p-5 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-emerald-900 font-bold text-base sm:text-lg shadow-[0_3px_0_0_#059669] flex items-center justify-between",
+      "option_button_incorrect": "w-full text-left p-4 sm:p-5 rounded-2xl border-2 border-rose-500 bg-rose-50 text-rose-900 font-bold text-base sm:text-lg shadow-[0_3px_0_0_#E11D48] flex items-center justify-between",
+      "gap_fill_input": "w-full sm:w-64 px-4 py-3 text-lg font-bold text-slate-900 bg-white border-2 border-slate-300 rounded-2xl focus:border-sky-500 focus:ring-4 focus:ring-sky-100 outline-none shadow-inner transition-all",
+      "navigator_pill": "w-9 h-9 sm:w-10 sm:h-10 rounded-xl font-bold flex items-center justify-center text-sm transition-all border-2"
+    }
+  },
+  "overall_progress_panel_spec": {
+    "title": "Panel de Progreso General",
+    "subtitle": "Tu rendimiento acumulado en English File 5",
+    "widgets": [
+      {
+        "id": "global_percentage",
+        "label": "Completitud Global",
+        "format": "Percentage with radial or pill progress bar"
+      },
+      {
+        "id": "accuracy_rate",
+        "label": "Aciertos Totales",
+        "format": "X / Y ejercicios superados con éxito"
+      },
+      {
+        "id": "streak_badge",
+        "label": "Racha y Nivel",
+        "format": "Insignia nivel English File (B2/C1 Explorer)"
+      },
+      {
+        "id": "pending_errors",
+        "label": "Errores a revisar",
+        "format": "Botón interactivo de repaso directo"
+      }
+    ]
+  },
+  "navigation_and_header": {
+    "header_style": "Sticky top-0 z-50 backdrop-blur-xl bg-white/85 border-b border-slate-200/80 px-4 sm:px-8 py-3.5 flex items-center justify-between",
+    "brand_element": "Icono colorido de laboratorio/libro ('English Lab' con badge 'English File 5') con fuente Outfit font-black",
+    "header_actions": [
+      "Indicador de progreso rápido (Total %)",
+      "Botón 'Sesión de 10'",
+      "Botón 'Repaso de Errores' con contador en burbuja roja",
+      "Menú de Copia de Seguridad (Importar/Exportar)"
+    ]
+  },
+  "layouts_and_grids": {
+    "home_container": "max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8",
+    "unit_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+    "study_session_container": "max-w-3xl mx-auto px-4 sm:px-6 py-8 min-h-[85vh] flex flex-col justify-between"
+  },
+  "motion_and_interactions": {
+    "entrance_animations": "Fade in with subtle slide up (12px) with staggered delay for unit cards",
+    "button_press": "Tactile translateY(2px) with crisp sound/visual feedback",
+    "feedback_shake": "Gentle horizontal shake (4px) on incorrect answer, celebratory scale bounce (1.05) with confetti particle burst on correct streak/session completion",
+    "progress_bar_fill": "Smooth width transition with ease-out (duration-500) and animated shimmer gloss overlay"
+  },
+  "accessibility": {
+    "color_contrast": "All text and interactive options strictly adhere to WCAG AA >= 4.5:1 on their respective backgrounds",
+    "focus_states": "ring-4 ring-sky-300 ring-offset-2 outline-none rounded-2xl",
+    "keyboard_navigation": "Full arrow keys and Enter/Space support for option selection, A/B/C key shortcuts on study sessions",
+    "screen_readers": "Aria-live alerts for answer feedback (Correcto / Incorrecto) and descriptive labels on unit progress indicators"
+  },
+  "test_attributes_requirement": {
+    "rule": "Every interactive and informational component MUST carry a data-testid attribute in kebab-case",
+    "examples": [
+      "data-testid=\"header-logo\"",
+      "data-testid=\"global-progress-card\"",
+      "data-testid=\"global-percentage-value\"",
+      "data-testid=\"quick-session-button\"",
+      "data-testid=\"error-review-button\"",
+      "data-testid=\"backup-export-button\"",
+      "data-testid=\"backup-import-button\"",
+      "data-testid=\"unit-card-1A\"",
+      "data-testid=\"unit-continue-button-1A\"",
+      "data-testid=\"unit-exam-mode-button-1A\"",
+      "data-testid=\"exercise-option-A\"",
+      "data-testid=\"exercise-gap-input\"",
+      "data-testid=\"exercise-check-button\"",
+      "data-testid=\"exercise-next-button\"",
+      "data-testid=\"exercise-hint-button\"",
+      "data-testid=\"exercise-feedback-box\"",
+      "data-testid=\"summary-restart-button\""
+    ]
+  },
+  "image_urls": [
+    {
+      "category": "education_mascot_illustration",
+      "url": "https://images.unsplash.com/photo-1757141975039-bcf1b448792b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHw0fHxzdHVkZW50cyUyMGxlYXJuaW5nJTIwZW5nbGlzaCUyMGVkdWNhdGlvbiUyMGNoZWVyZnVsfGVufDB8fHx8MTc5ODAzMzYyM3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Estudiante sonriente en entorno de aprendizaje alegre",
+      "usage": "Banner de motivación o tarjeta de bienvenida en el panel principal"
+    },
+    {
+      "category": "teacher_interactive_learning",
+      "url": "https://images.pexels.com/photos/5428012/pexels-photo-5428012.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "Lección de inglés interactiva con pizarra y letras magnéticas",
+      "usage": "Modal de bienvenida / Guía del método English File 5"
+    }
+  ],
+  "instructions_to_main_agent": [
+    "1. Replace flat, sterile grey layouts with vibrant, tactile Duolingo-inspired components with rounded-3xl corners and chunky 3D buttons (shadow-[0_4px_0_0_#...]).",
+    "2. Implement the new 'Panel de progreso general' on the Home screen showing total completion %, correct answers out of total, active error count, and study level badge.",
+    "3. Keep all UI strings in natural Spanish (e.g. '¿Qué quieres practicar hoy?', 'Panel de progreso general', 'Sesión de 10 ejercicios', 'Repaso de errores', 'Comprobar respuesta', 'Modo Examen', 'Siguiente ejercicio', 'Reiniciar unidad') while English File 5 exercise text and grammar sentences stay in English.",
+    "4. Assign distinctive color themes for each unit (1A: Emerald, 1B: Sky, 2A: Purple, 2B: Amber, 3A: Rose, 3B: Teal, R1-2: Indigo) with custom pill badges and themed progress bars.",
+    "5. Ensure the exercise navigator numbers have joyful rounded pill states: Green for correct, Red for error/pending, Neutral slate for unattempted, and Active ring for current.",
+    "6. Make the feedback box at the bottom of exercise cards super satisfying with instant green/red styling, helpful grammar explanation, and clear 'Continuar' action.",
+    "7. Include sound/vibration micro-feedback or celebration animations when finishing sessions (confetti effect or star burst on 100% score).",
+    "8. Maintain full compatibility with existing localStorage progress and backup export/import schema."
+  ]
+}

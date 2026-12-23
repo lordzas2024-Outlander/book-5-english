@@ -1,6 +1,7 @@
 import { useRef, useState } from 'react'
 import { checkStudyAnswer, getStudyHint, getStudyScore, type StudyItem } from '@/lib/studySession'
 import { unitLabel } from '@/lib/unitNames'
+import Confetti from './Confetti'
 
 type Props = {
   items: StudyItem[]
@@ -61,8 +62,10 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
     setStarted(Date.now())
   }
 
+  const score = getStudyScore(results)
+
   return (
-    <main ref={mainRef} tabIndex={-1} className="study-page" onKeyDown={(event) => {
+    <main ref={mainRef} tabIndex={-1} className="study-page lab-bg outline-none" data-testid="study-session" onKeyDown={(event) => {
       if (event.key !== 'Enter' || event.repeat || event.nativeEvent.isComposing || finished) return
       if ((event.target as HTMLElement).tagName === 'BUTTON') return
       event.preventDefault()
@@ -70,58 +73,64 @@ export default function StudySession({ items, exam, onExit, onRecord }: Props) {
       else submit()
     }}>
       <header className="study-header">
-        <button className="study-button secondary" onClick={onExit}>Volver a unidades</button>
-        <span>{exam ? 'Modo examen' : 'Sesión rápida'}</span>
+        <button className="study-button secondary" onClick={onExit} data-testid="session-exit-button">← Volver a unidades</button>
+        <span className={`study-mode-badge ${exam ? 'exam' : ''}`} data-testid="session-mode-badge">{exam ? '📝 Modo examen' : '⚡ Sesión rápida'}</span>
       </header>
       {finished ? (
-        <section className="study-card" aria-labelledby="session-summary">
+        <section className="study-card" aria-labelledby="session-summary" data-testid="session-summary">
+          {score === 100 && <Confetti />}
           <p className="study-eyebrow">{exam ? 'Examen entregado' : '¡Sesión completada!'}</p>
-          <h1 id="session-summary">Resumen de {exam ? 'examen' : 'sesión'}</h1>
+          <div className="flex items-center gap-4">
+            <span className="text-5xl anim-pop" aria-hidden="true">{score === 100 ? '🏆' : score >= 70 ? '🎉' : score >= 40 ? '💪' : '📚'}</span>
+            <h1 id="session-summary">Resumen de {exam ? 'examen' : 'sesión'}</h1>
+          </div>
           <div className="study-stats">
-            <div><strong>{getStudyScore(results)}%</strong><span>Aciertos</span></div>
-            <div><strong>{results.filter(Boolean).length}/{queue.length}</strong><span>Respuestas correctas</span></div>
-            <div><strong>{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</strong><span>Tiempo</span></div>
+            <div data-testid="summary-score"><strong>{score}%</strong><span>Aciertos</span></div>
+            <div data-testid="summary-correct"><strong>{results.filter(Boolean).length}/{queue.length}</strong><span>Respuestas correctas</span></div>
+            <div data-testid="summary-time"><strong>{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</strong><span>Tiempo</span></div>
           </div>
           <h2>{missed.length ? `${missed.length} ejercicios para repasar` : '¡Todo correcto! Buen trabajo.'}</h2>
-          {queue.map((entry, i) => <article className="study-result" key={entry.key}>
-            <p><strong>{results[i] ? '✓' : '✗'} {unitLabel(entry.unitCode, 'Unidad')}</strong> · {entry.exercise.question}</p>
+          {queue.map((entry, i) => <article className="study-result" key={entry.key} data-testid={`summary-result-${i}`}>
+            <p><strong className={results[i] ? 'ok' : 'ko'}>{results[i] ? '✓' : '✗'} {unitLabel(entry.unitCode)}</strong> · {entry.exercise.question}</p>
             <p>Tu respuesta: {answers[i]}</p>
             {!results[i] && <p>Respuesta correcta: <strong>{entry.exercise.answer}</strong></p>}
-            {entry.exercise.explanation && <p>{entry.exercise.explanation}</p>}
+            {entry.exercise.explanation && <p className="text-slate-500">{entry.exercise.explanation}</p>}
           </article>)}
           <div className="study-actions">
-            {missed.length > 0 && <button className="study-button" onClick={retry}>Repasar fallos de esta tanda</button>}
-            <button className="study-button secondary" onClick={onExit}>Volver a unidades</button>
+            {missed.length > 0 && <button className="study-button" onClick={retry} data-testid="summary-retry-button">Repasar fallos de esta tanda</button>}
+            <button className="study-button secondary" onClick={onExit} data-testid="summary-exit-button">Volver a unidades</button>
           </div>
         </section>
       ) : item ? (
-        <section className="study-card" aria-labelledby="study-question">
-          <p className="study-eyebrow">{unitLabel(item.unitCode, 'Unidad')} · Pregunta {index + 1} de {queue.length}</p>
-          <progress aria-label="Avance de la sesión" value={index} max={queue.length} />
+        <section className="study-card" aria-labelledby="study-question" data-testid="session-question-card">
+          <p className="study-eyebrow" data-testid="session-question-counter">{unitLabel(item.unitCode)} · Pregunta {index + 1} de {queue.length}</p>
+          <div className="lab-bar study-progress" role="progressbar" aria-label="Avance de la sesión" aria-valuemin={0} aria-valuemax={queue.length} aria-valuenow={index}>
+            <div className="lab-bar-fill" style={{ width: `${Math.max(4, (index / queue.length) * 100)}%` }} />
+          </div>
           {exam && <p className="study-note">Responde sin pistas. Verás tu nota y las soluciones al entregar.</p>}
           {item.exercise.source && <p className="study-note">{item.exercise.source}</p>}
           <h1 id="study-question">{item.exercise.question}</h1>
           {item.exercise.type === 'choice' ? (
-            <div className="study-options">{item.exercise.options?.map((option) => {
+            <div className="study-options">{item.exercise.options?.map((option, i) => {
               const struck = item.exercise.struck?.some((term) => term && option.toLowerCase().includes(term.toLowerCase()))
-              return <button key={option} className={`study-option ${answer === option ? 'selected' : ''}`} disabled={Boolean(struck) || result !== null} aria-pressed={answer === option} onClick={() => setAnswer(option)}>{struck ? <del>{option}</del> : option}</button>
+              return <button key={option} data-testid={`session-option-${String.fromCharCode(65 + i)}`} className={`study-option ${answer === option ? 'selected' : ''}`} disabled={Boolean(struck) || result !== null} aria-pressed={answer === option} onClick={() => setAnswer(option)}>{struck ? <del>{option}</del> : option}</button>
             })}</div>
           ) : (
             <div className="study-options">
-              <p>{item.exercise.text}</p>
-              <input aria-label="Tu respuesta" placeholder="Escribe tu respuesta" value={answer} readOnly={result !== null} onChange={(event) => setAnswer(event.target.value)} />
-              {!exam && result === null && <button className="study-button secondary" disabled={hint >= 2} onClick={() => setHint(hint + 1)}>{hint ? 'Mostrar longitud' : 'Mostrar pista'}</button>}
-              {hint > 0 && <p role="status" className="study-note">Pista: {getStudyHint(item.exercise.answer, hint)}</p>}
+              <p className="text-lg font-semibold text-slate-600">{item.exercise.text}</p>
+              <input data-testid="session-gap-input" aria-label="Tu respuesta" placeholder="Escribe tu respuesta" value={answer} readOnly={result !== null} onChange={(event) => setAnswer(event.target.value)} />
+              {!exam && result === null && <button data-testid="session-hint-button" className="study-button secondary justify-self-start" disabled={hint >= 2} onClick={() => setHint(hint + 1)}>{hint ? 'Mostrar longitud' : 'Mostrar pista'}</button>}
+              {hint > 0 && <p role="status" className="study-note" data-testid="session-hint-text">💡 Pista: {getStudyHint(item.exercise.answer, hint)}</p>}
             </div>
           )}
-          {!exam && result !== null && <div role="status" className="study-feedback">
+          {!exam && result !== null && <div role="status" data-testid="session-feedback" className={`study-feedback ${result ? '' : 'wrong'}`}>
             <strong>{result ? '¡Correcto!' : 'Esta vez no. Repasaremos este ejercicio al final.'}</strong>
             {!result && <p>Respuesta correcta: {item.exercise.answer}</p>}
             {item.exercise.explanation && <p>{item.exercise.explanation}</p>}
           </div>}
           <div className="study-actions">
-            {result === null ? <button className="study-button" onClick={submit}>{exam ? index === queue.length - 1 ? 'Entregar examen' : 'Guardar y siguiente' : 'Comprobar respuesta'}</button>
-              : <button className="study-button" onClick={() => advance(answers)}>{index === queue.length - 1 ? 'Ver resumen' : 'Siguiente'}</button>}
+            {result === null ? <button className="study-button" data-testid="session-submit-button" onClick={submit}>{exam ? index === queue.length - 1 ? 'Entregar examen' : 'Guardar y siguiente' : 'Comprobar respuesta'}</button>
+              : <button className="study-button" data-testid="session-next-button" onClick={() => advance(answers)}>{index === queue.length - 1 ? 'Ver resumen' : 'Siguiente'}</button>}
             <span className="study-note">Enter para {result === null ? 'responder' : 'avanzar'}</span>
           </div>
         </section>

@@ -15,4 +15,11 @@ export default defineConfig({
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  // Outside Lovable's sandbox (e.g. Emergent preview) honour the host's PORT; the sandbox still forces 8080.
+  vite: {
+    server: {
+      port: Number(process.env.PORT) || 8080,
+      allowedHosts: true,
+    },
+  },
 });
