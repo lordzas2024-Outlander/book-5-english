@@ -1,6 +1,7 @@
 export type GapExerciseForGrading = {
   answer: string
   accepted?: string[]
+  text?: string
 }
 
 export function normalizeGapAnswer(answer: string): string {
@@ -12,6 +13,25 @@ export function normalizeGapAnswer(answer: string): string {
   normalized = normalized.replace(/\.$/, '')
 
   return normalized.replace(/\s+/g, ' ').trim()
+}
+
+// "Right or wrong?" items mark the phrase to judge with [brackets]. Writing the
+// whole sentence with that phrase corrected (or unchanged when it was right)
+// counts as much as writing the phrase alone.
+function isFullSentenceCorrect(
+  exercise: GapExerciseForGrading,
+  answer: string,
+): boolean {
+  const text = exercise.text
+  if (!text || !/\[[^\]]+\]/.test(text)) return false
+  const clean = (value: string) => normalizeGapAnswer(value).replace(/[.?!]+$/, '').trim()
+  const given = clean(answer)
+  if (normalizeGapAnswer(exercise.answer) === 'right') {
+    return clean(text.replace(/[[\]]/g, '')) === given
+  }
+  return [exercise.answer, ...(exercise.accepted ?? [])].some(
+    (accepted) => clean(text.replace(/\[[^\]]+\]/, () => accepted)) === given,
+  )
 }
 
 export function isGapAnswerCorrect(
@@ -28,6 +48,8 @@ export function isGapAnswerCorrect(
   ) {
     return true
   }
+
+  if (isFullSentenceCorrect(exercise, answer)) return true
 
   if (exercise.accepted && exercise.accepted.length > 0) {
     const canonicalHasComma = exercise.answer.includes(',')

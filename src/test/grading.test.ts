@@ -84,4 +84,37 @@ describe('isGapAnswerCorrect', () => {
 
     expect(isGapAnswerCorrect(exercise, 'go / away')).toBe(false)
   })
+
+  it('accepts the whole sentence when the bracketed phrase is written correctly', () => {
+    const exercise = {
+      text: '[How long have you been having] your flat in London?',
+      answer: 'How long have you had',
+    }
+
+    expect(isGapAnswerCorrect(exercise, 'How long have you had your flat in London?')).toBe(true)
+    expect(isGapAnswerCorrect(exercise, 'how long have you had your flat in london')).toBe(true)
+    expect(isGapAnswerCorrect(exercise, 'How long have you had')).toBe(true)
+    expect(isGapAnswerCorrect(exercise, 'How long have you been having your flat in London?')).toBe(false)
+    expect(isGapAnswerCorrect(exercise, 'How long had you had your flat in London?')).toBe(false)
+  })
+
+  it('accepts a listed variant inside the whole sentence', () => {
+    const exercise = {
+      text: '[Has your husband to] work tomorrow?',
+      answer: 'Does your husband have to',
+      accepted: ['Has your husband got to'],
+    }
+
+    expect(isGapAnswerCorrect(exercise, 'Has your husband got to work tomorrow?')).toBe(true)
+  })
+
+  it('accepts the unchanged sentence when the phrase was already right', () => {
+    const exercise = {
+      text: "I can't come on holiday because [I haven't got any money].",
+      answer: 'right',
+    }
+
+    expect(isGapAnswerCorrect(exercise, "I can't come on holiday because I haven't got any money.")).toBe(true)
+    expect(isGapAnswerCorrect(exercise, "I can't come on holiday because I don't have money.")).toBe(false)
+  })
 })
