@@ -1,4 +1,5 @@
 import { isGapAnswerCorrect } from './grading'
+import type { Passage } from './passage'
 
 export type StudyExercise = {
   type: 'choice' | 'gap'
@@ -11,6 +12,7 @@ export type StudyExercise = {
   struck?: string[]
   explanation?: string
   source?: string
+  passage?: Passage
 }
 
 export type StudyItem = { unitCode: string; key: string; exercise: StudyExercise }

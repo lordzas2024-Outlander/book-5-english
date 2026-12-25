@@ -1165,250 +1165,162 @@
     "unit": "2A",
     "source": "Student’s Book, Grammar Bank 2A, ej. b",
     "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "we children often ___ (spend) weekends at her flat.",
-    "answer": "would spend",
-    "explanation": "Hábito pasado.",
-    "accepted": [
-      "used to spend",
-      "spent"
-    ]
-  },
-  {
-    "id": "gb-2A-b-2",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "My grandfather ___ (die) a couple of years earlier.",
-    "answer": "had died",
-    "explanation": "Anterior al relato: pasado perfecto."
-  },
-  {
-    "id": "gb-2A-b-3",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "as my grandmother ___ (cook) special meals for us",
-    "answer": "would cook",
-    "explanation": "Hábito pasado.",
-    "accepted": [
-      "used to cook",
-      "cooked"
-    ]
-  },
-  {
-    "id": "gb-2A-b-4",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "and ___ (take) us for lovely walks in Regent's Park",
-    "answer": "would take",
-    "explanation": "Hábito pasado.",
-    "accepted": [
-      "used to take",
-      "took"
-    ]
-  },
-  {
-    "id": "gb-2A-b-5",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "when she ___ (invite) me to stay with her on my own",
-    "answer": "invited",
-    "explanation": "Acción puntual."
-  },
-  {
-    "id": "gb-2A-b-6",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "after lunch, my grandmother ___ (go) for her rest.",
-    "answer": "went",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-7",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "I ___ (try) to sleep too, but I couldn't",
-    "answer": "tried",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-8",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "so after a while I ___ (get up)",
-    "answer": "got up",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-9",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "and ___ (decide) to explore the flat.",
-    "answer": "decided",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-10",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "I was convinced that my grandmother ___ (sleep).",
-    "answer": "was sleeping",
-    "explanation": "Acción en curso."
-  },
-  {
-    "id": "gb-2A-b-11",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "The room I most ___ (want) to explore was my grandfather's study",
-    "answer": "wanted",
-    "explanation": "Verbo de estado: pasado simple."
-  },
-  {
-    "id": "gb-2A-b-12",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "because she ___ (tell) me not to go in there.",
-    "answer": "had told",
-    "explanation": "Anterior: pasado perfecto."
-  },
-  {
-    "id": "gb-2A-b-13",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "I ___ (climb) onto the chair",
-    "answer": "climbed",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-14",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "and ___ (see) on the desk a green pen",
-    "answer": "saw",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-15",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "I ___ (ask) my parents for a real pen for a long time",
-    "answer": "had been asking",
-    "explanation": "Acción prolongada anterior."
-  },
-  {
-    "id": "gb-2A-b-16",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "but they ___ (refuse), foreseeing the mess",
-    "answer": "had refused",
-    "explanation": "Anterior: pasado perfecto.",
-    "accepted": [
-      "had always refused"
-    ]
-  },
-  {
-    "id": "gb-2A-b-17",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "At that moment, I ___ (hear) my grandmother's voice",
-    "answer": "heard",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-18",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "To my horror, I ___ (realize) that my grandmother",
-    "answer": "realized",
-    "explanation": "Acción principal.",
-    "accepted": [
-      "realised"
-    ]
-  },
-  {
-    "id": "gb-2A-b-19",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "that my grandmother ___ (get up)",
-    "answer": "had got up",
-    "explanation": "Anterior: pasado perfecto.",
-    "accepted": [
-      "had gotten up"
-    ]
-  },
-  {
-    "id": "gb-2A-b-20",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "and ___ (come) towards the study.",
-    "answer": "was coming",
-    "explanation": "Acción en curso."
-  },
-  {
-    "id": "gb-2A-b-21",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "Two seconds later, she ___ (open) the door.",
-    "answer": "opened",
-    "explanation": "Acción principal."
-  },
-  {
-    "id": "gb-2A-b-22",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "the awful feeling of shame that she ___ (catch) me",
-    "answer": "had caught",
-    "explanation": "Anterior al sentimiento."
-  },
-  {
-    "id": "gb-2A-b-23",
-    "unit": "2A",
-    "source": "Student’s Book, Grammar Bank 2A, ej. b",
-    "type": "gap",
-    "question": "Complete the text (My earliest memory) with the verb in brackets using a narrative tense or would / used to.",
-    "text": "doing something that she ___ (forbid) me to do.",
-    "answer": "had forbidden",
-    "explanation": "Anterior: pasado perfecto."
+    "question": "Complete the text with the verb in brackets using a narrative tense or would / used to.",
+    "text": "My earliest memory",
+    "answer": "spent",
+    "passage": {
+      "title": "My earliest memory",
+      "paragraphs": [
+        "When I was about four or five, my grandmother, who was Polish, was living (live) in London and we children often {1} (spend) weekends at her flat. My grandfather {2} (die) a couple of years earlier, so I suppose she was in need of company. We loved going there, as my grandmother {3} (cook) special meals for us and {4} (take) us for lovely walks in Regent’s Park, which was quite nearby.",
+        "One occasion that I remember really well was when she {5} (invite) me to stay with her on my own, without my brothers and sisters. On the first day, after lunch, my grandmother {6} (go) for her rest. I {7} (try) to sleep too, but I couldn’t, so after a while I {8} (get up) and {9} (decide) to explore the flat. Everything was very quiet, so I was convinced that my grandmother {10} (sleep). The room I most {11} (want) to explore was my grandfather’s study, I imagine, precisely because she {12} (tell) me not to go in there.",
+        "I opened the door and went in, and was immediately drawn to his large old desk. I {13} (climb) onto the chair and {14} (see) on the desk a green pen in a kind of stand, with a bottle of ink. I {15} (ask) my parents for a real pen for a long time, but they {16} (refuse), foreseeing the mess that I was almost bound to make with the ink. I picked up the pen and then tried to open the bottle of ink. At that moment, I {17} (hear) my grandmother’s voice saying, ‘Christina? Where are you? What are you doing?’ To my horror, I {18} (realize) that my grandmother {19} (get up) and {20} (come) towards the study. Two seconds later, she {21} (open) the door. I will never forget the awful feeling of shame that she {22} (catch) me doing something that she {23} (forbid) me to do."
+      ],
+      "blanks": [
+        {
+          "id": "gb-2A-b-1",
+          "answers": [
+            "spent",
+            "used to spend"
+          ]
+        },
+        {
+          "id": "gb-2A-b-2",
+          "answers": [
+            "had died"
+          ]
+        },
+        {
+          "id": "gb-2A-b-3",
+          "answers": [
+            "would cook",
+            "used to cook",
+            "cooked"
+          ]
+        },
+        {
+          "id": "gb-2A-b-4",
+          "answers": [
+            "would take",
+            "used to take",
+            "took"
+          ]
+        },
+        {
+          "id": "gb-2A-b-5",
+          "answers": [
+            "invited",
+            "had invited"
+          ]
+        },
+        {
+          "id": "gb-2A-b-6",
+          "answers": [
+            "went"
+          ]
+        },
+        {
+          "id": "gb-2A-b-7",
+          "answers": [
+            "tried"
+          ]
+        },
+        {
+          "id": "gb-2A-b-8",
+          "answers": [
+            "got up"
+          ]
+        },
+        {
+          "id": "gb-2A-b-9",
+          "answers": [
+            "decided"
+          ]
+        },
+        {
+          "id": "gb-2A-b-10",
+          "answers": [
+            "was sleeping"
+          ]
+        },
+        {
+          "id": "gb-2A-b-11",
+          "answers": [
+            "wanted"
+          ]
+        },
+        {
+          "id": "gb-2A-b-12",
+          "answers": [
+            "had told"
+          ]
+        },
+        {
+          "id": "gb-2A-b-13",
+          "answers": [
+            "climbed"
+          ]
+        },
+        {
+          "id": "gb-2A-b-14",
+          "answers": [
+            "saw"
+          ]
+        },
+        {
+          "id": "gb-2A-b-15",
+          "answers": [
+            "had been asking"
+          ]
+        },
+        {
+          "id": "gb-2A-b-16",
+          "answers": [
+            "had refused"
+          ]
+        },
+        {
+          "id": "gb-2A-b-17",
+          "answers": [
+            "heard"
+          ]
+        },
+        {
+          "id": "gb-2A-b-18",
+          "answers": [
+            "realized"
+          ]
+        },
+        {
+          "id": "gb-2A-b-19",
+          "answers": [
+            "had got up"
+          ]
+        },
+        {
+          "id": "gb-2A-b-20",
+          "answers": [
+            "was coming"
+          ]
+        },
+        {
+          "id": "gb-2A-b-21",
+          "answers": [
+            "opened"
+          ]
+        },
+        {
+          "id": "gb-2A-b-22",
+          "answers": [
+            "had caught"
+          ]
+        },
+        {
+          "id": "gb-2A-b-23",
+          "answers": [
+            "had forbidden"
+          ]
+        }
+      ]
+    }
   }
 ]

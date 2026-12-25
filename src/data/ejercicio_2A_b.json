@@ -1,0 +1,88 @@
+{
+  "id": "2A-b",
+  "instruction": "Complete the text with the verb in brackets using a narrative tense or would / used to.",
+  "title": "My earliest memory",
+  "example": "was living",
+  "paragraphs": [
+    "When I was about four or five, my grandmother, who was Polish, was living (live) in London and we children often {1} (spend) weekends at her flat. My grandfather {2} (die) a couple of years earlier, so I suppose she was in need of company. We loved going there, as my grandmother {3} (cook) special meals for us and {4} (take) us for lovely walks in Regent’s Park, which was quite nearby.",
+    "One occasion that I remember really well was when she {5} (invite) me to stay with her on my own, without my brothers and sisters. On the first day, after lunch, my grandmother {6} (go) for her rest. I {7} (try) to sleep too, but I couldn’t, so after a while I {8} (get up) and {9} (decide) to explore the flat. Everything was very quiet, so I was convinced that my grandmother {10} (sleep). The room I most {11} (want) to explore was my grandfather’s study, I imagine, precisely because she {12} (tell) me not to go in there.",
+    "I opened the door and went in, and was immediately drawn to his large old desk. I {13} (climb) onto the chair and {14} (see) on the desk a green pen in a kind of stand, with a bottle of ink. I {15} (ask) my parents for a real pen for a long time, but they {16} (refuse), foreseeing the mess that I was almost bound to make with the ink. I picked up the pen and then tried to open the bottle of ink. At that moment, I {17} (hear) my grandmother’s voice saying, ‘Christina? Where are you? What are you doing?’ To my horror, I {18} (realize) that my grandmother {19} (get up) and {20} (come) towards the study. Two seconds later, she {21} (open) the door. I will never forget the awful feeling of shame that she {22} (catch) me doing something that she {23} (forbid) me to do."
+  ],
+  "answers": {
+    "1": [
+      "spent",
+      "used to spend"
+    ],
+    "2": [
+      "had died"
+    ],
+    "3": [
+      "would cook",
+      "used to cook",
+      "cooked"
+    ],
+    "4": [
+      "would take",
+      "used to take",
+      "took"
+    ],
+    "5": [
+      "invited",
+      "had invited"
+    ],
+    "6": [
+      "went"
+    ],
+    "7": [
+      "tried"
+    ],
+    "8": [
+      "got up"
+    ],
+    "9": [
+      "decided"
+    ],
+    "10": [
+      "was sleeping"
+    ],
+    "11": [
+      "wanted"
+    ],
+    "12": [
+      "had told"
+    ],
+    "13": [
+      "climbed"
+    ],
+    "14": [
+      "saw"
+    ],
+    "15": [
+      "had been asking"
+    ],
+    "16": [
+      "had refused"
+    ],
+    "17": [
+      "heard"
+    ],
+    "18": [
+      "realized"
+    ],
+    "19": [
+      "had got up"
+    ],
+    "20": [
+      "was coming"
+    ],
+    "21": [
+      "opened"
+    ],
+    "22": [
+      "had caught"
+    ],
+    "23": [
+      "had forbidden"
+    ]
+  }
+}

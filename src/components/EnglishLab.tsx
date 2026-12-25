@@ -6,6 +6,8 @@ import { createStudyQueue, getStudyHint, type StudyItem } from '@/lib/studySessi
 import { compareUnitCodes, unitLabel } from '@/lib/unitNames'
 import { unitTheme, type UnitTheme } from '@/lib/unitTheme'
 import { ALL_BLOCKS, exerciseBlock, filterExercises, listBlocks, type TypeFilter } from '@/lib/exerciseFilters'
+import { gradePassage, isPassage, type Passage } from '@/lib/passage'
+import PassageExercise from './PassageExercise'
 
 type ChoiceExercise = {
   unit: string
@@ -32,6 +34,7 @@ type GapExercise = {
   explanation?: string
   struck?: string[]
   example?: boolean
+  passage?: Passage
 }
 
 type Exercise = ChoiceExercise | GapExercise
@@ -64,9 +67,9 @@ type ProgressLoadResult = {
 const progressStorageKey = 'english-lab-progress'
 
 
-type LooseFields = Partial<Record<'accepted' | 'answer' | 'example' | 'explanation' | 'id' | 'options' | 'pendingReview' | 'question' | 'source' | 'struck' | 'text' | 'type' | 'unit' | 'attempts' | 'correctAttempts' | 'incorrectAttempts', unknown>>
+type LooseFields = Partial<Record<'accepted' | 'answer' | 'example' | 'explanation' | 'id' | 'options' | 'passage' | 'pendingReview' | 'question' | 'source' | 'struck' | 'text' | 'type' | 'unit' | 'attempts' | 'correctAttempts' | 'incorrectAttempts', unknown>>
 
-const unitFiles = import.meta.glob('../data/*.json', {
+const unitFiles = import.meta.glob(['../data/*.json', '!../data/ejercicio_2A_b.json'], {
   eager: true,
   query: '?raw',
   import: 'default',
@@ -103,6 +106,7 @@ function isGapExercise(value: unknown, unit: string): value is GapExercise {
     typeof exercise.question === 'string' &&
     typeof exercise.text === 'string' &&
     typeof exercise.answer === 'string' &&
+    (exercise.passage === undefined || isPassage(exercise.passage)) &&
     (exercise.accepted === undefined ||
       (Array.isArray(exercise.accepted) &&
         exercise.accepted.every((answer) => typeof answer === 'string'))) &&
@@ -196,6 +200,31 @@ function exerciseProgressKey(unit: UnitData, exercise: Exercise) {
   return `${unit.code}:${exercise.id ?? exercise.question}`
 }
 
+function exerciseProgressKeys(unit: UnitData, exercise: Exercise): string[] {
+  return exercise.type === 'gap' && exercise.passage
+    ? exercise.passage.blanks.map((blank) => `${unit.code}:${blank.id}`)
+    : [exerciseProgressKey(unit, exercise)]
+}
+
+function exerciseProgressState(unit: UnitData, exercise: Exercise, progress: Record<string, ExerciseProgress>) {
+  const states = exerciseProgressKeys(unit, exercise).map((key) => progress[key])
+  return {
+    attempts: Math.min(...states.map((state) => state?.attempts ?? 0)),
+    correctAttempts: Math.min(...states.map((state) => state?.correctAttempts ?? 0)),
+    pendingReview: states.some((state) => state?.pendingReview),
+  }
+}
+
+function recordAttempt(progress: Record<string, ExerciseProgress>, key: string, correct: boolean) {
+  const previous = progress[key] ?? { attempts: 0, correctAttempts: 0, incorrectAttempts: 0, pendingReview: false }
+  progress[key] = {
+    attempts: previous.attempts + 1,
+    correctAttempts: previous.correctAttempts + Number(correct),
+    incorrectAttempts: previous.incorrectAttempts + Number(!correct),
+    pendingReview: !correct,
+  }
+}
+
 function isExerciseProgress(
   value: unknown,
 ): value is Omit<ExerciseProgress, 'pendingReview'> & { pendingReview?: boolean } {
@@ -255,7 +284,7 @@ function getPendingReviewExercises(
 ): ReviewExercise[] {
   return availableUnits.flatMap((unit) =>
     unit.exercises.flatMap((exercise, index) =>
-      !exercise.example && progress[exerciseProgressKey(unit, exercise)]?.pendingReview
+      !exercise.example && exerciseProgressState(unit, exercise, progress).pendingReview
         ? [{ unit, exercise, index }]
         : [],
     ),
@@ -271,10 +300,10 @@ type UnitStats = {
 }
 
 function getUnitStats(unit: UnitData, progress: Record<string, ExerciseProgress>): UnitStats {
-  const trackable = unit.exercises.filter((exercise) => !exercise.example)
-  const stateOf = (exercise: Exercise) => progress[exerciseProgressKey(unit, exercise)]
-  const completed = trackable.filter((exercise) => (stateOf(exercise)?.correctAttempts ?? 0) > 0).length
-  const attempted = trackable.filter((exercise) => (stateOf(exercise)?.attempts ?? 0) > 0).length
+  const trackable = unit.exercises.filter((exercise) => !exercise.example).flatMap((exercise) => exerciseProgressKeys(unit, exercise))
+  const stateOf = (exercise: Exercise) => exerciseProgressState(unit, exercise, progress)
+  const completed = trackable.filter((key) => (progress[key]?.correctAttempts ?? 0) > 0).length
+  const attempted = trackable.filter((key) => (progress[key]?.attempts ?? 0) > 0).length
   const firstUnanswered = unit.exercises.findIndex(
     (exercise) => !exercise.example && (stateOf(exercise)?.attempts ?? 0) === 0,
   )
@@ -322,6 +351,7 @@ function ArrowIcon({ direction = 'right' }: { direction?: 'left' | 'right' }) {
 export default function App() {
   const [selectedUnit, setSelectedUnit] = useState<UnitData | null>(null)
   const [selectedAnswer, setSelectedAnswer] = useState('')
+  const [passageAnswers, setPassageAnswers] = useState<string[]>([])
   const [exerciseIndex, setExerciseIndex] = useState(0)
   const [submittedResult, setSubmittedResult] = useState<boolean | null>(null)
   const [savedProgress, setSavedProgress] = useState(loadProgress)
@@ -381,6 +411,7 @@ export default function App() {
     setReviewQueue([])
     setSelectedUnit(unit)
     setSelectedAnswer('')
+    setPassageAnswers([])
     setSubmittedResult(null)
     setExerciseIndex(startIndex)
   }
@@ -395,6 +426,7 @@ export default function App() {
     setIsReviewMode(true)
     setSelectedUnit(firstPending.unit)
     setSelectedAnswer('')
+    setPassageAnswers([])
     setSubmittedResult(null)
     setExerciseIndex(0)
   }
@@ -408,6 +440,7 @@ export default function App() {
     setReviewQueue([])
     setSelectedUnit(null)
     setSelectedAnswer('')
+    setPassageAnswers([])
     setExerciseIndex(0)
     setSubmittedResult(null)
   }
@@ -492,7 +525,10 @@ export default function App() {
       }
     }
     // Prefer unanswered exercises; completed exercises remain available for practice.
-    items.sort((a, b) => Number((progress[a.key]?.attempts ?? 0) > 0) - Number((progress[b.key]?.attempts ?? 0) > 0))
+    const wasAttempted = (item: StudyItem) => item.exercise.passage
+      ? item.exercise.passage.blanks.every((blank) => (progress[`${item.unitCode}:${blank.id}`]?.attempts ?? 0) > 0)
+      : (progress[item.key]?.attempts ?? 0) > 0
+    items.sort((a, b) => Number(wasAttempted(a)) - Number(wasAttempted(b)))
     setSession({ items: createStudyQueue(items), exam })
   }
 
@@ -500,13 +536,13 @@ export default function App() {
     enterActionRef.current = () => {}
     return <StudySession items={session.items} exam={session.exam} onExit={backToUnits} onRecord={(results) => {
       const nextProgress = { ...progress }
-      for (const { item, correct } of results) {
-        const previous = nextProgress[item.key] ?? { attempts: 0, correctAttempts: 0, incorrectAttempts: 0, pendingReview: false }
-        nextProgress[item.key] = {
-          attempts: previous.attempts + 1,
-          correctAttempts: previous.correctAttempts + Number(correct),
-          incorrectAttempts: previous.incorrectAttempts + Number(!correct),
-          pendingReview: !correct,
+      for (const { item, correct, gapResults } of results) {
+        if (item.exercise.passage && gapResults) {
+          item.exercise.passage.blanks.forEach((blank, index) =>
+            recordAttempt(nextProgress, `${item.unitCode}:${blank.id}`, gapResults[index] === true),
+          )
+        } else {
+          recordAttempt(nextProgress, item.key, correct)
         }
       }
       saveProgress(nextProgress)
@@ -759,28 +795,18 @@ export default function App() {
   const submitAnswer = () => {
     if (!exercise || exercise.example || submittedResult !== null) return
 
-    const correct = selectedAnswer.trim() !== '' && (
+    const gapResults = exercise.type === 'gap' && exercise.passage
+      ? gradePassage(exercise.passage, passageAnswers)
+      : null
+    const correct = gapResults ? gapResults.every(Boolean) : selectedAnswer.trim() !== '' && (
       exercise.type === 'choice'
         ? selectedAnswer === exercise.answer
         : isGapAnswerCorrect(exercise, selectedAnswer))
-    const key = exerciseProgressKey(activeUnit, exercise)
-
-    const previous = progress[key] ?? {
-      attempts: 0,
-      correctAttempts: 0,
-      incorrectAttempts: 0,
-      pendingReview: false,
-    }
-
-    saveProgress({
-      ...progress,
-      [key]: {
-        attempts: previous.attempts + 1,
-        correctAttempts: previous.correctAttempts + Number(correct),
-        incorrectAttempts: previous.incorrectAttempts + Number(!correct),
-        pendingReview: !correct,
-      },
-    })
+    const nextProgress = { ...progress }
+    exerciseProgressKeys(activeUnit, exercise).forEach((key, index) =>
+      recordAttempt(nextProgress, key, gapResults ? gapResults[index] === true : correct),
+    )
+    saveProgress(nextProgress)
     setSubmittedResult(correct)
     exerciseMainRef.current?.focus()
   }
@@ -789,6 +815,7 @@ export default function App() {
     setHintLevel(0)
     setExerciseIndex(index)
     setSelectedAnswer('')
+    setPassageAnswers([])
     setSubmittedResult(null)
   }
 
@@ -806,7 +833,7 @@ export default function App() {
     const next = filterExercises(openedUnit.exercises, block, type)
     const firstUnanswered = next.findIndex(
       (item) =>
-        !item.example && (progress[exerciseProgressKey(openedUnit, item)]?.attempts ?? 0) === 0,
+        !item.example && exerciseProgressState(openedUnit, item, progress).attempts === 0,
     )
     setBlockFilter(block)
     setTypeFilter(type)
@@ -903,7 +930,7 @@ export default function App() {
                 </p>
                 <div className="mt-3 flex flex-wrap gap-2">
                   {visibleExercises.map((item, index) => {
-                    const state = progress[exerciseProgressKey(selectedUnit, item)]
+                    const state = exerciseProgressState(selectedUnit, item, progress)
                     const number = visibleExercises.slice(0, index + 1).filter((entry) => !entry.example).length
                     const tone = item.example
                       ? 'border-slate-200 bg-slate-50 text-slate-400'
@@ -1029,6 +1056,8 @@ export default function App() {
                   })}
                 </div>
               )
+            ) : exercise.passage ? (
+              <PassageExercise passage={exercise.passage} answers={passageAnswers} onChange={setPassageAnswers} results={submittedResult === null ? null : gradePassage(exercise.passage, passageAnswers)} />
             ) : (
               <div className="mt-7">
                 <p className="mb-4 text-lg font-semibold text-slate-600" data-testid="exercise-gap-text">
@@ -1065,7 +1094,7 @@ export default function App() {
               </p>
             )}
 
-            {exercise.type === 'gap' && !exercise.example && submittedResult === null && (
+            {exercise.type === 'gap' && !exercise.passage && !exercise.example && submittedResult === null && (
               <div className="mt-5 flex flex-wrap items-center gap-3">
                 <button type="button" className="btn3d btn3d-white btn3d-sm" data-testid="exercise-hint-button" disabled={hintLevel >= 2} onClick={() => setHintLevel(hintLevel + 1)}>💡 {hintLevel ? 'Mostrar longitud' : 'Mostrar pista'}</button>
                 {hintLevel > 0 && <p role="status" className="rounded-xl bg-amber-50 px-3 py-2 text-sm font-bold text-amber-900" data-testid="exercise-hint-text">Pista: {getStudyHint(exercise.answer, hintLevel)}</p>}
@@ -1083,7 +1112,7 @@ export default function App() {
                 <span className="text-2xl" aria-hidden="true">{submittedResult ? '🎉' : '🤔'}</span>
                 <div>
                   <p className="text-base font-black">{submittedResult ? '¡Correcto, muy bien!' : 'Casi. Inténtalo de nuevo más tarde.'}</p>
-                  {!submittedResult && (
+                  {!submittedResult && !(exercise.type === 'gap' && exercise.passage) && (
                     <p className="mt-1 font-bold">Respuesta correcta: {exercise.answer}</p>
                   )}
                   {exercise.explanation && (
